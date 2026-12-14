@@ -367,3 +367,14 @@ work (including expanding to more counties) should check here first.
     353 unlocated ALS agencies can only *shrink* deserts if located. Both
     scenario figures are upper bounds; the strict-vs-full gap (236,474
     people) is the visible cost of not trusting the HIFLD name-match.
+
+- [2026-12-13] **The app is one dark theme, page and maps** (tokens at the top
+  of `app/streamlit_app.py`, mirrored in `.streamlit/config.toml`). The desert
+  map leads the page. Change colours through those tokens and re-check them
+  with a palette validator against the map surface.
+
+- [2026-12-13] **County boundaries are simplified** (0.001 degrees, topology
+  preserved) in `join_county_density_boundaries.py`, taking the geojson from
+  3.0 MB to 166 KB. `match_hifld_agencies.py` reads the same file to assign
+  stations to counties; all 2,662 HIFLD stations got the same county before
+  and after. Re-check that if the tolerance or the HIFLD layer changes.

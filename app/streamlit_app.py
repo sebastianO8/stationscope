@@ -44,42 +44,40 @@ SOURCE_LABELS = {
 }
 
 # --- Design tokens -----------------------------------------------------------
-# Chrome/ink and the blue sequential ramp come from the shared viz palette.
-# Sequential encoding = one hue, light -> dark (never a rainbow / multi-hue).
-PAGE = "#f9f9f7"  # page plane
-SURFACE = "#fcfcfb"  # chart surface
-INK = "#0b0b0b"  # primary ink
-INK_SECONDARY = "#52514e"
-# INK_MUTED is a chart-furniture grey: at 3.3:1 on the page plane it is below
-# the 4.5:1 floor for body text, so it stays on plotly axis/legend furniture
-# and INK_SOFT (5.1:1) carries the small HTML text -- labels, units, notes.
-INK_MUTED = "#898781"  # axis / chart labels only
-INK_SOFT = "#6b6a66"  # smallest readable body text
-HAIRLINE = "rgba(11,11,11,0.10)"
+# One dark theme for the page and every map (.streamlit/config.toml mirrors
+# these). Maps sit on SURFACE, one step above the page, so they read as panels.
+PAGE = "#0a0e1a"  # page plane
+SURFACE = "#111729"  # map / panel surface
+INK = "#eef2f8"  # primary ink
+INK_SECONDARY = "#b4bfd0"  # body text
+INK_SOFT = "#929db2"  # smallest readable text: labels, units
+HAIRLINE = "rgba(238,242,248,0.12)"
+OVERLAY = "rgba(17,23,41,0.90)"  # legend / caveat boxes drawn over a map
+HOVER_BG = "#1b2440"
 
-# Blue sequential ramp, steps 100 / 200 / 300 / 400 / 550 / 700 — monotone
-# light -> dark, so class order is legible as a gradient.
-RAMP = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#1c5cab", "#0d366b"]
+# Blue sequential ramp, one hue, dim -> bright: on a dark ground the
+# highest-coverage class is the brightest. Checked with the dataviz palette
+# validator in ordinal mode against SURFACE.
+RAMP = ["#2b4f7e", "#35679f", "#4683c0", "#66a3da", "#94c3ee", "#cde4ff"]
 N_CLASSES = len(RAMP)
 
-# County-detail view: unselected counties drop to a near-background fill so
-# they read as context, not data; the selected county keeps a mid-ramp blue
-# and the pins sit on top in a warm accent that can't be confused with the
-# blue sequential scale.
-CONTEXT_FILL = "#ececea"
-SELECTED_FILL = "#cde2fb"
-SELECTED_LINE = "#3987e5"
+# County-detail view: unselected counties stay close to the surface so they
+# read as context, the selected county is a mid blue, and pins are a warm
+# accent that can't be confused with the blue scale.
+CONTEXT_FILL = "#1e2840"
+SELECTED_FILL = "#2c4f7a"
+SELECTED_LINE = "#9fd0ff"
 # Solid pin = the agency's own address. Hollow pin = a station matched by name;
-# hollow reads as "less certain" without introducing a second hue that would
-# compete with the blue county fill.
-PIN = "#c2410c"
-PIN_STATION = "#c2410c"
+# hollow reads as "less certain" without introducing a second hue.
+PIN = "#fb923c"
+PIN_STATION = "#fb923c"
 
-# Ambulance-desert classes. Darker = desert regardless of provenance; the
-# lighter amber marks block groups whose only coverage is a HIFLD-matched
-# station -- i.e. where the map's answer depends on trusting the name-match.
-DESERT_BOTH = "#991b1b"
-DESERT_STRICT_ONLY = "#d97706"
+# Ambulance-desert classes. Red = desert however stations are located; amber =
+# covered only by a HIFLD name-matched station, i.e. where the answer depends
+# on trusting the match. The lightness gap keeps them apart for colour-blind
+# readers.
+DESERT_BOTH = "#ff5c5c"
+DESERT_STRICT_ONLY = "#fbbf24"
 
 FONT_STACK = 'system-ui, -apple-system, "Segoe UI", sans-serif'
 
@@ -93,7 +91,7 @@ LEGEND_CHROME = dict(
     font=dict(size=11.5, color=INK_SECONDARY),
     # Opaque enough to stay readable where the frame is tight and the legend
     # has to sit over the map rather than beside it.
-    bgcolor="rgba(252,252,251,0.90)",
+    bgcolor=OVERLAY,
     bordercolor=HAIRLINE,
     borderwidth=1,
     itemsizing="constant",
@@ -232,7 +230,7 @@ def apply_map_chrome(figure, legend: dict) -> None:
         font=dict(family=FONT_STACK, color=INK_SECONDARY, size=12.5),
         legend={**LEGEND_CHROME, **legend},
         hoverlabel=dict(
-            bgcolor=SURFACE,
+            bgcolor=HOVER_BG,
             bordercolor=HAIRLINE,
             font=dict(family=FONT_STACK, size=13, color=INK),
             align="left",
@@ -265,7 +263,7 @@ def build_county_detail_map(
             colorscale=[[0, CONTEXT_FILL], [1, CONTEXT_FILL]],
             showscale=False,
             marker_line_color=SURFACE,
-            marker_line_width=0.5,
+            marker_line_width=0.6,
             customdata=frame[["county"]].to_numpy(),
             hovertemplate="%{customdata[0]} County<extra></extra>",
             name="",
@@ -301,7 +299,7 @@ def build_county_detail_map(
             dict(size=11, color=PIN_STATION, opacity=0.95, symbol="circle-open",
                  line=dict(width=2.6, color=PIN_STATION)),
             "<i>at %{customdata[4]}</i><br>"
-            "<span style='color:" + INK_MUTED + "'>matched station — registered address "
+            "<span style='color:" + INK_SECONDARY + "'>matched station — registered address "
             "is %{customdata[1]}</span>",
         ),
     ):
@@ -319,7 +317,7 @@ def build_county_detail_map(
                 ].to_numpy(),
                 hovertemplate=(
                     "<b>%{customdata[0]}</b><br>"
-                    "<span style='color:" + INK_MUTED + "'>%{customdata[3]}</span><br>"
+                    "<span style='color:" + INK_SECONDARY + "'>%{customdata[3]}</span><br>"
                     + hover_tail
                     + "<extra></extra>"
                 ),
@@ -366,8 +364,8 @@ def build_county_detail_map(
                 xanchor="center",
                 yanchor="middle",
                 align="center",
-                font=dict(family=FONT_STACK, size=13, color=INK_SECONDARY),
-                bgcolor="rgba(252,252,251,0.92)",
+                font=dict(family=FONT_STACK, size=13, color=INK),
+                bgcolor=OVERLAY,
                 bordercolor=HAIRLINE,
                 borderwidth=1,
                 borderpad=12,
@@ -411,12 +409,12 @@ def inject_styles() -> None:
           /* One map height, referenced by the whole Streamlit wrapper chain. */
           .stApp {{
             background: {PAGE};
-            --ss-map-h: clamp(320px, 42vw + 60px, 560px);
+            --ss-map-h: clamp(340px, 42vw + 80px, 600px);
           }}
           /* Top padding clears the app header, which is absolutely positioned
              over the top of the scroll container. */
           .stApp .block-container {{
-            max-width: 1180px; padding: 4.6rem 2rem 4rem;
+            max-width: 1180px; padding: 4.2rem 2rem 4rem;
           }}
           [data-testid="stDecoration"], footer {{ display: none; }}
           [data-testid="stElementToolbar"] {{ display: none; }}
@@ -428,7 +426,7 @@ def inject_styles() -> None:
           .stApp .ss-standfirst, .stApp .ss-section-title, .stApp .ss-deck,
           .stApp .ss-label, .stApp .ss-caption, .stApp .ss-note,
           .stApp .ss-tile, .stApp .ss-tile-label, .stApp .ss-tile-value,
-          .stApp .ss-tile-unit,
+          .stApp .ss-tile-unit, .stApp .ss-map-title,
           [data-testid="stRadioGroup"], [data-testid="stSegmentedControl"],
           [data-testid="stDataFrame"] {{
             font-family: {FONT_STACK} !important;
@@ -439,7 +437,7 @@ def inject_styles() -> None:
             display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem;
             align-items: baseline; justify-content: space-between;
             padding-bottom: 0.7rem; border-bottom: 1px solid {HAIRLINE};
-            margin-bottom: 2.4rem;
+            margin-bottom: 1.6rem;
           }}
           .stApp .ss-wordmark {{
             font-size: 13px; font-weight: 600; letter-spacing: 0.02em;
@@ -451,20 +449,29 @@ def inject_styles() -> None:
 
           /* --- Lead: the finding, then the qualifier that must ride with it */
           .stApp .ss-title {{
-            font-size: 34px; font-weight: 600; letter-spacing: -0.025em;
-            color: {INK}; margin: 0 0 0.85rem; line-height: 1.18;
-            max-width: 26ch; text-wrap: balance;
+            font-size: 44px; font-weight: 650; letter-spacing: -0.03em;
+            color: {INK}; margin: 0 0 0.85rem; line-height: 1.12;
+            max-width: 24ch; text-wrap: balance; padding: 0;
+          }}
+          .stApp .ss-figure {{
+            color: {DESERT_BOTH}; font-variant-numeric: tabular-nums;
           }}
           .stApp .ss-standfirst {{
             font-size: 16px; color: {INK_SECONDARY}; margin: 0;
-            max-width: 58ch; line-height: 1.62;
+            max-width: 68ch; line-height: 1.62;
           }}
           .stApp .ss-standfirst strong {{ color: {INK}; font-weight: 600; }}
 
           /* --- Section headers carry the reading order. Space above a heading
                  is what separates sections; the deck sits tight beneath it. */
           .stApp .ss-section {{ margin: 4.4rem 0 0; }}
-          .stApp .ss-section-first {{ margin-top: 3.4rem; }}
+          /* The desert map's title: the headline already introduced the
+             subject, so this is a tight label on the panel, not a section. */
+          .stApp .ss-map-title {{
+            font-size: 17px; font-weight: 600; letter-spacing: -0.01em;
+            color: {INK}; margin: 1.4rem 0 0; padding: 0; line-height: 1.3;
+          }}
+          .stApp .ss-deck-after {{ margin: 1.3rem 0 0.7rem; }}
           .stApp .ss-section-rule {{
             height: 1px; background: {HAIRLINE}; border: 0; margin: 0 0 1.2rem;
           }}
@@ -486,13 +493,12 @@ def inject_styles() -> None:
             margin: 0 0 0.5rem; line-height: 1.4;
           }}
 
+          /* Stats are a ruled strip, not boxed cards. The two figures the
+             page leads on carry the desert hue on their rule. */
           .stApp .ss-tile {{
-            background: {SURFACE}; border: 1px solid {HAIRLINE};
-            border-radius: 10px; padding: 15px 17px 16px;
+            border-top: 1px solid {HAIRLINE}; padding: 13px 0 4px;
           }}
-          /* The two figures the page leads on, marked in the desert hue so the
-             tile row has a subject rather than four equal readings. */
-          .stApp .ss-tile-lead {{ border-color: rgba(153,27,27,0.30); }}
+          .stApp .ss-tile-lead {{ border-top-color: {DESERT_BOTH}; }}
           .stApp .ss-tile-label {{
             font-size: 11px; font-weight: 600; letter-spacing: 0.06em;
             text-transform: uppercase; color: {INK_SOFT};
@@ -538,6 +544,10 @@ def inject_styles() -> None:
           /* A 62-item picker does not need the full column width. */
           [data-testid="stSelectbox"] {{ max-width: 340px; }}
 
+          [data-testid="stPlotlyChart"] {{
+            border-radius: 14px; overflow: hidden;
+          }}
+
           /* Maps autosize into this box, so the frame tracks the viewport
              instead of stranding the state in a tall empty rectangle.
              Every level of the wrapper chain needs the height: a figure with
@@ -561,6 +571,8 @@ def inject_styles() -> None:
             .stApp .ss-title {{ font-size: 26px; max-width: none; }}
             .stApp .ss-standfirst {{ font-size: 15px; }}
             .stApp .ss-section {{ margin-top: 3rem; }}
+            .stApp .ss-title {{ line-height: 1.16; }}
+            .stApp .st-key-desert_map {{ --ss-map-h: 560px; }}
             .stApp .ss-section-title {{ font-size: 19px; max-width: none; }}
           }}
         </style>
@@ -569,10 +581,10 @@ def inject_styles() -> None:
     )
 
 
-def section_header(title: str, deck: str, first: bool = False) -> None:
+def section_header(title: str, deck: str) -> None:
     """A rule, a title, and one line saying what this section answers."""
     st.markdown(
-        f'<div class="ss-section{" ss-section-first" if first else ""}">'
+        '<div class="ss-section">'
         '<hr class="ss-section-rule">'
         f'<h2 class="ss-section-title">{title}</h2>'
         f'<p class="ss-deck">{deck}</p></div>',
@@ -693,7 +705,7 @@ def build_map(geojson: dict, frame: pd.DataFrame, metric_key: str):
         f"{'</b>' if not active_capita else ''}"
     )
     context_row = (
-        "<span style='color:" + INK_MUTED + "'>"
+        "<span style='color:" + INK_SECONDARY + "'>"
         "%{customdata[3]} stations · %{customdata[4]:,} residents · "
         "%{customdata[5]:,.0f} sq mi</span>"
     )
@@ -719,7 +731,7 @@ def build_map(geojson: dict, frame: pd.DataFrame, metric_key: str):
         dict(
             title=dict(
                 text=f"<b>{metric['legend']}</b>",
-                font=dict(size=11.5, color=INK_MUTED),
+                font=dict(size=11.5, color=INK_SECONDARY),
             ),
             x=0.015,
             xanchor="left",
@@ -864,7 +876,7 @@ def build_desert_map(geojson: dict, frame: pd.DataFrame, deserts: pd.DataFrame):
             colorscale=[[0, CONTEXT_FILL], [1, CONTEXT_FILL]],
             showscale=False,
             marker_line_color=SURFACE,
-            marker_line_width=0.5,
+            marker_line_width=0.6,
             customdata=frame[["county"]].to_numpy(),
             hovertemplate="%{customdata[0]} County<extra></extra>",
             name="",
@@ -892,12 +904,24 @@ def build_desert_map(geojson: dict, frame: pd.DataFrame, deserts: pd.DataFrame):
         subset = plot[plot["desert_class"] == class_key]
         if subset.empty:
             continue
+        # Glow: a wide, faint halo drawn under the crisp dot. Same points, no
+        # extra data, and no hover so it doesn't double the tooltip.
         figure.add_trace(
             go.Scattergeo(
                 lon=subset["longitude"],
                 lat=subset["latitude"],
                 mode="markers",
-                marker=dict(size=6, color=color, opacity=0.75,
+                marker=dict(size=13, color=color, opacity=0.13),
+                hoverinfo="skip",
+                showlegend=False,
+            )
+        )
+        figure.add_trace(
+            go.Scattergeo(
+                lon=subset["longitude"],
+                lat=subset["latitude"],
+                mode="markers",
+                marker=dict(size=5.5, color=color, opacity=0.95,
                             line=dict(width=0.5, color=SURFACE)),
                 customdata=subset[
                     ["county", "population", "strict_label", "full_label", "nearest_label"]
@@ -906,7 +930,7 @@ def build_desert_map(geojson: dict, frame: pd.DataFrame, deserts: pd.DataFrame):
                     "<b>%{customdata[0]} County</b> — %{customdata[1]:,} residents<br>"
                     "own-address stations only: %{customdata[2]}<br>"
                     "with name-matched stations: %{customdata[3]}<br>"
-                    "<span style='color:" + INK_MUTED + "'>nearest located station: "
+                    "<span style='color:" + INK_SECONDARY + "'>nearest located station: "
                     "%{customdata[4]}</span>"
                     "<extra></extra>"
                 ),
@@ -932,12 +956,12 @@ def build_desert_map(geojson: dict, frame: pd.DataFrame, deserts: pd.DataFrame):
         annotations=[
             dict(
                 text=(
-                    "<b>Upper bound, not a measurement:</b> computed<br>"
+                    "<b style='color:" + INK + "'>Upper bound, not a measurement:</b> computed<br>"
                     "from 690 of 1,043 registered ambulance/ALS<br>"
                     "agencies — the 353 without a usable address<br>"
                     "(mostly PO Boxes, skewing rural) can only shrink<br>"
                     "these deserts, never grow them.<br>"
-                    "<span style='color:" + INK_SOFT + "'>"
+                    "<span style='color:" + INK_SECONDARY + "'>"
                     "Out-of-state stations are not in the NY registry<br>"
                     "— deserts hugging the PA/VT/NJ/CT/MA borders<br>"
                     "are overstated.</span>"
@@ -945,7 +969,7 @@ def build_desert_map(geojson: dict, frame: pd.DataFrame, deserts: pd.DataFrame):
                 showarrow=False, xref="paper", yref="paper",
                 x=0.015, y=0.03, xanchor="left", yanchor="bottom", align="left",
                 font=dict(family=FONT_STACK, size=11.5, color=INK_SECONDARY),
-                bgcolor="rgba(252,252,251,0.92)",
+                bgcolor=OVERLAY,
                 bordercolor=HAIRLINE, borderwidth=1, borderpad=7,
             ),
         ],
@@ -972,17 +996,26 @@ def render_desert_analysis(geojson: dict, frame: pd.DataFrame) -> None:
     deserts = load_desert_data()
     stats = desert_summary(deserts)
 
-    section_header(
-        "Where an ambulance is more than 25 minutes away",
-        "Census block groups more than 25 minutes' drive from the nearest "
-        "ambulance station (the Maine Rural Health Research Center "
-        "definition), computed on the real road network. Only transporting "
-        "ambulance/ALS agencies count — a BLS first-response agency with no "
-        "ambulance does not end a desert. Two scenarios: <b>strict</b> uses "
-        "only stations at their own geocoded address; <b>full</b> adds "
-        "stations located by name-matching against the HIFLD fire/EMS layer.",
-        first=True,
+    st.markdown(
+        '<h2 class="ss-map-title">Where an ambulance is more than 25 minutes '
+        "away</h2>",
+        unsafe_allow_html=True,
     )
+
+    # theme=None: every color/font in this figure is set explicitly, so
+    # Streamlit's theme pass adds nothing and skipping it avoids a benign
+    # console TypeError it emits on this figure. No `key`: the chart is
+    # stateless (no selection events). Verified that map-click selection on
+    # the charts above works with this section present.
+    # The keyed container gives the stylesheet a hook to make this one map
+    # taller on phones, where the caveat box would otherwise cover the state.
+    with st.container(key="desert_map"):
+        st.plotly_chart(
+            build_desert_map(geojson, frame, deserts),
+            width="stretch",
+            theme=None,
+            config=MAP_CONFIG,
+        )
 
     tiles = [
         ("Desert population (strict)", f"{stats['strict_pop']:,}",
@@ -1001,16 +1034,16 @@ def render_desert_analysis(geojson: dict, frame: pd.DataFrame) -> None:
             stat_tile(label, value, unit, lead=index < 2), unsafe_allow_html=True
         )
 
-    # theme=None: every color/font in this figure is set explicitly, so
-    # Streamlit's theme pass adds nothing and skipping it avoids a benign
-    # console TypeError it emits on this figure. No `key`: the chart is
-    # stateless (no selection events). Verified that map-click selection on
-    # the charts above works with this section present.
-    st.plotly_chart(
-        build_desert_map(geojson, frame, deserts),
-        width="stretch",
-        theme=None,
-        config=MAP_CONFIG,
+    st.markdown(
+        '<p class="ss-deck ss-deck-after">Census block groups more than 25 '
+        "minutes' drive from the nearest ambulance station (the Maine Rural "
+        "Health Research Center definition), computed on the real road "
+        "network. Only transporting ambulance/ALS agencies count — a BLS "
+        "first-response agency with no ambulance does not end a desert. Two "
+        "scenarios: <b>strict</b> uses only stations at their own geocoded "
+        "address; <b>full</b> adds stations located by name-matching against "
+        "the HIFLD fire/EMS layer.</p>",
+        unsafe_allow_html=True,
     )
 
     st.markdown(
@@ -1041,7 +1074,8 @@ def render_lead() -> None:
         '<div class="ss-masthead"><span class="ss-wordmark">StationScope</span>'
         '<span class="ss-vintage">New York State · NY DOH Bureau of EMS '
         "registry, 6 Jul 2026</span></div>"
-        f'<h1 class="ss-title">{stats["strict_pop"]:,} New Yorkers live more '
+        f'<h1 class="ss-title"><span class="ss-figure">{stats["strict_pop"]:,}</span> '
+        "New Yorkers live more "
         "than 25 minutes from the nearest ambulance station</h1>"
         f'<p class="ss-standfirst">That is <strong>{stats["strict_pct"]:.1f}% '
         "of the state</strong>, measured as drive time on the real road "

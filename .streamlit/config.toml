@@ -1,13 +1,13 @@
-# Pin the app to a single deliberate light theme so the chart colors are always
+# Pin the app to a single deliberate dark theme so the chart colors are always
 # validated against the surface they actually render on (see app/streamlit_app.py
 # for the palette tokens these mirror).
 
 [theme]
-base = "light"
-primaryColor = "#2a78d6"
-backgroundColor = "#f9f9f7"
-secondaryBackgroundColor = "#fcfcfb"
-textColor = "#0b0b0b"
+base = "dark"
+primaryColor = "#66a3da"
+backgroundColor = "#0a0e1a"
+secondaryBackgroundColor = "#111729"
+textColor = "#eef2f8"
 
 [browser]
 gatherUsageStats = false
