@@ -35,6 +35,13 @@ OUTPUT_GEOJSON = PROCESSED / "ny_ems_station_density_by_county.geojson"
 
 EXPECTED_COUNTY_COUNT = 62
 
+# Boundary simplification, in degrees (~0.001 deg is roughly 100 m of latitude).
+# TIGER boundaries are far more detailed than a statewide county-level map
+# needs; simplifying with topology preserved (no gaps or overlaps between
+# neighbouring counties) cuts the file the browser downloads on every map build.
+SIMPLIFY_TOLERANCE_DEG = 0.001
+COORDINATE_PRECISION = 5
+
 
 def main() -> None:
     con = duckdb.connect()
@@ -94,11 +101,15 @@ def main() -> None:
             SELECT
                 d.* EXCLUDE (county_fips),
                 b.GEOID AS county_fips,
-                b.geom AS geometry
+                ST_SimplifyPreserveTopology(b.geom, {SIMPLIFY_TOLERANCE_DEG}) AS geometry
             FROM boundaries b
             JOIN density d
               ON b.GEOID = LPAD(CAST(d.county_fips AS VARCHAR), 5, '0')
-        ) TO '{OUTPUT_GEOJSON}' WITH (FORMAT GDAL, DRIVER 'GeoJSON')
+        ) TO '{OUTPUT_GEOJSON}' WITH (
+            FORMAT GDAL,
+            DRIVER 'GeoJSON',
+            LAYER_CREATION_OPTIONS 'COORDINATE_PRECISION={COORDINATE_PRECISION}'
+        )
         """
     )
 
