@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/sebastianO8/stationscope/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastianO8/stationscope/actions/workflows/ci.yml)
 
-**[Open the live app](https://stationscope.streamlit.app)**
+**[Open the website](https://sebastiano8.github.io/stationscope/)**
 
 StationScope maps how far New Yorkers live from an ambulance station, how sure
 we are of each station's location, and what would change the answer. It is built
@@ -80,6 +80,11 @@ left out. Accept a proposed location and its row goes in. The whole model is
 checks it against a four-town example small enough to work out by hand.
 
 ## The app
+
+The website has the map, the county brief and the method page. It is plain files
+on GitHub Pages with no server: the browser does the arithmetic. The Streamlit
+version in `app/` also has the review and what-if pages; run it on your own
+computer.
 
 - **Map**: the statewide picture, with a cutoff slider and a choice of how much
   evidence a station needs before it counts.
@@ -171,6 +176,17 @@ with its source. The decisions, and the reasons for them, are in
 [CLAUDE.md](CLAUDE.md).
 
 ## Run it
+
+The website, from the files in [`web/`](web/) (rebuild its data with
+`python scripts/build_web.py`):
+
+```bash
+python -m http.server -d web
+```
+
+Publish it with `git subtree push --prefix web origin gh-pages`.
+
+The Streamlit version:
 
 ```bash
 pip install -r requirements.txt

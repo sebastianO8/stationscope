@@ -35,6 +35,7 @@ app/engine.py         the calculations, no web code
 app/ui.py             colours, the map, the shared sidebar
 app/views/            one file per page
 app/brief.py          the printable county brief
+web/                  the published website: a JavaScript port, no server
 scripts/              data prep, raw -> processed, each re-runnable
 data/raw/             sources as retrieved, dated in the file name
 data/processed/       what the app reads
@@ -66,6 +67,10 @@ Build order: `fetch_*.py`, `build_registry.py`, `match_nppes_agencies.py`,
 
 ## Decisions
 
+- [2026-12-29] The public version is a plain website (`web/`, GitHub Pages,
+  branch `gh-pages`), because free Streamlit hosting puts apps to sleep. It
+  keeps the map, county brief and method pages. `web/engine.js` matched
+  `app/engine.py` on every setting and town when published.
 - [2026-12-29] The project is finished. The corrected version was published with
   a findings summary; no further updates are planned. Reasons: no user has been
   shown to need it, and the data cannot pin the headline number down.
