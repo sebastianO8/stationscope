@@ -1,43 +1,55 @@
 #!/usr/bin/env bash
-# One-time OSRM preprocessing for the ambulance-desert analysis.
+# Build the local routing server behind scripts/build_drive_times.py, and cut
+# the two small files scripts/build_basemap.py needs.
 #
-# Prereq: Docker Desktop running (no other host dependencies -- even the
-# OSM filtering step runs inside a container, so no osmium install needed).
+#   brew install osrm-backend osmium-tool      (macOS; no Docker needed)
+#   bash scripts/setup_osrm.sh ~/osm-work      (about 15 minutes, 3 GB of disk)
 #
-# Input:  data/raw/geofabrik_new-york-latest.osm.pbf   (Geofabrik NY extract)
-# Output: data/raw/osrm/ny-car.osrm*                   (gitignored artifacts)
+# Six states are downloaded, not one: a station in Pennsylvania may be the
+# nearest to a New York town, and some New York roads are only reachable by
+# crossing the line. Everything is clipped to New York plus about 45 km.
 #
-# The pbf is first filtered to the drivable network (highway ways + turn
-# restriction relations). This shrinks the extract by roughly two thirds,
-# which keeps osrm-extract's memory use within reach of an 8 GB machine --
-# feeding it the full extract risks an OOM inside the Docker VM.
-#
-# After this completes, launch the routing server with:
-#   docker run --rm -t -i -p 5001:5000 -v "$(pwd)/data/raw/osrm:/data" \
-#     osrm/osrm-backend osrm-routed --algorithm mld \
-#     --max-table-size 20000 /data/ny-car.osrm
-# (Host port 5001: macOS AirPlay squats on 5000.)
+# Only roads a car would normally use are kept (no driveways, tracks or
+# footpaths). That keeps memory under 2 GB, so it runs on an 8 GB laptop.
 
 set -euo pipefail
-cd "$(dirname "$0")/.."
+REPO="$(cd "$(dirname "$0")/.." && pwd)"
+WORK="${1:?usage: setup_osrm.sh WORK_FOLDER}"
+mkdir -p "$WORK" && cd "$WORK"
 
-PBF=geofabrik_new-york-latest.osm.pbf
-mkdir -p data/raw/osrm
-cp -n "data/raw/$PBF" data/raw/osrm/ 2>/dev/null || true
+STATES="new-york pennsylvania new-jersey connecticut massachusetts vermont"
+CLIP="$REPO/scripts/ny_plus_45km.geojson"
+ROADS=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link,unclassified,residential,living_street,road
 
-echo "==> Filtering to drivable network (osmium, in-container)..."
-docker run --rm -v "$(pwd)/data/raw/osrm:/data" stefda/osmium-tool \
-  osmium tags-filter "/data/$PBF" w/highway r/type=restriction \
-  -o /data/ny-car.osm.pbf --overwrite
+for s in $STATES; do
+  [ -f "$s.osm.pbf" ] || curl -fL -o "$s.osm.pbf" "https://download.geofabrik.de/north-america/us/$s-latest.osm.pbf"
+  osmium tags-filter "$s.osm.pbf" w/highway r/type=restriction -o "$s-hw.osm.pbf" --overwrite
+done
 
-echo "==> osrm-extract (car profile)..."
-docker run --rm -t -v "$(pwd)/data/raw/osrm:/data" osrm/osrm-backend \
-  osrm-extract -p /opt/car.lua /data/ny-car.osm.pbf
+echo "==> Merge, clip, keep drivable roads"
+osmium merge $(for s in $STATES; do echo "$s-hw.osm.pbf"; done) -o merged.osm.pbf --overwrite
+osmium extract -p "$CLIP" merged.osm.pbf -o region.osm.pbf --overwrite
+osmium tags-filter region.osm.pbf "w/highway=$ROADS" r/type=restriction -o drive.osm.pbf --overwrite
 
-echo "==> osrm-partition + osrm-customize (MLD)..."
-docker run --rm -t -v "$(pwd)/data/raw/osrm:/data" osrm/osrm-backend \
-  osrm-partition /data/ny-car.osrm
-docker run --rm -t -v "$(pwd)/data/raw/osrm:/data" osrm/osrm-backend \
-  osrm-customize /data/ny-car.osrm
+echo "==> Road names and settlements for the background map"
+osmium tags-filter new-york-hw.osm.pbf w/highway=motorway,trunk,primary,secondary -o main.osm.pbf --overwrite
+osmium export main.osm.pbf -f geojsonseq --geometry-types=linestring -o main.geojsonseq --overwrite
+osmium tags-filter new-york.osm.pbf n/place=city,town,village,hamlet -o places.osm.pbf --overwrite
+osmium export places.osm.pbf -f geojsonseq --geometry-types=point -o places.geojsonseq --overwrite
 
-echo "==> Done. Start the server with the docker run command in this script's header."
+echo "==> Mapped ambulance and fire stations (scripts/extract_osm_stations.py)"
+osmium tags-filter new-york.osm.pbf nwr/emergency=ambulance_station nwr/amenity=fire_station -o ems.osm.pbf --overwrite
+osmium export ems.osm.pbf -f geojsonseq -o ems.geojsonseq --overwrite
+
+echo "==> Routing files"
+osrm-extract -t 4 -p "$(brew --prefix osrm-backend)/share/osrm/profiles/car.lua" drive.osm.pbf
+osrm-partition -t 4 drive.osrm
+osrm-customize -t 4 drive.osrm
+
+cat <<EOF
+==> Done. In one terminal, start the router:
+      osrm-routed --algorithm mld --max-table-size 20000 -i 127.0.0.1 -p 5001 "$WORK/drive.osrm"
+    In another:
+      python scripts/build_drive_times.py
+      python scripts/build_basemap.py "$WORK/main.geojsonseq" "$WORK/places.geojsonseq"
+EOF

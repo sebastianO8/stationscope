@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "note": "The check stopped early: the web-search allowance ran out with 29 of the 120 answered, and 2 of those answers could not be put on a map. The 27 compared are probably the easier ones to find, so read this as encouraging, not as an error rate for the whole map.",
+  "levels": {
+    "A": {
+      "checked": 10,
+      "within_1km": 10,
+      "within_5km": 10,
+      "unplaceable": 0,
+      "not_searched": 30
+    },
+    "B": {
+      "checked": 8,
+      "within_1km": 7,
+      "within_5km": 8,
+      "unplaceable": 1,
+      "not_searched": 31
+    },
+    "C": {
+      "checked": 9,
+      "within_1km": 9,
+      "within_5km": 9,
+      "unplaceable": 1,
+      "not_searched": 30
+    }
+  }
+}

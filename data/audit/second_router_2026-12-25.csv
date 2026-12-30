@@ -1,0 +1,141 @@
+geoid,county,town,population,osrm_min,valhalla_min
+360010148022,Albany,Rensselaerville town,982,23.0,20.2
+360039513023,Allegany,Allen town,695,22.5,21.0
+360070124001,Broome,Sanford town,499,25.1,22.9
+360099403013,Cattaraugus,Red House town,715,25.6,59.6
+360099622002,Cattaraugus,Humphrey town,666,20.2,18.5
+360110408003,Cayuga,Niles town,547,23.4,20.6
+360130361002,Chautauqua,Arkwright town,914,20.1,22.6
+360150101001,Chemung,Erin town,1120,21.2,21.9
+360150101002,Chemung,Erin town,686,23.5,22.2
+360150110001,Chemung,Chemung town,1224,26.9,22.1
+360150110002,Chemung,Chemung town,1134,22.8,18.5
+360150110003,Chemung,Baldwin town,812,31.2,34.6
+360150112001,Chemung,Southport town,732,23.9,27.9
+360150112003,Chemung,Southport town,907,20.6,26.4
+360179702011,Chenango,Pharsalia town,658,22.4,20.5
+360179702012,Chenango,McDonough town,671,22.6,18.8
+360191035123,Clinton,Dannemora town,689,21.7,21.6
+360191035124,Clinton,Ellenburg town,1658,23.3,26.5
+360191038001,Clinton,Peru town,439,29.2,26.6
+360191038005,Clinton,Black Brook town,878,25.7,27.1
+360210002002,Columbia,Canaan town,872,21.4,22.2
+360210009002,Columbia,Hillsdale town,918,21.7,25.5
+360210015001,Columbia,Taghkanic town,602,21.2,26.2
+360210018002,Columbia,Gallatin town,920,30.2,23.6
+360239701001,Cortland,Taylor town,699,23.4,20.3
+360239701004,Cortland,Cuyler town,908,21.3,23.0
+360259704012,Delaware,Sidney town,985,21.4,18.7
+360259707001,Delaware,Hamden town,586,26.1,23.3
+360259707002,Delaware,Hamden town,551,21.4,21.7
+360270400013,Dutchess,Dover town,1076,23.4,23.7
+360290073042,Erie,Grand Island town,806,21.1,17.7
+360319608003,Essex,Willsboro town,653,21.3,17.5
+360339506011,Franklin,Bellmont town,599,24.6,27.9
+360339507012,Franklin,Santa Clara town,644,37.0,
+360359704001,Fulton,Caroga town,874,20.0,21.2
+360359704002,Fulton,Bleecker town,935,25.1,28.4
+360359705001,Fulton,Ephratah town,940,24.4,24.0
+360359705002,Fulton,Ephratah town,564,21.0,20.3
+360359705003,Fulton,Stratford town,797,38.0,33.9
+360379502003,Genesee,Oakfield town,1264,22.0,23.6
+360379502004,Genesee,Oakfield town,1881,23.3,19.9
+360379503022,Genesee,Alabama town,592,21.2,19.0
+360379504012,Genesee,Batavia town,1569,23.6,24.6
+360419505001,Hamilton,Arietta town,384,25.7,24.7
+360430109002,Herkimer,Danube town,1802,20.3,18.7
+360430110021,Herkimer,Salisbury town,822,23.5,20.6
+360430115021,Herkimer,Webb town,836,43.0,68.2
+360430115041,Herkimer,Russia town,614,22.7,18.4
+360430115042,Herkimer,Ohio town,615,28.9,36.2
+360450601012,Jefferson,Alexandria town,579,20.4,20.0
+360450604012,Jefferson,Brownville town,1001,28.1,30.2
+360450604021,Jefferson,Hounsfield town,1497,20.0,19.9
+360450605001,Jefferson,Orleans town,2092,24.5,25.1
+360450607001,Jefferson,Theresa town,1008,21.9,21.9
+360450624002,Jefferson,Rutland town,1548,21.2,24.2
+360499501012,Lewis,Diana town,817,33.1,22.7
+360499504011,Lewis,Greig town,943,21.8,16.2
+360499504012,Lewis,Watson town,1593,20.3,18.4
+360499507003,Lewis,Lewis town,814,31.8,103.8
+360499508001,Lewis,Greig town,876,34.1,55.2
+360510301001,Livingston,Caledonia town,671,23.1,22.5
+360530307022,Madison,Nelson town,1011,20.6,17.4
+360530311001,Madison,Brookfield town,1217,23.8,20.8
+360530311002,Madison,Brookfield town,1030,21.6,22.1
+360550134021,Monroe,Greece town,622,21.8,21.2
+360550134022,Monroe,Greece town,1296,23.9,19.4
+360550135031,Monroe,Greece town,1080,21.4,21.7
+360550135032,Monroe,Greece town,1760,22.1,21.6
+360550135033,Monroe,Greece town,2661,20.3,19.1
+360550147004,Monroe,Wheatland town,717,20.2,19.9
+360550147005,Monroe,Wheatland town,1112,20.1,18.1
+360550148022,Monroe,Parma town,2063,20.6,20.1
+360550148031,Monroe,Parma town,926,21.4,23.8
+360550148032,Monroe,Parma town,1145,23.8,23.5
+360550148033,Monroe,Parma town,1726,26.7,25.3
+360550148051,Monroe,Parma town,1518,22.8,22.9
+360550148052,Monroe,Parma town,1946,22.1,22.0
+360550148061,Monroe,Parma town,1387,22.9,22.3
+360550148062,Monroe,Parma town,2288,22.3,21.7
+360550151021,Monroe,Hamlin town,1694,20.1,19.1
+360550151023,Monroe,Hamlin town,1166,23.8,23.2
+360650237021,Oneida,Floyd town,1656,20.8,21.8
+360650241011,Oneida,Forestport town,273,20.4,20.1
+360650241012,Oneida,Forestport town,1204,20.2,21.1
+360650243021,Oneida,Lee town,1367,21.5,22.7
+360650243031,Oneida,Western town,1256,20.3,17.4
+360650243032,Oneida,Western town,1255,21.7,22.1
+360650244001,Oneida,Annsville town,1473,21.0,19.4
+360670168011,Onondaga,Spafford town,1001,21.4,21.1
+360690515012,Ontario,Geneva town,1063,20.1,19.4
+360690521011,Ontario,South Bristol town,587,23.6,25.4
+360690521012,Ontario,South Bristol town,1054,20.6,16.1
+360690522001,Ontario,Naples town,778,22.1,20.4
+360730406011,Orleans,Barre town,1071,21.0,18.6
+360730406012,Orleans,Barre town,693,22.3,22.5
+360730406031,Orleans,Gaines town,1143,20.2,20.1
+360734012002,Orleans,Carlton town,888,27.1,23.5
+360734013001,Orleans,Kendall town,2123,20.8,21.0
+360734013002,Orleans,Carlton town,1123,25.3,27.6
+360734013003,Orleans,Carlton town,1318,26.9,28.8
+360750201011,Oswego,Boylston town,573,22.0,17.6
+360750201013,Oswego,Williamstown town,805,26.6,25.2
+360750201022,Oswego,Redfield town,457,32.8,29.9
+360750206001,Oswego,Constantia town,732,28.3,25.3
+360750206002,Oswego,Constantia town,4046,25.2,25.6
+360750207052,Oswego,West Monroe town,1392,20.8,17.9
+360775906001,Otsego,Roseboom town,1064,20.4,15.6
+360894918001,St. Lawrence,De Peyster town,1718,23.5,20.4
+360894926002,St. Lawrence,Edwards town,1204,22.8,23.3
+360894926004,St. Lawrence,Pitcairn town,1428,23.7,27.3
+360894928001,St. Lawrence,Macomb town,925,29.7,30.9
+360894929001,St. Lawrence,Rossie town,799,31.1,33.3
+360894930003,St. Lawrence,Parishville town,127,33.3,29.6
+360910605051,Saratoga,Day town,513,20.4,22.5
+360957406002,Schoharie,Blenheim town,549,27.5,22.1
+360957408001,Schoharie,Gilboa town,500,20.1,18.1
+361019610002,Steuben,Howard town,1177,22.1,18.5
+361019618001,Steuben,Thurston town,1253,24.9,22.2
+361019618003,Steuben,Rathbone town,1093,20.1,17.1
+361019630002,Steuben,Caton town,967,21.3,22.4
+361019630003,Steuben,Lindley town,889,21.6,20.6
+361019630004,Steuben,Lindley town,924,21.6,19.1
+361031101013,Suffolk,Huntington town,966,22.0,17.2
+361031595102,Suffolk,Brookhaven town,25,35.5,
+361059513011,Sullivan,Mamakating town,736,26.1,22.9
+361070201021,Tioga,Newark Valley town,919,23.3,23.1
+361070201023,Tioga,Newark Valley town,676,22.0,21.8
+361070207021,Tioga,Barton town,1091,22.2,18.5
+361090019012,Tompkins,Caroline town,1498,22.6,16.7
+361090023003,Tompkins,Lansing town,1605,20.4,18.4
+361119509001,Ulster,Denning town,638,26.1,28.6
+361119510004,Ulster,Olive town,1161,22.6,20.3
+361119539002,Ulster,Marlborough town,2064,24.4,20.9
+361150810012,Washington,Fort Ann town,843,28.5,20.6
+361150860001,Washington,Hebron town,831,24.9,20.7
+361170217001,Wayne,Galen town,1502,24.6,25.5
+361170217002,Wayne,Savannah town,1526,20.8,20.1
+361170217003,Wayne,Savannah town,848,21.2,21.8
+361231503021,Yates,Italy town,1099,25.9,28.6
+361231503022,Yates,Jerusalem town,1197,20.4,15.2

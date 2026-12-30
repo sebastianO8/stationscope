@@ -1,0 +1,121 @@
+station_id,agency_code,name,county,evidence,address,latitude,longitude
+0254-1,0254,Yorkshire Fire District,Cattaraugus,C,Yorkshire Fire Department,42.52908932500003,-78.4709674
+0668-1,0668,"Ambulnz NY3, LLC",Queens,B,"685 3rd Avenue, 9th Floor, New York, NY 10017",40.751910,-73.973399
+4612-1,4612,"Schenectady Ambulance Service, Inc.",Schenectady,B,"357 Kings Road, Schenectady, NY 12304",42.775344,-73.913287
+8145-1,8145,East Marion Fire District,Suffolk,C,East Marion Fire Station,41.12751846500004,-72.34094331999995
+3823-1,3823,"Unadilla Fire Department Emergency Squad, Village of",Otsego,C,Unadilla Fire Department,42.330328517000055,-75.31786897499995
+3225-1,3225,"Edwards Ambulance, Inc.",Oneida,A,"3440 ONEIDA ST, CHADWICKS, NY 13319",43.029342,-75.272611
+1234-1,1234,Bovina Emergency Squad,Delaware,C,"36 Maple Avenue, Bovina Center, NY 13740",42.262542,-74.780766
+8411-1,8411,Reserve Hose Company #1 of the Town of West Seneca,Erie,A,"2400 Berg Road, West Seneca, NY 14218",42.809760,-78.763707
+1324-1,1324,Pleasant Valley Fire District #1,Dutchess,C,Pleasant Valley Fire Company 1,41.74543082600002,-73.823236012
+7611-1,7611,East Midwood Volunteer Ambulance Corps,Kings,B,"1721 47th street #3, Brooklyn, NY 11218",40.630401,-73.981201
+2520-1,2520,"Nunda Fire Company, Inc.",Livingston,C,Nunda Fire Department,42.579125056,-77.94255593499997
+5943-1,5943,Hawthorne Fire District,Westchester,B,"25 HOME ST, HAWTHORNE, NY 10532",41.103936,-73.794388
+6259-1,6259,"Alden EMS, Town of",Erie,B,"3311 Wende Rd, Alden, NY 14004",42.939630,-78.548679
+1011-1,1011,"Chatham Rescue Squad, Inc.",Columbia,C,"11 Moore Avenue, Chatham, NY 12037",42.354279,-73.603354
+1058-1,1058,"St. Regis Falls Ambulance, Inc.",Franklin,A,"7 NORTH RIVER RD., ST. REGIS FALLS, NY 12980",44.673381,-74.544214
+1238-1,1238,"Treadwell Fire Department Emergency Squad, Inc.",Delaware,B,"275 Jackson Hill, Treadwell, NY 13846",42.350121,-75.046414
+4419-1,4419,"Lisbon Volunteer Fire Corporation, Inc.",St. Lawrence,C,Lisbon Volunteer Fire Company,44.73184717800001,-75.32001710999998
+5519-1,5519,"Olive First Aid Unit, Inc.",Ulster,B,"19 CHURCH STREET, SHOKAN, NY 12481",41.971896,-74.221880
+1223-1,1223,"Trout Creek Volunteer Fire Company, Inc.",Delaware,C,Trout Creek Fire Company,42.20609370100004,-75.280511903
+0913-1,0913,"Chazy Volunteer Fire Department, Inc",Clinton,B,"9666 Route 9, Chazy, NY 12921",44.889453,-73.436796
+5175-1,5175,"Commack Volunteer Ambulance Corporation, Inc.",Suffolk,A,"200 Burr Road, Commack, NY 11725",40.849119,-73.310517
+1440-1,1440,"Blasdell Volunteer Fire Department, Village of",Erie,A,"121 Miriam Avenue, Blasdell, NY 14219",42.797997,-78.830150
+6229-1,6229,Albany County Sheriff's Office EMS Unit,Albany,C,"21 Voorheesville Avenue, Voorheesville, NY 12186",42.651288,-73.928628
+5418-1,5418,Groton Fire Department,Tompkins,A,"108 E CORTLAND ST, GROTON, NY 13073",42.590565,-76.367065
+0410-1,0410,Hinsdale Fire District,Cattaraugus,C,"3832 Main Street, Hinsdale, NY 14743",42.167428,-78.388341
+4423-1,4423,Colton Fire Department Corp.,St. Lawrence,C,Colton Volunteer Fire Department Company 1,44.55482613600003,-74.938119997
+0746-1,0746,"Chenango Ambulance Service, Inc",Broome,B,"83 Chenango Bridge Road, Binghamton, NY 13901",42.169401,-75.880238
+5415-1,5415,"Trumansburg EMS, Village of",Tompkins,B,"56 East Main Street, Trumansburg, NY 14886",42.541308,-76.660133
+0657-1,0657,"Dover Ambulance Service, Town of",Dutchess,B,"126 East Duncan Hill Road, Dover Plains, NY 12522",41.697180,-73.577844
+3338-1,3338,"East Area Volunteer Emergency Service, Inc.",Onondaga,B,"6232 Fly Road, East Syracuse, NY 13057",43.072461,-76.057286
+0230-1,0230,"Canaseraga Ambulance, Village of",Allegany,C,"10 Main Street, Canaseraga, NY 14822",42.461874,-77.772109
+6215-1,6215,Ellenburg Depot Fire District 21,Clinton,C,Ellenburg Depot Fire Department,44.90606067800002,-73.79606794999995
+0649-1,0649,"Celoron Hose Company #1, Inc.",Chautauqua,A,"92 Dunham Avenue, Celoron, NY 14720",42.101516,-79.283432
+6240-1,6240,"Day, Town of",Saratoga,B,"1650 North Shore Road, Hadley, NY 12853",43.304625,-74.017782
+0404-1,0404,"Instacare 1, LLC",Kings,A,"2593 West 13th Street, Brooklyn, NY 11223",40.584906,-73.981863
+2942-1,2942,"East Rockaway Fire Department, Village of",Nassau,C,East Rockaway Volunteer Fire Department Hose Company 1,40.64778925600001,-73.666278336
+2411-1,2411,"Beaver Falls Fire Department, Inc.",Lewis,C,Beaver Falls Fire Department,43.885800576,-75.431329947
+5942-1,5942,Hastings-on-Hudson Volunteer Fire Department Ambulance Corps,Westchester,A,"47 Main Street, Hastings-on-Hudson, NY 10706",40.994433,-73.880388
+6025-1,6025,"Varysburg Fire Department, Inc.",Wyoming,C,Varysburg Volunteer Fire Department,42.76193703200005,-78.313647377
+2620-1,2620,"Vineall Ambulance, Inc.",Madison,A,"317 SCONONDOA ST, ONEIDA, NY 13421",43.097625,-75.645117
+8139-1,8139,Amagansett Fire District,Suffolk,C,Amagansett Fire Department,40.97928312200003,-72.134858039
+5192-1,5192,Dix Hills Fire District,Suffolk,A,"115 East Deer Park Road, Dix Hills, NY 11746",40.824702,-73.342575
+0643-1,0643,"Stanley Hose Company, Inc., The",Chautauqua,A,"122 PARK STREET, SHERMAN, NY 14781",42.160608,-79.594681
+1302-1,1302,"Headwaters Emergency Medical Services, Inc.",Delaware,B,"65 Terry Road, Stamford, NY 12167",42.423615,-74.636775
+6319-1,6319,Avoca Fire District,Steuben,A,"7 CHASE ST, AVOCA, NY 14809",42.409278,-77.420182
+6247-1,6247,"Greenfield Ambulance Service,Town of",Saratoga,A,"7 Wilton Road, Greenfield Center, NY 12833",43.128126,-73.846089
+0104-1,0104,"Parkland Ambulance Service, Inc",Schenectady,B,"357 Kings Road, Schenectady, NY 12304",42.775344,-73.913287
+6314-1,6314,"Washington DPS-Bureau of EMS, County of",Washington,B,"383 Broadway, Fort Edward, NY 12828",43.287120,-73.586749
+1133-1,1133,"Foothills Ambulance Service, Inc.",Franklin,B,"5680 State Hwy 11, Burke, NY 12917",44.920269,-74.145092
+6223-1,6223,"New Square Ambulance Service, Village of",Rockland,B,"37 Reagan Road, New Square, NY 10977",41.143527,-74.033442
+0620-1,0620,"Cassadaga Volunteer Fire Department, Inc.",Chautauqua,C,Cassadaga Fire Department,42.34278547300005,-79.31094971599998
+0515-1,0515,"Rockland Mobile Care, Inc.",Rockland,B,"540 Chestnut Ridge Road, Chestnut Ridge, NY 10977",41.099742,-74.045349
+3532-1,3532,"Woodbury Community Ambulance, Inc.",Orange,A,"376 Route 32, Central Valley, NY 10917",41.338323,-74.124945
+1221-1,1221,Emergency Squad #1 of the Sidney FD of Village of Sidney  Inc.,Delaware,A,"8 Patterson St, Sidney, NY 13838",42.311979,-75.396663
+2957-1,2957,"Glen Cove Volunteer EMS Corps, City of",Nassau,A,"8 Glen Cove Street- City Hall, Glen Cove, NY 11542",40.862808,-73.634364
+6305-1,6305,"Niagara, County of",Niagara,B,"59 PARK AVENUE, LOCKPORT, NY 14094",43.169193,-78.699065
+1619-1,1619,Tupper Lake Volunteer Ambulance & Emergency Squad,Franklin,A,"169 Main Street, Tupper Lake, NY 12986",44.244432,-74.489693
+3515-1,3515,"Blooming Grove Volunteer Ambulance Corps, Inc.",Orange,A,"7 North Street, Washingtonville, NY 10992",41.428449,-74.165431
+6231-1,6231,"Glens Falls, City of",Warren,A,"134 Ridge Street, Glens Falls, NY 12801",43.314174,-73.643940
+0819-1,0819,"Oxford Fire Department Emergency Squad, Village of",Chenango,C,Oxford Fire Department,42.441029528,-75.59618607299996
+6097-1,6097,"Attica Fire Department, Inc.",Wyoming,A,"11 Water Street, Attica, NY 14011",42.864768,-78.283197
+0892-1,0892,Aurora Ledyard Fire District,Cayuga,C,Aurora Volunteer Fire Department,42.75806136800003,-76.703196118
+3320-1,3320,"Greater Baldwinsville Ambulance Corps, Inc.",Onondaga,C,"11 Albert Palmer Lane, Baldwinsville, NY 13027",43.159995,-76.328631
+2415-1,2415,"Lyons Falls Fire Department, Village of",Lewis,C,Lyons Falls Fire Department,43.616177728000025,-75.36194818999996
+0885-1,0885,"Mercy Flight, Inc.",Erie,B,"100 Amherst Villa Rd, Buffalo, Ny, 14225",42.942851318432,-78.722849255088
+5110-1,5110,Cutchogue Fire District,Suffolk,A,"260 New Suffolk Road, Cutchogue, NY 11935",41.009895,-72.484893
+3421-1,3421,"Victor Farmington Volunteer Ambulance Corps, Inc.",Ontario,A,"1321 East Victor Road, Victor, NY 14564",42.972813,-77.382788
+1101-1,1101,Gardiner Fire District,Ulster,C,Gardiner Volunteer Fire Department and Ambulance Station 1,41.679535438000016,-74.148980554
+0420-1,0420,Otto Fire District,Cattaraugus,C,Otto Volunteer Fire Department,42.35636976700005,-78.830630541
+5226-1,5226,"Town of Cochecton Vol Ambulance Corps, Inc.",Sullivan,A,"70 County Route 116, Lake Huntington, NY 12752",41.682141,-74.999578
+1086-1,1086,"Raquette Lake Volunteer Ambulance Squad, Inc.",Hamilton,A,"171 ROUTE 28, RAQUETTE LAKE, NY 13436",43.809975,-74.649956
+1920-1,1920,"Hunter Area Ambulance Service, Town of",Greene,C,"5742 Route 23A, Tannersville, NY 12485",42.196158,-74.120315
+2734-1,2734,Sea Breeze Fire District,Monroe,A,"4657 Culver Road, Rochester, NY 14622",43.234074,-77.544130
+5179-1,5179,"Gordon Heights Volunteer Fire Department, Inc.",Suffolk,C,"23 Hawkins Avenue, Medford, NY 11763",40.854384,-72.966190
+7412-1,7412,"Vol. Heart Resus. Unit & Amb. Corps of Staten Island, Inc.",Richmond,C,"460 Brielle Ave, Staten Island, NY 10314",40.592511,-74.131816
+1211-1,1211,"Andes Fire Department, Inc.",Delaware,C,Andes Volunteer Fire Department,42.1829118,-74.79004848799997
+0981-1,0981,"Coventry Emergency Squad, Inc.",Chenango,A,"109 NORTH RD, GREENE, NY 13778",42.316983,-75.638903
+5937-1,5937,"Briarcliff Manor , Village of",Westchester,A,"1111 Pleasantville Road, Briarcliff Manor, NY 10510",41.148918,-73.828625
+0633-1,0633,"Gerry Volunteer Fire Department, Inc.",Chautauqua,A,"4490 GERRY LEVANT RD, GERRY, NY 14740",42.193098,-79.247939
+0924-1,0924,Saranac Fire District,Clinton,B,"3277 State Route 3, Saranac, NY 12981",44.662131,-73.730034
+7127-1,7127,Maimonides Medical Center,Kings,B,"4802 10th Avenue, Brooklyn, NY 11219",40.639365,-73.998671
+1337-1,1337,Beekman Fire District,Dutchess,C,Beekman Fire Company,41.611611226000036,-73.68457171299997
+0941-1,0941,"Rockwell Falls Ambulance Service, Inc.",Warren,A,"33 Lake Avenue, Lake Luzerne, NY 12846",43.307595,-73.833269
+0683-1,0683,West Seneca Fire District #2,Erie,B,"1845 Union Road, West Seneca, NY 14224",42.850098,-78.754081
+0190-1,0190,Watervliet Arsenal Fire Department,Albany,B,"1 Buffington Street, Watervliet, NY 12189",42.721028,-73.706989
+4513-1,4513,"Ballston Lake Emergency Squad, Inc.",Saratoga,B,"1123 BALLSTON LAKE RD, BALLSTON LAKE, NY 12019",42.899370707261,-73.875360811663
+6272-1,6272,Downsville Fire District,Delaware,C,Downsville Fire Station,42.07948118300004,-74.994462354
+5522-1,5522,Shawangunk Valley Fire District,Ulster,A,"2150 Bruynswick Road, Wallkill, NY 12589",41.659074,-74.226083
+0758-1,0758,"Crest Transportation Services, Inc.",Kings,B,"4420 Farragut Road, Brooklyn, NY 11203",40.637034,-73.933825
+0443-1,0443,Canandaigua Veterans Administration Medical Center FD,Ontario,B,"400 Fort Hill Bldg 16, Canandaigua, NY 14425",42.901029,-77.270152
+0779-1,0779,"Priority One Ambulance, Inc.",Richmond,B,"19 Granite Avenue, Staten Island, NY 10312",40.636989,-74.146873
+3818-1,3818,"Milford Fire Department Emergency Squad, Village of",Otsego,C,Milford Fire Department,42.590126988,-74.94550510899995
+0407-1,0407,"Ambulnz NY2, LLC",Orange,B,"263 NY-17K, Newburgh, NY 12550",41.523849,-74.117889
+7340-1,7340,"Broad Channel Volunteers, Inc.",Queens,A,"15 Noel Road, Broad Channel, NY 11693",40.607937,-73.818419
+1338-1,1338,"Milan Volunteer Fire Department, Inc.",Dutchess,A,"900 Route 199, Milan, NY 12571",41.968710,-73.807713
+6309-1,6309,"Kent EMS, Town of",Putnam,B,"25 Sybil's Crossing, Kent Lakes, NY 10512",41.479812,-73.670468
+0472-1,0472,Wyoming County Emergency Services,Wyoming,B,"151 N. Main Street, Warsaw, NY 14569",42.743619,-78.133082
+3529-1,3529,"Tuxedo Volunteer Ambulance Corps, Inc.",Orange,A,"1 CONTRACTORS RD, TUXEDO PARK, NY 10987",41.189310,-74.183634
+7363-1,7363,Queens Village / Hollis / Bellerose Volunteer Ambulance,Queens,B,"235-01 Braddock Ave, Queens Village, NY 11428",40.729052,-73.738053
+0636-1,0636,"Maple Springs Fire Company, Inc.",Chautauqua,A,"5385 MAPLE SPRINGS ELLERY RD, BEMUS POINT, NY 14712",42.194979,-79.410652
+0901-1,0901,"Emergency Medical Transport of CVPH, Inc.",Clinton,B,"75 Beekman Street, Plattsburgh, NY 12901",44.701011,-73.469263
+3914-1,3914,"Mahopac Volunteer Fire Department, Inc.",Putnam,C,Mahopac Volunteer Fire Department Station 1,41.37627106000002,-73.72630449999997
+0212-1,0212,"A.E. Crandall Hook and Ladder Co., Inc.",Allegany,C,"4 South Main Street, Alfred, NY 14802",42.253730,-77.790488
+6022-1,6022,"Cowlesville Fire Company, Inc.",Wyoming,A,"361 Clinton Street, Cowlesville, NY 14037",42.840441,-78.460020
+1257-1,1257,"Lake Carmel Emergency Medical Services, Inc.",Putnam,A,"851 Route 52, Carmel, NY 10512",41.477211,-73.671773
+3820-1,3820,Otego Fire District,Otsego,C,Otego Fire Department,42.397065535000024,-75.172631933
+1349-1,1349,"Hurley Ambulance Service, Inc.",Ulster,B,"33 BASIN RD STE 2, WEST HURLEY, NY 12491",41.991534,-74.088166
+4428-1,4428,"Star Lake Volunteer Fire Department, Inc.",St. Lawrence,C,Star Lake Fire Department,44.16106919500004,-75.037065617
+5521-1,5521,"Shandaken Ambulance Service, Town of",Ulster,B,"7209 State Route 28, Shandaken, NY 12480",42.116184,-74.370024
+7405-1,7405,Staten Island University Hospital,Richmond,C,"346 Seguine Avenue, Staten Island, NY 10309",40.517478,-74.197134
+4316-1,4316,New City Volunteer Ambulance Corps/ Rescue Squad Inc.,Rockland,A,"200 Congers Road, New City, NY 10956",41.153454,-73.952469
+0512-1,0512,"Cato, Ira, Meridian, Victory Ambulance Corps, Inc.",Cayuga,B,"2496 West Main St, Cato, NY 13033",43.167429,-76.575244
+0994-1,0994,Pike Fire District #1,Wyoming,C,Pike Volunteer Fire Department,42.55504183100004,-78.15458131099996
+5137-1,5137,"Amityville Fire Department, Village of",Suffolk,C,Amityville Volunteer Fire Department Hose Company 1,40.67049471900003,-73.416848486
+0613-1,0613,"Westfield Fire Department, Village of",Chautauqua,A,"23 Elm Street, Westfield, NY 14787",42.322194,-79.576137
+6264-1,6264,"Forestville Fire Department, Inc.",Chautauqua,C,Forestville Fire Department,42.47061614100005,-79.179896713
+6301-1,6301,"Wayne, County of",Wayne,B,"7376 Route 31, Lyons, NY 14489",43.067112,-77.030971
+1115-1,1115,"Constableville Ambulance, Inc.",Lewis,A,"3059 MAIN STREET, CONSTABLEVILLE, NY 13325",43.562979,-75.429301
+6203-1,6203,Suffolk County,Suffolk,B,"360 Yaphank Avenue, Suite 1B, Yaphank, NY 11980",40.829706,-72.918517
+0388-1,0388,"Hector, Town of",Schuyler,B,"5097 State Rte 227, Burdett, NY 14818",42.464241,-76.776093

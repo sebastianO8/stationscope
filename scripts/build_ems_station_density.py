@@ -203,6 +203,7 @@ def extract_agency_records(pdf_path: Path) -> list[dict]:
             records.append(
                 {
                     "county": pending["county"],
+                    "agency_code": pending["code"],
                     "agency_name": pending["name"],
                     "street": pending["street"],
                     "city": pending["city"],
@@ -228,10 +229,13 @@ def extract_agency_records(pdf_path: Path) -> list[dict]:
                     current_county = "Out Of State"
                     continue
 
-                name, _agency_id = split_name_id(chars, id_column_x)
+                name, agency_code = split_name_id(chars, id_column_x)
                 if name is not None:
                     finalize()
-                    pending = {"county": current_county, "name": name, "street": None, "city": None}
+                    pending = {
+                        "county": current_county, "code": agency_code,
+                        "name": name, "street": None, "city": None,
+                    }
                     continue
 
                 if pending is not None:

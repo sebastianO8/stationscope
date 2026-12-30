@@ -16,8 +16,9 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 PROCESSED = ROOT / "data" / "processed"
 
-# scripts/ is not a package; make its modules importable by module name.
+# scripts/ and app/ are not packages; make their modules importable by name.
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "app"))
 
 DENSITY_CSV = PROCESSED / "ny_ems_station_density_by_county.csv"
 DENSITY_GEOJSON = PROCESSED / "ny_ems_station_density_by_county.geojson"

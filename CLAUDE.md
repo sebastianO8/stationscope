@@ -1,69 +1,82 @@
 # StationScope
 
-StationScope is an open-source tool mapping EMS (Emergency Medical Services) station
-access across New York State. It covers all 62 NY counties. The original plan
-was a 5-6 county pilot; statewide coverage turned out to be no harder, because
-the authoritative source (the NY DOH registry) is published statewide in a
-single pair of documents rather than per county.
+StationScope shows how many New Yorkers live beyond a chosen drive time from an
+ambulance station, how sure we are of each station's location, and what would
+change the answer. It covers all 62 counties.
 
-## Metrics
+**Who it is for:** a county EMS coordinator checking the gaps in their county's
+EMS plan (required by General Municipal Law 122-b). Everything else is secondary.
 
-- **Station density per capita** — stations per 10,000 residents
-- **Station density per land area** — stations per 100 sq mi
+## The one idea
 
-These two metrics are meant to be read together: per-capita density highlights
-coverage relative to population load, while per-land-area density highlights
-coverage relative to geographic response distance. A county can look well-served
-on one and poorly-served on the other.
+One table, `data/processed/drive_times.npz`: a row per station, a column per
+place (census block group), holding the drive time in seconds. Every feature is
+arithmetic on it: take the smallest value in each column, compare it to the
+cutoff, add up the residents. Closing a station leaves its row out. Accepting a
+location puts its row in. If a feature can't be explained that way, question it.
 
-## Architecture
+## Objects
 
-StationScope is intentionally simple:
+- **Agency**: one certificate in the state registry, keyed by its state agency
+  code. Never key by name: 15 names repeat within a county.
+- **Operator**: who actually runs it. Some services hold several certificates;
+  "only one agency in reach" and "what if" group by operator.
+- **Station**: a place an agency operates from. An agency can have none or many.
+- **Evidence**: how we know. A Confirmed, B Documented, C Inferred, P Proposed
+  (never counted), X out of state (off by default). Rules are at the top of
+  `scripts/build_stations.py`.
+- **Place**: a populated 2020 Census block group.
+- **Review decision**: a person's accept / reject / can't tell on one station.
 
-- A **single Streamlit app** (`app/`) is the entire interface.
-- The app reads a **precomputed data file** — there is no separate backend
-  server and no hosted database.
-- All data prep (cleaning, joining station/county/population data, computing
-  the two density metrics) happens **offline**, via scripts in `scripts/`, and
-  is written out to `data/processed/`.
-- The Streamlit app never talks to external APIs or databases at runtime; it
-  just loads the processed file and renders it.
-
-This keeps deployment trivial (e.g. Streamlit Community Cloud) and keeps the
-whole project understandable by a single person or small volunteer team.
-
-## Project structure
+## Structure
 
 ```
-data/
-  raw/         # source data as obtained (EMS station lists, county boundaries,
-               #  population figures) — unmodified, cite sources here
-  processed/   # cleaned/joined data + computed metrics, consumed by the app
-scripts/       # data prep: raw -> processed
-app/           # Streamlit app (reads only from data/processed)
+app/engine.py         the calculations, no web code
+app/ui.py             colours, the map, the shared sidebar
+app/views/            one file per page
+app/brief.py          the printable county brief
+scripts/              data prep, raw -> processed, each re-runnable
+data/raw/             sources as retrieved, dated in the file name
+data/processed/       what the app reads
+data/audit/           checks: blind re-lookup, second router, first version
 ```
 
-## County coverage
+Build order: `fetch_*.py`, `build_registry.py`, `match_nppes_agencies.py`,
+`setup_osrm.sh`, `extract_osm_stations.py`, `check_research_links.py`,
+`build_stations.py`, `build_drive_times.py`, `build_basemap.py`. Then the checks:
+`compare_with_first_version.py`, `score_location_audit.py`,
+`check_second_router.py`. After any change to stations, rerun from
+`build_stations.py` and update the numbers in README.md.
 
-All 62 counties are covered. The pilot-county staging this section used to
-describe was never needed: the DOH registry arrives statewide, so there is no
-per-county onboarding step for the station counts or the two density metrics.
+## Rules
 
-The rule that replaced it applies to *sources*, not counties: before adding a
-new raw dataset, confirm it is comparable in quality and format to what is
-already here, and that it covers the whole state. A source that covers only
-part of New York would reintroduce exactly the partial-coverage problem the
-pilot framing was meant to manage.
+- No backend server and no database. Review decisions live in the visitor's
+  session and leave as a CSV. The published numbers change only when a returned
+  file has been checked and committed.
+- Cite the source and date of every raw dataset.
+- Never type a location into a processed file by hand. A hand correction is a row
+  in `data/raw/corrections_*.csv` with a reason and a source.
+- Every number on screen states its settings. Never write "upper bound",
+  "validated", "true number", or that an agency "fails" or "should close".
+- Say "modeled drive time", never "response time".
+- Do not publish coordinates from the state Health Department's map layer of
+  first responders: its terms say secondary release needs authorization.
+- The Maine chartbook is marked "do not reproduce without permission": cite its
+  figures, never copy its map.
 
-## Conventions
+## Decisions
 
-- Don't add a backend server or database. If the data needs to be queried
-  more dynamically than a flat file allows, that's a sign to revisit this
-  doc and discuss before building around it.
-- Data prep scripts should be re-runnable: raw -> processed should be a
-  repeatable, scripted pipeline, not manual edits to processed files.
-- Cite the source and vintage (year/date pulled) for any new raw dataset
-  added to `data/raw/`.
+- [2026-12-29] The project is finished. The corrected version was published with
+  a findings summary; no further updates are planned. Reasons: no user has been
+  shown to need it, and the data cannot pin the headline number down.
+- [2026-12-13] Dark theme on screen. The county brief is light because it is
+  made to be printed.
+- [2026-12-25] Replaced the "strict" and "full" scenarios with evidence levels.
+  Two pipeline settings had been presented as if they were a range of truth.
+- [2026-12-25] Dropped the county density maps (agencies per resident and per
+  square mile). They ranked counties by how many agencies happen to exist.
+- [2026-12-25] No commercial map tiles, so there is no key to leak or expire.
+  Roads and town names come from OpenStreetMap and ship with the app.
 
 ## Limitations / things we've learned
 
@@ -378,3 +391,74 @@ work (including expanding to more counties) should check here first.
   3.0 MB to 166 KB. `match_hifld_agencies.py` reads the same file to assign
   stations to counties; all 2,662 HIFLD stations got the same county before
   and after. Re-check that if the tolerance or the HIFLD layer changes.
+
+- [2026-12-25] **The registry's "ambulance" PDF also lists First Responder
+  services.** Its title is "Ambulance and Advanced Life Support First Response
+  Services" and each record has a Service Type the first version never read. Of
+  1,043 records, 966 are Ambulance, 76 are First Responder (they treat but do not
+  transport) and one is a test record. The 76 had been counted as ambulances.
+  Fixed in `build_registry.py`. Lesson: read the title and every column of a
+  source before trusting its file name.
+
+- [2026-12-25] **"Upper bound" was wrong.** Missing stations make the estimate
+  too high, but an address that is really an office makes it too low. With errors
+  in both directions there is no bound.
+
+- [2026-12-25] **"External validation" was wrong.** The first README compared our
+  50 counties with the Maine report's 51. The same report gives New York 64,069
+  people in ambulance deserts and 980 stations, against our 546,536 and 495. Two
+  totals agreeing is not two maps agreeing.
+
+- [2026-12-25] The state and federal provider lists are both filled in by the
+  agency, so an address appearing in both is one claim, not two. A mapped station
+  building at the address, or an official page naming it, is a second source.
+
+- [2026-12-25] "Merged" agencies still count. Their ambulances usually keep
+  running from the same building under the new name; dropping them would invent a
+  gap.
+
+- [2026-12-25] Store seconds, not rounded minutes. Rounding to 0.1 minute moved
+  the first version's total by about 600 people.
+
+- [2026-12-25] OSRM no longer needs Docker: `brew install osrm-backend`. The full
+  road file exhausted an 8 GB laptop; keeping only drivable roads fits in 2 GB.
+
+- [2026-12-25] A nearest-stations shortcut is not needed. Computing every station
+  within 110 km for every place takes about 10 minutes, and removes the class of
+  bug logged on 2026-08-09.
+
+- [2026-12-25] **Matching a mapped station by part of its name goes wrong.**
+  "Woodhaven-Richmond Hill" became Richmond County and "Southern Oswego" became
+  Oswego. The distinctive words must be identical and only one agency may fit.
+
+- [2026-12-25] **A nearby firehouse is not proof.** Any mapped building within
+  150 to 300 m used to make an address Confirmed, so a volunteer corps was
+  confirmed by the city engine company next door. The building must now share a
+  distinctive word with the agency's name. A town and a village can share that
+  word too, so Richfield, Brunswick and Amsterdam were capped by hand.
+
+- [2026-12-25] **The state geocoder can answer with another town.** It put "35 Main
+  Street, Highland Falls" in Harriman, 17 km away, and a West Seneca corner in
+  Manhattan. `geocoding.py` refuses weak matches in another town. A perfect
+  score can still be wrong: Colton scored 100 and landed 37 km away. Compare pins
+  with the mapped building of the same name. A link check
+  proves the address is on the page, not that the point is right.
+
+- [2026-12-25] **Several certificates can be one ambulance.** Camden, Florence and
+  Osceola share one. Counted as three agencies, they hid 11,515 people with no
+  backup.
+
+- [2026-12-25] **OSRM moves islands.** Fire Island and Fishers Island have road
+  networks too small for it, so it moved their stations across the water.
+  `build_drive_times.py` handles both by hand.
+
+- [2026-12-25] **Untagged back roads decide the headline.** OSRM assumes 25 km/h on
+  them. 10% faster driving turns 30,628 into 12,479. We kept the standard profile
+  instead of tuning speeds until the number looked right: Google Maps was faster
+  on four routes, but Valhalla gives 33,538. Next step: time 20 or more real
+  drives, then calibrate.
+
+- [2026-12-25] **The blind location check is unfinished**: 29 of 120 looked up before
+  the web-search allowance ran out. The other 91 are in
+  `data/audit/sample_2026-12-25.csv`. The six agencies with no location at all
+  are listed on the Review page.

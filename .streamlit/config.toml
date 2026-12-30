@@ -1,13 +1,19 @@
-# Pin the app to a single deliberate dark theme so the chart colors are always
-# validated against the surface they actually render on (see app/streamlit_app.py
-# for the palette tokens these mirror).
+# One deliberate dark theme. app/ui.py mirrors these colours for the maps, so
+# change both together.
 
 [theme]
 base = "dark"
-primaryColor = "#66a3da"
+primaryColor = "#8fc7ff"
 backgroundColor = "#0a0e1a"
 secondaryBackgroundColor = "#111729"
 textColor = "#eef2f8"
+borderColor = "#28324c"
+headingFont = "serif"
+baseFontSize = 16
+showWidgetBorder = true
+
+[client]
+toolbarMode = "viewer"
 
 [browser]
 gatherUsageStats = false

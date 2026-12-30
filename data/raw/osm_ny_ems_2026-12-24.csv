@@ -1,0 +1,2287 @@
+kind,name,latitude,longitude
+ambulance,,40.6436,-74.01153
+ambulance,,40.67701,-73.591
+ambulance,,40.69309,-73.65765
+ambulance,,40.7101,-73.98617
+ambulance,,40.75408,-73.3632
+ambulance,,40.77931,-73.24834
+ambulance,,41.10392,-73.79439
+ambulance,,41.29799,-74.4653
+ambulance,,41.30149,-74.5619
+ambulance,,41.34639,-74.27556
+ambulance,,41.42441,-74.43367
+ambulance,,41.42844,-74.16544
+ambulance,,41.54947,-74.44348
+ambulance,,41.93318,-74.9136
+ambulance,,42.08545,-78.48627
+ambulance,,42.09461,-78.49916
+ambulance,,42.17985,-75.4227
+ambulance,,42.21607,-78.28202
+ambulance,,42.21671,-73.87226
+ambulance,,42.24473,-74.37987
+ambulance,,42.33302,-77.31464
+ambulance,,42.47704,-79.3243
+ambulance,,42.5404,-75.90248
+ambulance,,42.65195,-78.89589
+ambulance,,42.79521,-73.99051
+ambulance,,42.87989,-75.25438
+ambulance,,43.07999,-75.74389
+ambulance,,44.94227,-74.89957
+ambulance,Albany County Sheriff’s Office EMS - Rensselaerville Station,42.45609,-74.14317
+ambulance,Altamont Rescue Squad,42.70431,-74.02205
+ambulance,American Medical Response,43.04959,-76.16707
+ambulance,Argyle EMS,43.23824,-73.49007
+ambulance,Armonk Independant Volunteer Ambulance Corps,41.12633,-73.69643
+ambulance,Bangs Ambulance Ithaca,42.43959,-76.50989
+ambulance,Bay Community Volunteer Ambulance Corps.,40.79458,-73.77999
+ambulance,Bay Shore Brightwaters Rescue Ambulance,40.72717,-73.2427
+ambulance,Beacon Volunteer Ambulance Corps,41.50931,-73.95735
+ambulance,Bedford-Stuyesant Volunteer Ambulance Corps,40.68998,-73.93921
+ambulance,Black River Ambulance Squad Inc.,44.01259,-75.79508
+ambulance,Blooming Grove VAC,41.42848,-74.16543
+ambulance,Boro Park Hatzalah,40.62904,-73.98738
+ambulance,Brentwood Legion Ambulance,40.77737,-73.25709
+ambulance,Brighton Volunteer Ambulance,43.11551,-77.57213
+ambulance,CPHM Emergency Corps,42.85431,-73.7709
+ambulance,Cambridge Valley Rescue Squad,43.02499,-73.37251
+ambulance,Castleton Volunteer Ambulance,42.53252,-73.73561
+ambulance,Catskills Hatzalah - Bloomingburg KYL,41.5495,-74.44351
+ambulance,Cazenovia Area Volunteer Ambulance Corps (CAVAC),42.92512,-75.84074
+ambulance,Central Islip - Hauppauge Volunteer Ambulance Corps,40.79221,-73.19817
+ambulance,Central Oneida County Volunteer Ambulance Corps,43.09338,-75.39126
+ambulance,Chappaqua Volunteer Ambulance Corps,41.1636,-73.76921
+ambulance,Chili Ambulance Station,43.10206,-77.75759
+ambulance,Community Ambulance Company,40.75451,-73.09445
+ambulance,Community Emergency Corps,43.04412,-73.85438
+ambulance,Cooperstown Medical Transport,42.44668,-74.97049
+ambulance,Cornwall Ambulance Building,41.43371,-74.03452
+ambulance,Cortland Volunteer Ambulance Corps,41.25223,-73.93239
+ambulance,Diaz Ambulance,42.08091,-73.94433
+ambulance,Durham Ambulance,42.39407,-74.13415
+ambulance,EMS Station 46,40.74502,-73.88474
+ambulance,EMS Station 52,40.76021,-73.83197
+ambulance,East Area Volunteer Emergency Services,43.07247,-76.05725
+ambulance,East Moriches Community Ambulance,40.81431,-72.75726
+ambulance,East Rochester Ambulance Corps,43.10965,-77.49591
+ambulance,Eastchester EMS,40.95159,-73.81796
+ambulance,Eastchester Volunteer Ambulance Corps,40.95141,-73.8177
+ambulance,Eden Emergency and Rescue Squad,42.65195,-78.89589
+ambulance,Edinburg Emergency Squad,43.21987,-74.10344
+ambulance,Ellenville First Aid & Rescue Squad,41.72082,-74.38753
+ambulance,Elmsford Volunteer Fire Department and Rescue,41.05501,-73.81835
+ambulance,Empress Ambulance Services,40.94989,-73.87949
+ambulance,Emstar,41.69944,-73.91752
+ambulance,Exchange Ambulance of the Islips,40.73486,-73.19238
+ambulance,FDNY EMS Station 13,40.84266,-73.93538
+ambulance,FDNY EMS Station 15,40.89104,-73.85903
+ambulance,FDNY EMS Station 18,40.84098,-73.90179
+ambulance,FDNY EMS Station 20,40.85507,-73.84419
+ambulance,FDNY EMS Station 22,40.59233,-74.13437
+ambulance,FDNY EMS Station 31,40.69507,-73.9767
+ambulance,FDNY EMS Station 32,40.67841,-73.99038
+ambulance,FDNY EMS Station 38,40.65738,-73.94186
+ambulance,FDNY EMS Station 40,40.64204,-74.00594
+ambulance,FDNY EMS Station 44,40.67416,-73.91144
+ambulance,FDNY EMS Station 45,40.73468,-73.90727
+ambulance,FDNY EMS Station 50,40.71849,-73.8072
+ambulance,FDNY EMS Station 54,40.67846,-73.74663
+ambulance,FDNY EMS Station 57,40.70021,-73.94407
+ambulance,FDNY EMS Station 58,40.64254,-73.91791
+ambulance,FDNY EMS Station 59,40.65018,-73.90208
+ambulance,FDNY EMS Station19,40.85871,-73.90407
+ambulance,FDNY Engine 168/EMS Station 23,40.55384,-74.21322
+ambulance,FDNY*EMS - Station 3,40.81785,-73.84394
+ambulance,FHVAC,40.71166,-73.85703
+ambulance,Fire Department Of New York Emergency Medical Service Station 43,40.5859,-73.96439
+ambulance,Fire Medic Co. 1,40.83979,-73.69757
+ambulance,Flushing Community Volunteer Ambulance Corps,40.75818,-73.80457
+ambulance,Fort Ann Rescue Squad,43.41407,-73.50055
+ambulance,Galway Emergency Medical Services,43.01934,-74.02156
+ambulance,Gates Ambulance Station #1,43.14539,-77.73408
+ambulance,Gates Ambulance Station #2,43.15021,-77.69296
+ambulance,Gates Ambulance Station #3,43.1893,-77.79476
+ambulance,Gotham Volunteer EMS,40.71258,-73.88525
+ambulance,Gowanda Ambulance Service,42.46353,-78.93345
+ambulance,Greater Amsterdam Volunteer Ambulance Corps,42.93911,-74.19002
+ambulance,Greater Lenox Ambulance Service,43.07987,-75.74389
+ambulance,Greece Volunteer Ambulance,43.23946,-77.69725
+ambulance,Greene County Paramedics - Hunter Station,42.21359,-74.21956
+ambulance,Greenport Rescue Squad,42.24173,-73.76852
+ambulance,Guilderland Emergency Medical Services Station 1,42.6899,-73.86187
+ambulance,Hampton Bays Voluteer Ambulance Station,40.87508,-72.5268
+ambulance,Harpur's Ferry,42.08538,-75.96467
+ambulance,Harrison Emergency Medical Services,40.99729,-73.72386
+ambulance,Hatzolah of Boro Park,40.64015,-73.98279
+ambulance,"Hatzoloh EMS of Rockland, Inc.",41.11079,-74.07069
+ambulance,Hatzoloh Volunteer Ambulance,40.61589,-73.9548
+ambulance,Hatzoloh of Williamsburg,40.70594,-73.95208
+ambulance,Hawthorne Volunteer Ambulance Corps,41.10396,-73.79449
+ambulance,Henrietta Ambulance Station,43.06886,-77.63222
+ambulance,Highland Ambulance,41.35651,-73.97055
+ambulance,Hoags Corners Volunteer Ambulance,42.55968,-73.51511
+ambulance,Honeoye Falls Mendon Ambulance,42.9556,-77.57652
+ambulance,Hoosic Valley Rescue Squad Ambulance,42.88303,-73.60007
+ambulance,Indian Lake Volunteer Ambulance,43.78323,-74.27188
+ambulance,Irvington Volunteer Ambulance Corps,41.03893,-73.86818
+ambulance,Jamaica Estates Volunteer Ambulance Corps,40.73319,-73.76305
+ambulance,Katonah and Bedford Hills Volunteer Ambulance Corps. VAC,41.24928,-73.68233
+ambulance,Kunkel Ambulance,43.10152,-75.22342
+ambulance,Kuyahoora Valley Ambulance Corps,43.22519,-75.06433
+ambulance,Lancaster Ambulance,42.91455,-78.66989
+ambulance,Larchmont Volunteer Ambulance Corps,40.93876,-73.75287
+ambulance,Lewisboro Volunteer Ambulance Corps,41.26185,-73.61225
+ambulance,LifeNet,43.99493,-76.0224
+ambulance,Lima Ambulance,42.90141,-77.62652
+ambulance,Limestone Volunteer Fire Department Ambulance Station 2,42.02625,-78.64127
+ambulance,MLSS Station #14,41.93039,-74.00189
+ambulance,Madison County EMS (MCEMS) - Hamilton,42.82181,-75.55174
+ambulance,Madison County EMS (MCEMS) - Hamilton,42.82191,-75.55159
+ambulance,Maimonides Ambulance Department,40.64444,-73.99155
+ambulance,Mamaroneck Village EMS,40.96051,-73.73578
+ambulance,Manorville Community Ambulance,40.85431,-72.82223
+ambulance,Mastic Volunteer Ambulance Company,40.80612,-72.83942
+ambulance,Medford Ambulance,40.80419,-73.00438
+ambulance,Medford Ambulance Station 2,40.80183,-72.97421
+ambulance,"Medical Transportation Services, Inc.",42.18123,-77.98039
+ambulance,Midwood Ambulance,40.5845,-73.9814
+ambulance,Mobile Life Support Services Inc. (Station 5),41.42454,-74.43418
+ambulance,Mohawk Ambulance,42.65786,-73.78104
+ambulance,Mohawk Ambulance Service,42.67161,-73.78071
+ambulance,Mohawk Ambulance Service,42.74771,-73.63272
+ambulance,Mohawk Ambulance Service,42.80801,-73.9346
+ambulance,Mohegan Volunteer Fire Association.,41.31911,-73.85857
+ambulance,Monroe Volunteer Ambulance,41.32254,-74.18642
+ambulance,Moreau EMS,43.26413,-73.65458
+ambulance,Moriah Ambulance Squad,44.06186,-73.50991
+ambulance,Mount Kisco Volunteer Ambulance Corps,41.19694,-73.73321
+ambulance,NDP Station 1,41.95938,-73.89851
+ambulance,Naples Ambulance,42.62562,-77.39477
+ambulance,New Square Ambulance,41.1435,-74.03339
+ambulance,New York Presbyterian Queens,40.75399,-73.80326
+ambulance,North Area Volunteer Ambulance Corps,43.14226,-76.12832
+ambulance,North Greenbush Ambulance,42.69344,-73.63385
+ambulance,North Salem Volunteer Ambulance Corps,41.34649,-73.64825
+ambulance,Northern Onondaga Volunteer Ambulance,43.14167,-76.20841
+ambulance,Olve First Aid Unit,41.97189,-74.22187
+ambulance,Ossining Volunteer Ambulance Corps,41.1646,-73.85723
+ambulance,Park Slope Volunteer Ambulance Corps,40.66876,-73.99392
+ambulance,Peekskill Community Volunteer Ambulance Corps,41.29261,-73.91022
+ambulance,Penfield Volunteer Ambulance,43.16693,-77.44812
+ambulance,Perinton Volunteer Ambulance,43.08162,-77.43126
+ambulance,Petersburgh Volunteer Ambulance,42.75062,-73.34415
+ambulance,Pittsford Volunteer Ambulance Corps,43.08479,-77.53908
+ambulance,Pleasantville Ambulance Corps,41.12651,-73.78236
+ambulance,Port Chester-Rye Volunteer Ambulance,41.00314,-73.67553
+ambulance,Port Jefferson Ambulance,40.93228,-73.03484
+ambulance,Pound Ridge Volunteer Ambulance Corp,41.19169,-73.55402
+ambulance,Putnam Valley Volunteer Ambulance Corps.,41.36077,-73.86823
+ambulance,RIT Ambulance,43.08412,-77.6723
+ambulance,RPI Ambulance Garage,42.72818,-73.6762
+ambulance,RPI Ambulance Station,42.72826,-73.67367
+ambulance,Rensselaer Volunteer Ambulance,42.64695,-73.73669
+ambulance,Richmond County Ambulance Service,40.63382,-74.12814
+ambulance,Richmondville Volunteer Emergency Squad,42.63569,-74.55335
+ambulance,SAVAC of SUNY Oswego,43.45467,-76.53382
+ambulance,Sag Harbor Ambulance,40.99142,-72.30227
+ambulance,Salem Rescue Squad,43.17786,-73.31594
+ambulance,Sand Lake Ambulance,42.64569,-73.60282
+ambulance,Scarsdale Ambulance Corps,40.98334,-73.77514
+ambulance,Shandaken Ambulance,42.08428,-74.31307
+ambulance,Shelter Island Ambulance,41.07504,-72.33716
+ambulance,Sleepy Hollow Volunteer Ambulance Corp,41.0844,-73.86571
+ambulance,Smithfield Eaton Volunteer Ambulance Corp,42.9005,-75.64878
+ambulance,Somers Volunteer Fire Deparatment Ambulance Corps,41.31289,-73.71781
+ambulance,South Country Ambulance Company - Station 1,40.77229,-72.94297
+ambulance,Southampton Village Volunteer Ambulance,40.8882,-72.39358
+ambulance,Southampton Volunteer Ambulance,40.91783,-72.41116
+ambulance,Spencer EMS,42.20956,-76.49617
+ambulance,Stony Brook Volunteer Ambulance Corps,40.91605,-73.12798
+ambulance,Syracuse University Ambulance,43.03832,-76.13197
+ambulance,TLC Medical Transportation Services,43.05204,-76.1346
+ambulance,Tarrytown Volunteer Ambulance,41.077,-73.86312
+ambulance,Town of Cuba Ambulance,42.21739,-78.28321
+ambulance,Town of Wallkill Volunteer Ambulance Corps,41.45677,-74.3922
+ambulance,Town of Wappinger EMS,41.58519,-73.91955
+ambulance,Tupper Lake Volunteer Ambulance and Emergency Squad,44.24445,-74.48975
+ambulance,Twin City Ambulance,42.96946,-78.65009
+ambulance,Union Volunteer Emergency Squad,42.1074,-76.02128
+ambulance,Verplank Ambulance Corp,41.25493,-73.96142
+ambulance,Vista FD Ambulance Volunteer Corp,41.21405,-73.51634
+ambulance,W F Bruen Rescue Squad,42.62006,-73.70301
+ambulance,Warrensburg EMS,43.49619,-73.77225
+ambulance,Waterford Rescue Squad,42.79132,-73.67958
+ambulance,West Glens Falls Emergency Squad,43.30225,-73.67641
+ambulance,Western Wayne Ambulance,43.13797,-77.27605
+ambulance,Williamson Volunteer Ambulance Service,43.22928,-77.1899
+ambulance,Worcester Fire EMS,42.59227,-74.75214
+ambulance,Yorktown Volunteer Ambulance Corps,41.294,-73.81215
+fire,,40.51266,-74.23887
+fire,,40.55393,-74.2133
+fire,,40.55397,-74.21322
+fire,,40.55401,-74.21315
+fire,,40.55412,-74.1756
+fire,,40.61582,-73.9547
+fire,,40.61586,-73.95471
+fire,,40.61589,-73.95471
+fire,,40.61592,-73.95472
+fire,,40.61596,-73.95473
+fire,,40.61599,-73.95473
+fire,,40.63963,-73.66096
+fire,,40.63982,-73.19788
+fire,,40.64096,-73.61088
+fire,,40.64591,-73.63602
+fire,,40.64714,-73.15553
+fire,,40.65247,-73.61193
+fire,,40.65627,-73.59148
+fire,,40.65784,-73.69513
+fire,,40.65784,-73.69512
+fire,,40.65994,-73.63683
+fire,,40.6613,-73.55166
+fire,,40.66842,-73.71664
+fire,,40.67308,-73.67354
+fire,,40.67985,-73.61508
+fire,,40.69299,-73.59827
+fire,,40.69525,-73.61714
+fire,,40.69998,-73.6904
+fire,,40.70429,-73.69616
+fire,,40.70541,-73.48344
+fire,,40.70645,-73.38631
+fire,,40.7076,-73.70864
+fire,,40.7091,-73.6054
+fire,,40.70974,-73.62642
+fire,,40.71002,-74.00532
+fire,,40.71003,-74.00533
+fire,,40.7102,-73.5547
+fire,,40.71326,-73.59369
+fire,,40.7193,-73.39325
+fire,,40.72456,-73.67199
+fire,,40.72686,-73.99254
+fire,,40.728,-74.00326
+fire,,40.72935,-73.2599
+fire,,40.73072,-73.68998
+fire,,40.73109,-73.18922
+fire,,40.73188,-73.49607
+fire,,40.73303,-73.69719
+fire,,40.73817,-73.79335
+fire,,40.73895,-73.47993
+fire,,40.73973,-73.66495
+fire,,40.7412,-73.12708
+fire,,40.74536,-73.05291
+fire,,40.74973,-73.60689
+fire,,40.75048,-73.19566
+fire,,40.75055,-73.5765
+fire,,40.75064,-73.29095
+fire,,40.75631,-73.58541
+fire,,40.75903,-73.48814
+fire,,40.76541,-73.10864
+fire,,40.76752,-73.01636
+fire,,40.76786,-73.5227
+fire,,40.77759,-73.51008
+fire,,40.77832,-73.00533
+fire,,40.79082,-73.34045
+fire,,40.79943,-73.50229
+fire,,40.80477,-73.40991
+fire,,40.82097,-73.94174
+fire,,40.82175,-73.95087
+fire,,40.8229,-73.86936
+fire,,40.82624,-73.49967
+fire,,40.8276,-73.10626
+fire,,40.82826,-73.46235
+fire,,40.84942,-73.35804
+fire,,40.85186,-73.88765
+fire,,40.85606,-73.90453
+fire,,40.87038,-73.88671
+fire,,40.87091,-72.99848
+fire,,40.87144,-72.99765
+fire,,40.89291,-73.11132
+fire,,40.89415,-73.23954
+fire,,40.90027,-73.19904
+fire,,40.90048,-73.32818
+fire,,40.91322,-73.84474
+fire,,40.92727,-73.78978
+fire,,40.93566,-73.83242
+fire,,40.93873,-73.75303
+fire,,40.93877,-73.75297
+fire,,40.93884,-73.75282
+fire,,40.94344,-73.06781
+fire,,40.95593,-73.89562
+fire,,40.98395,-73.87302
+fire,,40.99738,-73.72375
+fire,,40.9974,-73.7238
+fire,,40.99858,-73.8165
+fire,,41.0146,-73.73688
+fire,,41.03507,-73.67482
+fire,,41.04648,-73.95443
+fire,,41.06034,-73.85347
+fire,,41.08444,-73.86556
+fire,,41.08501,-73.85939
+fire,,41.09277,-73.92818
+fire,,41.1038,-73.79464
+fire,,41.10387,-73.79468
+fire,,41.10395,-73.79467
+fire,,41.10399,-73.79468
+fire,,41.10867,-74.02225
+fire,,41.11131,-74.07083
+fire,,41.12377,-74.16867
+fire,,41.12591,-73.6962
+fire,,41.12603,-73.69601
+fire,,41.12647,-73.78241
+fire,,41.16358,-73.76937
+fire,,41.16468,-73.85732
+fire,,41.19456,-74.01171
+fire,,41.1948,-73.88243
+fire,,41.19481,-73.88259
+fire,,41.19488,-73.88268
+fire,,41.19668,-73.73286
+fire,,41.19672,-73.73289
+fire,,41.19676,-73.73288
+fire,,41.19694,-73.73313
+fire,,41.19698,-73.73312
+fire,,41.20335,-73.64302
+fire,,41.214,-73.5164
+fire,,41.21404,-73.51641
+fire,,41.21407,-73.51642
+fire,,41.21409,-73.51643
+fire,,41.2141,-73.51625
+fire,,41.21417,-73.51645
+fire,,41.21418,-73.51631
+fire,,41.21421,-73.51647
+fire,,41.21422,-73.51632
+fire,,41.24922,-73.68238
+fire,,41.24927,-73.68239
+fire,,41.2493,-73.68239
+fire,,41.24936,-73.68238
+fire,,41.25223,-73.9325
+fire,,41.25227,-73.93242
+fire,,41.25229,-73.93237
+fire,,41.25495,-73.9613
+fire,,41.255,-73.96135
+fire,,41.25502,-73.96138
+fire,,41.25503,-73.96141
+fire,,41.25506,-73.96145
+fire,,41.25544,-73.68487
+fire,,41.29243,-73.91025
+fire,,41.29244,-73.91021
+fire,,41.29263,-73.91036
+fire,,41.29264,-73.91031
+fire,,41.29267,-73.91028
+fire,,41.29685,-74.46576
+fire,,41.30039,-74.55962
+fire,,41.31268,-73.71746
+fire,,41.31272,-73.71747
+fire,,41.31281,-73.71753
+fire,,41.31285,-73.71754
+fire,,41.31289,-73.71755
+fire,,41.31294,-73.71789
+fire,,41.31894,-73.85856
+fire,,41.31898,-73.8585
+fire,,41.31905,-73.8585
+fire,,41.31909,-73.85845
+fire,,41.31912,-73.85841
+fire,,41.31915,-73.85837
+fire,,41.31918,-73.85834
+fire,,41.35982,-74.27582
+fire,,41.37627,-73.72624
+fire,,41.38404,-73.97828
+fire,,41.3895,-74.14265
+fire,,41.39767,-73.96791
+fire,,41.39867,-73.6197
+fire,,41.41911,-73.95667
+fire,,41.42635,-74.15705
+fire,,41.4562,-74.05352
+fire,,41.45665,-74.72057
+fire,,41.48568,-74.36242
+fire,,41.504,-74.09218
+fire,,41.51169,-74.3894
+fire,,41.60807,-75.05945
+fire,,41.66112,-74.79759
+fire,,41.70023,-73.91732
+fire,,41.73277,-74.67487
+fire,,41.73878,-73.58045
+fire,,41.78549,-73.93316
+fire,,41.7855,-73.93309
+fire,,41.79719,-74.1789
+fire,,41.92133,-73.98464
+fire,,42.0381,-77.76724
+fire,,42.04324,-77.54561
+fire,,42.05886,-73.91223
+fire,,42.07098,-73.94865
+fire,,42.08214,-76.88135
+fire,,42.08648,-78.42951
+fire,,42.09471,-78.50008
+fire,,42.09897,-76.07382
+fire,,42.10018,-79.32556
+fire,,42.10501,-76.26384
+fire,,42.12136,-77.5022
+fire,,42.12615,-75.64688
+fire,,42.14105,-76.02689
+fire,,42.15471,-77.79562
+fire,,42.15756,-78.70712
+fire,,42.17145,-78.94955
+fire,,42.17288,-76.73453
+fire,,42.18126,-77.14172
+fire,,42.19299,-79.24798
+fire,,42.19301,-79.24802
+fire,,42.19304,-79.24806
+fire,,42.19306,-79.24808
+fire,,42.19456,-79.4112
+fire,,42.19481,-79.41103
+fire,,42.20684,-79.46752
+fire,,42.20709,-79.46751
+fire,,42.20835,-78.13376
+fire,,42.22461,-78.03087
+fire,,42.2447,-74.38
+fire,,42.26363,-79.2589
+fire,,42.26363,-79.25887
+fire,,42.26363,-79.25884
+fire,,42.3054,-78.35035
+fire,,42.3246,-77.66123
+fire,,42.33187,-77.31411
+fire,,42.36008,-74.04789
+fire,,42.39402,-77.62737
+fire,,42.40845,-74.61774
+fire,,42.40927,-77.42024
+fire,,42.41571,-74.02127
+fire,,42.4489,-78.0138
+fire,,42.51119,-76.87597
+fire,,42.53052,-75.09088
+fire,,42.53773,-78.41919
+fire,,42.58885,-76.13291
+fire,,42.59343,-76.9595
+fire,,42.6088,-76.82405
+fire,,42.62659,-79.08997
+fire,,42.62924,-77.59766
+fire,,42.64399,-73.60683
+fire,,42.6671,-76.61793
+fire,,42.67714,-73.8011
+fire,,42.67844,-75.5004
+fire,,42.68276,-76.95577
+fire,,42.72884,-77.87484
+fire,,42.7508,-78.84127
+fire,,42.75201,-76.83219
+fire,,42.7685,-78.52903
+fire,,42.78943,-77.51731
+fire,,42.80375,-76.26418
+fire,,42.83131,-74.81336
+fire,,42.85192,-76.74871
+fire,,42.85322,-76.46393
+fire,,42.85366,-76.46322
+fire,,42.85499,-73.92442
+fire,,42.86873,-76.98353
+fire,,42.87703,-78.02271
+fire,,42.88506,-74.21626
+fire,,42.90389,-77.53927
+fire,,42.91689,-76.54512
+fire,,42.93079,-75.37651
+fire,,42.93337,-75.46638
+fire,,42.94797,-78.87654
+fire,,42.95064,-73.90713
+fire,,42.95077,-73.90732
+fire,,42.96457,-76.60631
+fire,,42.96482,-78.70224
+fire,,42.96499,-78.70205
+fire,,43.00742,-78.20743
+fire,,43.00879,-77.46764
+fire,,43.01044,-73.78912
+fire,,43.03178,-77.33098
+fire,,43.03762,-76.43125
+fire,,43.0416,-78.80032
+fire,,43.05029,-75.8664
+fire,,43.05373,-75.50431
+fire,,43.05447,-78.06129
+fire,,43.0727,-76.0574
+fire,,43.08217,-73.78124
+fire,,43.08248,-73.78121
+fire,,43.09981,-76.24782
+fire,,43.10028,-76.24819
+fire,,43.10667,-74.26472
+fire,,43.11421,-77.07936
+fire,,43.11773,-78.51765
+fire,,43.12699,-75.21018
+fire,,43.15895,-78.43832
+fire,,43.16899,-78.88058
+fire,,43.16899,-77.70194
+fire,,43.21119,-75.45256
+fire,,43.22235,-77.375
+fire,,43.22388,-75.40028
+fire,,43.22499,-76.82351
+fire,,43.24279,-78.53324
+fire,,43.25226,-77.73409
+fire,,43.2697,-76.99712
+fire,,43.327,-75.18738
+fire,,43.3315,-78.5555
+fire,,43.42855,-74.49799
+fire,,43.44252,-75.20722
+fire,,43.45882,-75.46346
+fire,,43.52349,-73.25376
+fire,,43.56287,-75.4294
+fire,,43.69204,-73.98295
+fire,,43.7686,-74.81802
+fire,,43.85428,-74.43501
+fire,,43.89436,-75.38935
+fire,,43.97095,-75.89644
+fire,,44.04293,-75.80145
+fire,,44.28732,-75.62028
+fire,,44.37863,-73.72467
+fire,,44.5546,-74.93713
+fire,,44.55467,-74.93716
+fire,,44.55477,-74.93687
+fire,,44.55479,-74.93732
+fire,,44.55481,-74.93692
+fire,,44.55494,-74.93707
+fire,,44.57589,-73.51737
+fire,,44.65264,-73.45895
+fire,,44.96775,-74.65013
+fire,174th Air National Guard Fire Station,43.10261,-76.10516
+fire,"3-G Volunteer Fire Company, Brantingham Station",43.68921,-75.29265
+fire,A. B. Shaw Fire Company Inc.,42.22303,-73.73538
+fire,A.E. Phelps Engine Company,43.95127,-73.42945
+fire,A.E. Phelps Station 2,43.92202,-73.53858
+fire,AE Crandall,42.25344,-77.79118
+fire,Active Hose Company No. 2,43.03415,-78.87669
+fire,Adams Fire Company Station 2,43.07075,-78.83663
+fire,Adams Fire Department,43.80959,-76.0242
+fire,Adams Fire Dept,43.08075,-78.86542
+fire,Addison Fire Station Number 1,42.10474,-77.23516
+fire,"Advance Hook, Ladder And Engine Company Number 1",40.66944,-73.52917
+fire,Airport Fire Dept,43.11775,-77.67353
+fire,Akron Fire Department,43.01981,-78.50275
+fire,Albany Engine Company Number 1,42.65931,-73.76858
+fire,Albany FD Engine 9,42.64155,-73.77964
+fire,Albany Fire Department Arbor Hill,42.66457,-73.75335
+fire,Albany International Airport Air Rescue and Firefighting Facility,42.74196,-73.80756
+fire,"Albertson Hook & Latter, Engine & Hose Co. 1",40.76552,-73.65367
+fire,Alert Fire Company,40.80151,-73.73486
+fire,Alexandria Bay Village Fire,44.337,-75.90679
+fire,Alfred Station Fire Company,42.26851,-77.75986
+fire,Allegany Indian Reservation Volunteer Fire Department,42.15328,-78.7639
+fire,Allentown Volunteer Fire Department,42.08497,-78.06257
+fire,Alplaus Volunteer Fire District,42.85567,-73.89933
+fire,Altamont Fire Department,42.70282,-74.02495
+fire,Alton Fire Department,43.21025,-76.98105
+fire,Amagansett Fire Department,40.97925,-72.13486
+fire,Amber Volunteer Fire Department,42.88501,-76.29253
+fire,Amity Rescue Squad and Off-Duty,42.2323,-78.0278
+fire,Amsterdam Fire Department,42.93809,-74.19043
+fire,Ancram Fire Company,42.05015,-73.63669
+fire,Angelica Village Fire Department,42.30712,-78.0207
+fire,Antwerp Fire Department,44.19854,-75.60642
+fire,Apalachin Fire Department,42.06846,-76.15649
+fire,Appalachian Fire District Station #2,42.06226,-76.1198
+fire,"Apulia Fire Company, Inc",42.8172,-76.07757
+fire,Argyle Hose Company Number 3,40.69611,-73.33556
+fire,Arkville Fire Department,42.14828,-74.61857
+fire,Arlington Fire District Croft Corners Fire Company,41.6586,-73.92907
+fire,Arlington Fire Station HQ,41.69662,-73.8879
+fire,Armonk Fire Department,41.12623,-73.69626
+fire,Armonk Fire Department,41.12636,-73.69622
+fire,Armor Fire Dept.,42.73461,-78.81313
+fire,Arvin Hart,42.93931,-73.71302
+fire,Arvin Hart Fire Company Stillwater Fire District Riverside Station 4,42.91605,-73.68094
+fire,Arvin Hart Fire Company Stillwater Fire District Station 3,42.98764,-73.69464
+fire,Ashland Volunteer Fire Department,42.30444,-74.33526
+fire,Ashville Fire Department,42.09417,-79.37417
+fire,Ashville/Stow Fire Station Number 1,42.15382,-79.4097
+fire,Athens Volunteer Fire Department,42.26092,-73.81454
+fire,Atlantic Beach Fire Rescue,40.59185,-73.7366
+fire,Atlantic Hook & Ladder Co. 1,40.8308,-73.69806
+fire,Atlantic Hook & Ladder Co. 1 Annex,40.84426,-73.69366
+fire,Atlantic Steamer Fire Company No. 1,40.87216,-73.52972
+fire,Attica Fire Department,42.86478,-78.28321
+fire,Auburn FIre Department Headquarters,42.93593,-76.56276
+fire,Aurora Volunteer Fire Dept,42.75797,-76.70317
+fire,Austerlitz Volunteer Fire Company,42.30919,-73.47392
+fire,Averill Park Volunteer Fire Department,42.63037,-73.54926
+fire,Avon Fire Department,42.91117,-77.74556
+fire,Bainbridge Fire Department,42.2939,-75.48054
+fire,Baldwin Fire Department,40.65244,-73.61188
+fire,Banksville Independent Fire Co,41.14491,-73.64245
+fire,Barnard Fire Department,43.22595,-77.64324
+fire,Batavia Fire Department,42.99587,-78.18738
+fire,Bay Ridge Volunteer Fire,43.37873,-73.64453
+fire,Bay Shore Fire Department - Station No 1,40.72066,-73.26352
+fire,Bay Shore Fire Department Headquarters,40.72936,-73.25989
+fire,Bayville Fire Company Number 1,40.90704,-73.55084
+fire,Beacon Hose Company Number 1,41.50105,-73.96108
+fire,Beaver Dams Fire Department,42.29019,-76.95998
+fire,Becraft Pumper Co. No. 2,42.20033,-73.81127
+fire,Bedford Fire Department,41.20347,-73.64288
+fire,Bedford Hills Fire Department,41.23562,-73.70113
+fire,Belfast Fire Department,42.34426,-78.11107
+fire,Bellerose Fire Department,40.72264,-73.71623
+fire,Bellerose Terrace FD,40.72291,-73.7241
+fire,Bellmore Engine Company Number 2,40.6575,-73.52216
+fire,Bellona Fire District,42.75776,-77.01553
+fire,Bellport Fire Department,40.75864,-72.93829
+fire,Belmont Fire Department,42.22461,-78.0308
+fire,Bemus Point Fire Department,42.15855,-79.3924
+fire,Bergholz Fire Department,43.10262,-78.91165
+fire,Berkshire Volunteer Fire Department,43.03912,-74.31365
+fire,Berksire Fire Station No 2,43.01063,-74.32816
+fire,Berlin Fire Department,42.69252,-73.36983
+fire,Best-Luther Fire Department,42.60013,-73.64686
+fire,Best-Luther Fire Department,42.6191,-73.63806
+fire,Bethpage Fire Station 5,40.72407,-73.48559
+fire,Beukendaal Fire Department District 5,42.84971,-73.97936
+fire,Big Indian - Oliverea Fire Company,42.10266,-74.44217
+fire,Big Tree Volunter Fire Department,42.77975,-78.82433
+fire,Binghamton Central Fire Station,42.09911,-75.9073
+fire,Binghamton Engine Company Number 9,42.09583,-75.8925
+fire,Binghamton Fire Department,42.10186,-75.90134
+fire,Binghamton Fire Station Number 2,42.1107,-75.90368
+fire,Binghamton Fire Station Number 7,42.10667,-75.92667
+fire,Binghamton West Side Fire Station,42.104,-75.93126
+fire,Black River Fire Department Inc.,44.01691,-75.80279
+fire,Blauvelt Volunteer Fire Company,41.06072,-73.95789
+fire,Bloomingburg Joint Fire District,41.55719,-74.44578
+fire,Bloomville Fire Department,42.3356,-74.81145
+fire,Boght Community Fire District,42.77648,-73.74821
+fire,Bolivar Fire Department,42.06396,-78.16791
+fire,Bolton Volunteer Fire Company - Station 1,43.56037,-73.65458
+fire,Boonville Fire Department,43.4823,-75.33291
+fire,Boonville Fire Station,43.48249,-75.33302
+fire,Boston Volunteer Fire Company,42.62838,-78.73883
+fire,Bouton Road Station,42.72699,-73.6777
+fire,Bowmansville Vol Fire Co Station 1,42.94268,-78.68607
+fire,Brentwood Fire Department,40.77909,-73.24722
+fire,Brentwood Fire Department Engine Co 1,40.77178,-73.22646
+fire,Brentwood Fire Department Engine Co 2,40.79855,-73.25107
+fire,Brentwood Fire Department Engine Co 6,40.77263,-73.27793
+fire,Brevator Station,42.67709,-73.80132
+fire,Brewerton Fire Department,43.23576,-76.14062
+fire,Briarcliff Manor Fire Department,41.14896,-73.82879
+fire,Briarcliff Manor Fire Department - Scarborough Engine Company,41.13826,-73.85761
+fire,Bridgehampton Fire Station,40.93429,-72.30579
+fire,Bridgeport Volunteer Fire Department,43.15564,-75.96676
+fire,Bridgewater Fire Company,42.87995,-75.25448
+fire,Brighton Fire Department Station #1,43.12821,-77.52786
+fire,Brighton Fire Department Station #2,43.12606,-77.5664
+fire,Brighton Fire Department Station #3,43.14955,-77.53567
+fire,Brighton Fire Station Number 1,42.99254,-78.84091
+fire,Brighton Volunteer Fire,42.99022,-78.8721
+fire,Brighton Volunteer Fire Company,43.01504,-78.83525
+fire,Bristol Fire Company,41.15864,-73.76457
+fire,Broad Channel Volunteer Fire Department,40.60803,-73.81843
+fire,Broad Street Fire Station,43.30595,-73.65361
+fire,Broadalbin-Kennyetto Fire Company,43.05748,-74.18829
+fire,Brockport Fire Department,43.21504,-77.93721
+fire,Brocton Fire Department,42.39262,-79.44197
+fire,Brookhaven Fire Department - Station No. 1,40.80176,-72.87046
+fire,Brooktondale Volunteer Fire Company,42.38492,-76.37079
+fire,Broome Volunteer Emergency Squad,42.10237,-75.89933
+fire,Brunswick Fire Company #1,42.73958,-73.65631
+fire,Buchanan Fire Department,41.26114,-73.93549
+fire,"Buffalo Engine 2, B56, Marshals",42.89711,-78.87766
+fire,Buffalo Fire Department E-1 L-2,42.88214,-78.87362
+fire,Buffalo Fire Department Engine 20 (Fireboat),42.87212,-78.87269
+fire,Buffalo Fire Department Engine 31/Ladder 14,42.91058,-78.81426
+fire,Buffalo Fire Department Engine 36 Ladder 13,42.9482,-78.87642
+fire,Buffalo Fire Department Engine No. 32/L5,42.87652,-78.85058
+fire,Buffalo Fire Department Headquarters,42.88752,-78.88091
+fire,Buffalo Fire Dept. Engine 22,42.8966,-78.81841
+fire,Buffalo Fire Engine 25/Ladder 10/6th Battalion,42.86199,-78.81924
+fire,Buffalo Fire Station E19,42.92752,-78.8911
+fire,Buffalo Fire Station E21/L6/R1,42.90843,-78.85357
+fire,Buffalo Fire Station E26,42.94806,-78.90269
+fire,Buffalo Fire Station E28,42.89,-78.8048
+fire,Buffalo Fire Station E3/3rd Batt,42.89007,-78.85156
+fire,Buffalo Fire Station E33,42.92056,-78.83982
+fire,Buffalo Fire Station E35/L15,42.87245,-78.82059
+fire,Buffalo Fire Station E37/L4/4th Batt,42.91287,-78.88351
+fire,Buffalo Fire Station E38/7th Batt,42.94425,-78.85753
+fire,Buffalo Fire Station E4,42.83878,-78.80819
+fire,Buffalo Fire Station Engine 23,42.94275,-78.8141
+fire,Buffalo Fire Station Engine 34 / Ladder 7 Quarters,42.94352,-78.83385
+fire,Buffalo Niagara International Airport Fire Station,42.93964,-78.72311
+fire,Bullville Volunteer,41.54343,-74.36966
+fire,Burnt Hills Fire Department,42.91104,-73.8981
+fire,Burnt Hills Fire Department Station 2,42.95071,-73.90719
+fire,Bushnell's Basin Fire Department,43.06201,-77.47515
+fire,Buskirk Volunteer Fire Department,42.95595,-73.4335
+fire,Busti Fire Department,42.03769,-79.28304
+fire,C H Graham Hose Co,42.5473,-74.829
+fire,CIRVFD,42.53582,-78.99074
+fire,Cadyville Fire Department,44.69733,-73.63397
+fire,Cambridge Fire Department,43.02438,-73.37206
+fire,Cambridge Fire Department,43.02784,-73.38235
+fire,Camden Fire Station,43.33611,-75.74644
+fire,Campville Fire Station 1,42.08834,-76.1483
+fire,Campville Fire Station 2,42.12879,-76.18114
+fire,Canajoharie Vol. Fire Department,42.90647,-74.57489
+fire,Canandaigua Fire Department,42.88264,-77.27696
+fire,Canastota Volunteer Fire Department,43.07789,-75.75025
+fire,Canton Fire & Rescue,44.60234,-75.17716
+fire,Canton Fire & Rescue,44.60235,-75.17722
+fire,Capen Hose Company Number 4,43.20973,-77.94
+fire,Carman Fire Department,42.7801,-73.9322
+fire,Caroga Lake Volunteer Fire Department,43.13773,-74.47935
+fire,Carthage Fire Department,43.9775,-75.60889
+fire,Cassadaga Fire Department,42.34267,-79.31109
+fire,Castile Fire Department,42.6337,-78.048
+fire,Castleton Fire Department,42.52949,-73.75559
+fire,Cataract Engine & Hose,41.39999,-74.32427
+fire,Catskill Fire Company,42.21321,-73.88011
+fire,Cattaraugus Volunteer Fire District,42.32075,-78.86429
+fire,Cayuga Heights Fire Co. No. 1,42.46784,-76.47845
+fire,Cazenovia Fire Department,42.93026,-75.85053
+fire,Cedar Grove Fire Comany,42.09558,-73.97254
+fire,Celoron Fire Department,42.10731,-79.28323
+fire,Celoron Fire Department,42.10739,-79.28346
+fire,Center Moriches Fire Department,40.80048,-72.79107
+fire,Centereach Fire Department HQ,40.85638,-73.08987
+fire,Centereach Fire Department Station 2,40.86303,-73.11353
+fire,Centereach Fire Department Station 3,40.86779,-73.07543
+fire,Centerport Fire Department Headquarters,40.88727,-73.36775
+fire,Centerville Fire Company,42.08384,-74.01346
+fire,Central Fire Station,41.92794,-73.9974
+fire,Central Fire Station,42.53167,-75.5211
+fire,Central Islip Fire Department,40.78523,-73.20127
+fire,Central Islip Fire Station 2,40.79992,-73.21056
+fire,Central Islip Fire Station 3,40.77926,-73.19081
+fire,Central Islip Fire Station 4,40.80052,-73.16873
+fire,Central Square Fire Department,43.28796,-76.14732
+fire,Champlain Fire Department,44.98645,-73.44156
+fire,Charlton Volunteer Fire Department,42.93389,-73.96833
+fire,Chateaugay Fire Department,44.9267,-74.0784
+fire,Chautauqua Volunteer Fire Department,42.20693,-79.4676
+fire,Chelsea Fire District - Station 2,41.52765,-73.96616
+fire,Chelsea Fire Station #1,41.55239,-73.96703
+fire,Chester Fire Department,41.35976,-74.27589
+fire,Chili Fire Department Inc. Company # 1 (Headquarters),43.10427,-77.74934
+fire,Chili Fire Department Inc. Company # 2,43.11734,-77.80431
+fire,Chili Fire Department Inc. Company # 3,43.11773,-77.72143
+fire,Chili Fire Department Inc. Company # 4,43.08611,-77.69161
+fire,Chittenango Fire Department,43.05028,-75.86639
+fire,Churchtown Firehouse,42.17736,-73.71894
+fire,Cicero Fire Department,43.17635,-76.12025
+fire,City of Beacon Fire Department,41.50747,-73.97772
+fire,City of Hudson Fire Department,42.24983,-73.78086
+fire,Clarence Center Vol. Fire Co.,43.01021,-78.63945
+fire,Clarence Fire District No. 1,42.97844,-78.60335
+fire,Clark Mills Volunteer Fire Department,43.09198,-75.37694
+fire,Claryville Fire Department - West Branch Station,41.97606,-74.52068
+fire,Clay Fire Department Headquarters,43.18694,-76.21065
+fire,Clay Fire Station 3,43.16349,-76.1591
+fire,Cleveland Hill Fire Department No.6,42.94533,-78.78309
+fire,"Clifton Fire Department, Inc.",43.05555,-77.81444
+fire,Clifton Park Fire Department,42.86542,-73.77294
+fire,Clifton Springs Fire Department,42.96674,-77.13958
+fire,Clinton Fire Department,43.04972,-75.3787
+fire,Clinton Fire Dept. No. 2,43.03904,-75.38891
+fire,Clinton Heights Community Hose Fire Company,42.62134,-73.7317
+fire,Clyde Fire Department,43.08286,-76.86935
+fire,Cobleskill Volunteer Fire Department,42.67773,-74.48134
+fire,Coeymans Fire Company No. 1,42.47384,-73.79925
+fire,Coeymans Hollow Volunteer Fire Department,42.47264,-73.89543
+fire,Cohoes Fire Department Central Station,42.76881,-73.70416
+fire,Cohoes Fire Department Hill Station,42.77985,-73.72196
+fire,Cohoes Fire Department Raymond K. LaMora Island Station,42.77336,-73.69274
+fire,Cold Spring Fire Company No. 1,41.4192,-73.95678
+fire,Cold Spring Harbor Fire Department,40.86975,-73.46033
+fire,Cold Spring Harbor Fire District,40.86976,-73.4602
+fire,Coldspring Volunteer Fire Department,42.10816,-78.90932
+fire,Colonie Fire Department,42.71976,-73.8345
+fire,Colton Volunteer Fire Department,44.55476,-74.93708
+fire,Columbia Engine Company Number 1,41.11528,-74.05139
+fire,Columbia Engine and Hose Company Number 2,40.9601,-73.73124
+fire,Commack Fire Department,40.84328,-73.29662
+fire,Commack Fire Department Station 2,40.84004,-73.33423
+fire,Commack Fire Station 3,40.82699,-73.2842
+fire,Commack Fire Station 4,40.85592,-73.2665
+fire,Conesus Fire Department,42.72547,-77.67362
+fire,Conewango Fire Department,42.23974,-79.02864
+fire,Conklin Volunteer Fire Department,42.03436,-75.80839
+fire,Continental Village Fire Department,41.32927,-73.91501
+fire,Cooperstown Fire Department,42.70064,-74.92768
+fire,Copake Fire Company,42.10695,-73.55583
+fire,Copake Fire Company No. 1,42.17338,-73.5823
+fire,Copenhagen Fire Department,43.8952,-75.67581
+fire,Coram FD Sta 3,40.90246,-72.98568
+fire,Coram Fire Department,40.87183,-72.99785
+fire,Coram Fire Department Sta. 2,40.89095,-73.01342
+fire,Corning Fire Department,42.14749,-77.05187
+fire,Cortland Central Fire Station,42.59911,-76.17897
+fire,Cortlandt Engine Company Number 1,41.25371,-73.93236
+fire,Cortlandt Hook and Ladder Company Number 1,41.2915,-73.92317
+fire,Cortlandville Fire Department,42.57962,-76.21075
+fire,Cossayuna Fire Volunteer Department,43.18529,-73.42528
+fire,Cottekill Fire Company,41.85478,-74.10768
+fire,Coxsackie Fire Station Number 1,42.35278,-73.79972
+fire,Coxsackie Fire Station Number 2,42.35111,-73.79583
+fire,Coxsackie Fire Station Number 3,42.36028,-73.81778
+fire,Croton Falls Volunteer Fire Department,41.34363,-73.65667
+fire,Cuba Fire Department,42.21835,-78.27292
+fire,Cuddebackville Fire District,41.46442,-74.59222
+fire,Culver Station,43.20212,-77.56123
+fire,Cumberland Head Fire Dept.,44.72433,-73.41803
+fire,Cutchogue Fire Department,41.00989,-72.48485
+fire,Cuyler Fire Department,42.73662,-75.95199
+fire,Cuylerville Fire Department,42.77838,-77.87143
+fire,D. M. Hamilton Steamer Company #2,42.35639,-73.80619
+fire,Danby Volunteer Fire Company,42.35719,-76.48327
+fire,Daniel P Hays Hose Company,41.14089,-73.77857
+fire,Dannemora Fire Department,44.72213,-73.72467
+fire,Dansville Fire Department,42.56174,-77.69948
+fire,David B. Roche Volunteer Fire Co.,41.21694,-74.01547
+fire,Davis Fire Company Number 1,42.10609,-76.02145
+fire,Davis Park Fire Department,40.68459,-73.00393
+fire,Dayton Fire Hall,42.41362,-78.98037
+fire,De Ruyter Tioughnioga Fire Dept,42.75734,-75.88562
+fire,DeWitt Firehouse,43.03434,-76.06562
+fire,Deansboro Fire Department,42.99218,-75.4291
+fire,Deer Park Fire Department,40.75924,-73.32585
+fire,Defreestville Volunteer Fire Company,42.67291,-73.692
+fire,Delevan Fire Department,42.48814,-78.48111
+fire,Delevan Fire Department,42.48818,-78.48115
+fire,Delhi Fire Department,42.28688,-74.91241
+fire,Delmar Fire District Station,42.62186,-73.83537
+fire,Delphi Falls Fire Department,42.8808,-75.91315
+fire,Dewittville Volunteer Fire Department,42.23746,-79.44619
+fire,Dikeman Engine and Hose Company,41.39099,-74.34065
+fire,Dix Hills Fire Dept,40.7985,-73.3211
+fire,Dolgeville Municipal Hall And Fire Station,43.10583,-74.77028
+fire,Duane Fire Department,44.65904,-74.26668
+fire,Duanesburg Volunteer Fire Company,42.76038,-74.13759
+fire,Dunkirk Fire Department Headquarters,42.48389,-79.33667
+fire,Dunkirk Fire Department Hose 4,42.4767,-79.32169
+fire,Dunkirk Fire Department Hose Company Number 4,42.48306,-79.31833
+fire,Dutchess Junction Fire Station,41.47966,-73.97276
+fire,Dyke Street Engine Company Number 2,42.11833,-77.93639
+fire,Eagle Mills Fire Department,42.73163,-73.59356
+fire,East Amherst Fire Co. Station 1,43.01618,-78.69758
+fire,East Amherst Fire Co. Station 2,42.99491,-78.71759
+fire,East Aurora Fire Department,42.76715,-78.62318
+fire,East Berne Vol. Fire Company,42.61252,-74.0695
+fire,East Brentwood Fire Department,40.78933,-73.23045
+fire,East Campbell Fire Department,42.22275,-77.13694
+fire,East Concord Fire Department,42.55168,-78.64106
+fire,East End Fire Station,43.04472,-77.07972
+fire,East Fishkill Fire Department,41.55191,-73.79178
+fire,East Greenbush Fire Department No. 3 Main Station,42.58851,-73.70042
+fire,East Greenbush Fire Department No. 3 North Station,42.62018,-73.69811
+fire,East Greenbush Fire Department No. 3 Park Station,42.59457,-73.72059
+fire,East Hampton Fire Department Northwest Sub-Station,40.98177,-72.21716
+fire,East Islip Fire Department,40.7311,-73.18918
+fire,East Marion Volunteer Fire Department,41.12751,-72.34099
+fire,East Meadow Fire Department Head Quaters,40.71919,-73.56308
+fire,East Meadow Fire Department Headquarters,40.7191,-73.56306
+fire,East Meadow Fire Department Station 1,40.71536,-73.56093
+fire,East Meadow Fire Station #3,40.73328,-73.53869
+fire,East Meadow Fire Station #4,40.73872,-73.55286
+fire,East Meadow Fire Station Number 1,40.71538,-73.56093
+fire,East Meadow Fire Station Number 2,40.7102,-73.55471
+fire,East Northport Fire Department,40.87889,-73.32611
+fire,East Norwich Volunteer Fire Company #1,40.84632,-73.53581
+fire,East Otto Fire Department,42.38947,-78.75478
+fire,East Quogue Fire Department,40.84326,-72.57858
+fire,East Randolph Fire Department,42.17144,-78.94955
+fire,East Rochester Fire Department,43.1118,-77.48621
+fire,East Rockaway Fire Department Rescue Flood Light,40.64254,-73.66567
+fire,East Schodack Fire Department No. 1,42.56495,-73.62918
+fire,East Seneca Fire District #4,42.83761,-78.71257
+fire,East Syracuse Volunteer Fire Department,43.06437,-76.07053
+fire,East Williston Fire Department,40.75656,-73.63898
+fire,Eastchester Fire Department,40.95142,-73.8182
+fire,Eastchester Fire Department North End,40.97344,-73.80287
+fire,Easton Fire Company,42.99288,-73.55159
+fire,Eastport Fire Department,40.82743,-72.73115
+fire,Eaton Fire Department,42.85047,-75.61132
+fire,Eatons Neck Fire Department,40.93724,-73.39689
+fire,Eden Volunteer Fire Department,42.65215,-78.89583
+fire,Edinburg Fire House,43.21786,-74.10427
+fire,Edwards Volunteer Fire Department,44.32422,-75.25504
+fire,Eggertsville Fire Co.,42.97641,-78.8121
+fire,Egypt Fire Department,43.065,-77.40645
+fire,Electric Hose Company Number 4,40.70274,-73.31934
+fire,Ellery Center Volunteer Fire Department,42.17934,-79.34357
+fire,Ellicott Creek Fire Co.,43.02376,-78.82026
+fire,Ellicott Creek Volunteer Fire Company #2,43.04163,-78.80022
+fire,Ellicottville Fire Department,42.28306,-78.67072
+fire,Ellington Volunteer Fire Station 1,42.21644,-79.10969
+fire,Ellwood Fire,42.97126,-78.85213
+fire,Elma Fire Company Fire Station 2,42.83236,-78.60684
+fire,Elma Volunteer Fire Department,42.84945,-78.63873
+fire,Elmira Fire Station Number 1,42.09167,-76.8075
+fire,Elmira Fire Station Number 3,42.07354,-76.80237
+fire,Elmira Fire Station Number 5,42.10129,-76.82008
+fire,Elmira Heights Fire Department,42.12789,-76.82238
+fire,Elmont Engine Company #4,40.6881,-73.71901
+fire,Elmont Fire Department Engine Co 1,40.706,-73.71617
+fire,Elsmere Fire District,42.62433,-73.81969
+fire,Elsmere Fire District South Station,42.60157,-73.81208
+fire,Emergency Fire Training Grounds,41.74828,-73.89804
+fire,Emergency Medical Service Station 35,40.71414,-73.95705
+fire,Empire Hook and Ladder Company Number 1,41.10138,-73.91747
+fire,Empire Hose Company #1,41.04205,-73.91709
+fire,Empire Hose Company Number 3,40.66128,-73.55165
+fire,Endicott Fire Department,42.09876,-76.04932
+fire,Endwell Fire Department,42.11585,-76.01845
+fire,Enfield Volunteer Fire Company,42.43775,-76.63198
+fire,Engine 11,42.65495,-73.79573
+fire,Engine 137,41.05488,-73.81809
+fire,Engine 237,41.05492,-73.81806
+fire,Engine 321,40.60229,-73.9352
+fire,Engine Company 239,40.67174,-73.98714
+fire,Engine Company 3,41.24656,-74.35488
+fire,Engine Company No. 38 and 7th Battalion Chief Quarters,42.94424,-78.85748
+fire,Engine Number 10 Fire Station,43.11583,-75.20417
+fire,Engine Number 7 Fire Station,43.10833,-75.25556
+fire,Ephratah Volunteer Fire Department,43.00676,-74.53594
+fire,Erieville Volunteer Fire Department,42.85187,-75.75457
+fire,Esopus Fire Department,41.82622,-73.96714
+fire,Excelsior Fire Engine Co,41.06299,-74.02576
+fire,Excelsior Hose Company No. 1,41.25951,-74.35509
+fire,Excelsior Hose Company Number 5,41.37889,-74.70194
+fire,F. B. Peck Hose Company Northside Fire District,42.78523,-73.69429
+fire,FDNY - Engine Company 217,40.69267,-73.93798
+fire,FDNY Battalion 23/Engine 162/Ladder 82,40.54309,-74.1474
+fire,FDNY Battalion 41/Engine 248,40.64878,-73.95
+fire,"FDNY Battalion 43, Engine 245 & Ladder 161",40.57675,-73.97614
+fire,FDNY Battalion 55,40.82389,-73.91711
+fire,FDNY Battalion 57/Engine 235,40.68518,-73.95107
+fire,FDNY Bronx Borough Command,40.84637,-73.89922
+fire,FDNY E 305 L151,40.71831,-73.83769
+fire,FDNY E251,40.74448,-73.71608
+fire,FDNY E260,40.75981,-73.93997
+fire,FDNY E264/E328/L134,40.60476,-73.75221
+fire,FDNY E266,40.58626,-73.81624
+fire,FDNY E268 L137,40.58087,-73.83804
+fire,FDNY E274,40.7625,-73.8128
+fire,FDNY E275 L133,40.69351,-73.78092
+fire,FDNY E285 L142,40.6825,-73.84199
+fire,FDNY E289 L138,40.74624,-73.86534
+fire,FDNY E291,40.71305,-73.90666
+fire,FDNY E292 Rescue 4,40.74076,-73.90091
+fire,FDNY E295 L144,40.78894,-73.8161
+fire,FDNY E298 L127 B50,40.70759,-73.80417
+fire,FDNY E301 L150,40.7145,-73.76304
+fire,FDNY E302 L155,40.67399,-73.79505
+fire,FDNY E303,40.69363,-73.80677
+fire,FDNY E304,40.71692,-73.73598
+fire,FDNY E305 L151,40.71829,-73.83763
+fire,FDNY E306,40.76389,-73.76972
+fire,FDNY E307,40.75569,-73.88566
+fire,FDNY E308,40.68392,-73.82328
+fire,FDNY E311,40.66357,-73.75972
+fire,FDNY E312,40.77338,-73.91032
+fire,FDNY E314,40.66405,-73.74068
+fire,FDNY E315 L125,40.72006,-73.80774
+fire,FDNY E317,40.69313,-73.75555
+fire,FDNY E320 L167,40.76337,-73.78688
+fire,FDNY E324,40.73796,-73.85177
+fire,FDNY E326 L160,40.74706,-73.75588
+fire,FDNY E329,40.56601,-73.88154
+fire,FDNY EMS Station 17,40.83493,-73.92796
+fire,FDNY EMS Station 26,40.8306,-73.90058
+fire,FDNY Engine 1/Ladder 24,40.7485,-73.99112
+fire,FDNY Engine 10/Ladder 10,40.70983,-74.01257
+fire,FDNY Engine 14,40.73796,-73.991
+fire,FDNY Engine 15/Ladder 18/Battalion 4,40.71653,-73.98361
+fire,FDNY Engine 151 & Ladder 76,40.51276,-74.23896
+fire,FDNY Engine 152 & Battalion 21,40.61165,-74.07041
+fire,FDNY Engine 156,40.63098,-74.11676
+fire,FDNY Engine 16/Ladder 7,40.74169,-73.97888
+fire,FDNY Engine 201;Ladder 114;Battalion 40,40.64539,-74.0132
+fire,FDNY Engine 202/Ladder 101/Battalion 32,40.6803,-74.00635
+fire,FDNY Engine 205/Ladder 118,40.69998,-73.99226
+fire,FDNY Engine 207/Ladder 110,40.69574,-73.98284
+fire,FDNY Engine 21,40.74866,-73.974
+fire,FDNY Engine 210,40.6928,-73.97308
+fire,FDNY Engine 216/Ladder 108/Battalion 35,40.70607,-73.95052
+fire,FDNY Engine 219/Ladder 105,40.6812,-73.97386
+fire,FDNY Engine 22/Ladder 13/Battalion 10,40.7787,-73.95523
+fire,FDNY Engine 220/Ladder 122,40.66484,-73.98147
+fire,FDNY Engine 221/Ladder 104,40.71316,-73.96111
+fire,FDNY Engine 224,40.69311,-73.99716
+fire,FDNY Engine 225/Ladder 107/Battalion 39,40.66939,-73.86546
+fire,FDNY Engine 226,40.68713,-73.98271
+fire,FDNY Engine 228,40.65182,-74.0053
+fire,FDNY Engine 23,40.76677,-73.98031
+fire,FDNY Engine 238 & Ladder 106,40.73066,-73.95114
+fire,FDNY Engine 24/Ladder 5/Battalion 2,40.72803,-74.00343
+fire,FDNY Engine 240/Battalion 48,40.65119,-73.97546
+fire,FDNY Engine 241/Ladder 109,40.63815,-74.02514
+fire,FDNY Engine 242,40.61735,-74.02942
+fire,FDNY Engine 243 & Ladder 168,40.60605,-74.00347
+fire,FDNY Engine 246 & Ladder 169,40.58426,-73.95938
+fire,FDNY Engine 249/Ladder 113,40.66026,-73.95316
+fire,FDNY Engine 253,40.59903,-73.98843
+fire,FDNY Engine 255/Ladder 157,40.63643,-73.95065
+fire,FDNY Engine 258/Ladder 115,40.74499,-73.95171
+fire,FDNY Engine 26,40.75313,-73.99035
+fire,FDNY Engine 262,40.76755,-73.92925
+fire,FDNY Engine 263/Ladder 117,40.76826,-73.9088
+fire,FDNY Engine 265 / Ladder 121 / EMS Station 47,40.59357,-73.77916
+fire,FDNY Engine 273,40.7599,-73.82648
+fire,FDNY Engine 279/Ladder 131,40.67216,-73.99961
+fire,FDNY Engine 28/Ladder 11,40.72185,-73.98253
+fire,FDNY Engine 280/Ladder 132,40.67354,-73.96161
+fire,FDNY Engine 281/Ladder 147,40.63996,-73.96663
+fire,FDNY Engine 283 Division 15,40.66097,-73.91805
+fire,FDNY Engine 285/Ladder 142,40.68256,-73.84185
+fire,FDNY Engine 286/Ladder 135,40.70122,-73.88665
+fire,FDNY Engine 287/Ladder 136/Battalion 46,40.73645,-73.87883
+fire,FDNY Engine 293,40.68857,-73.85603
+fire,FDNY Engine 294/Ladder 143,40.69482,-73.84624
+fire,FDNY Engine 297/Ladder 130,40.785,-73.84807
+fire,FDNY Engine 3/Ladder 12/Battalion 7,40.74117,-73.99688
+fire,FDNY Engine 308,40.6839,-73.82335
+fire,FDNY Engine 313/Ladder 164,40.7668,-73.7422
+fire,FDNY Engine 316,40.76235,-73.8691
+fire,FDNY Engine 318/Ladder 166,40.57777,-73.993
+fire,FDNY Engine 319,40.71264,-73.87491
+fire,FDNY Engine 325/Ladder 163,40.74528,-73.91381
+fire,FDNY Engine 33/Ladder 9,40.72698,-73.99251
+fire,FDNY Engine 330 / Ladder 172,40.61213,-73.97916
+fire,FDNY Engine 331/Ladder 273,40.65924,-73.83946
+fire,FDNY Engine 34/Ladder 21,40.75654,-73.99651
+fire,FDNY Engine 35/Ladder 14,40.8033,-73.93652
+fire,FDNY Engine 37/Ladder 40,40.81197,-73.95461
+fire,FDNY Engine 39/Ladder 16,40.76698,-73.96365
+fire,FDNY Engine 4/Ladder 15,40.70362,-74.00754
+fire,FDNY Engine 40/Ladder 35,40.7746,-73.98431
+fire,FDNY Engine 42,40.84635,-73.90676
+fire,FDNY Engine 43/Ladder 59,40.85463,-73.9173
+fire,FDNY Engine 44,40.7715,-73.95812
+fire,FDNY Engine 45/Ladder 58/Battalion 18,40.84189,-73.88335
+fire,FDNY Engine 46/Ladder 27 Cross Bronx Express,40.84395,-73.90006
+fire,FDNY Engine 47,40.80485,-73.96299
+fire,FDNY Engine 48/Ladder 56/Division 7,40.85928,-73.89402
+fire,FDNY Engine 5,40.73143,-73.98345
+fire,FDNY Engine 50/Ladder 19,40.82973,-73.90809
+fire,FDNY Engine 52/Ladder 52,40.89215,-73.90761
+fire,FDNY Engine 53/Ladder 43,40.78889,-73.94688
+fire,FDNY Engine 54/Ladder 4/Battalion 9,40.76076,-73.98682
+fire,FDNY Engine 55,40.71984,-73.99576
+fire,FDNY Engine 58/Ladder 26,40.79892,-73.94736
+fire,FDNY Engine 59/Laddere 30,40.81334,-73.94242
+fire,FDNY Engine 6,40.70995,-74.0054
+fire,FDNY Engine 60/Ladder 17/Battalion 14,40.81317,-73.92212
+fire,FDNY Engine 62/Ladder 32,40.87625,-73.86738
+fire,FDNY Engine 63/Ladder 39,40.89305,-73.85532
+fire,FDNY Engine 64;Ladder 47,40.83251,-73.85084
+fire,FDNY Engine 65,40.75502,-73.98193
+fire,FDNY Engine 67,40.84129,-73.93717
+fire,FDNY Engine 68/Ladder 49,40.83665,-73.9269
+fire,FDNY Engine 69/Ladder 28/Battalion 16,40.82088,-73.9418
+fire,FDNY Engine 7/Ladder 1/Battalion 1,40.71535,-74.00616
+fire,FDNY Engine 71/Ladder 55/Division 6,40.82027,-73.91552
+fire,FDNY Engine 72,40.82129,-73.81821
+fire,FDNY Engine 73/Ladder 42/Battalion 26,40.81527,-73.90376
+fire,FDNY Engine 74,40.78472,-73.97455
+fire,FDNY Engine 75/Ladder 33/Battalion 19,40.85615,-73.90441
+fire,FDNY Engine 76/Ladder 22/Battalion 11,40.79631,-73.96715
+fire,FDNY Engine 79/Ladder 37/Battalion 27,40.87028,-73.88662
+fire,FDNY Engine 8/Ladder 2/Battalion 8,40.75683,-73.97094
+fire,FDNY Engine 80/Ladder 23,40.82187,-73.95079
+fire,FDNY Engine 81/Ladder 46,40.87696,-73.90372
+fire,FDNY Engine 82/Ladder 31,40.82859,-73.89531
+fire,FDNY Engine 84/Ladder 34,40.83592,-73.94094
+fire,FDNY Engine 88/Ladder 38,40.85191,-73.88781
+fire,FDNY Engine 89/Ladder 50,40.83327,-73.82703
+fire,FDNY Engine 9/Ladder 6,40.7154,-73.99283
+fire,FDNY Engine 90/Ladder 41,40.84634,-73.86686
+fire,FDNY Engine 91,40.79383,-73.94073
+fire,FDNY Engine 92/Ladder 44/Battalion 17,40.83468,-73.91361
+fire,FDNY Engine 93/Ladder 45/Battalion 13,40.84869,-73.93163
+fire,FDNY Engine 94/Ladder 48/Battalion 3,40.81858,-73.88774
+fire,FDNY Engine 95/Ladder 36,40.86486,-73.92513
+fire,FDNY Engine 96/Ladder 54/Foam 96,40.82303,-73.86934
+fire,FDNY Engine Company 167 & Ladder Company 87,40.55421,-74.17548
+fire,FDNY L116,40.75538,-73.93325
+fire,FDNY L126,40.69365,-73.80681
+fire,FDNY L140,40.71305,-73.90665
+fire,FDNY L154,40.7557,-73.88554
+fire,FDNY L158,40.66353,-73.75974
+fire,FDNY L162,40.7168,-73.73598
+fire,FDNY Ladder 20/Division 1,40.72295,-73.99652
+fire,FDNY Ladder 25/District Office 4/Division 3,40.78229,-73.97978
+fire,FDNY Ladder 3/Battalion 6,40.73311,-73.98942
+fire,FDNY Ladder 8,40.71956,-74.00662
+fire,FDNY Marine 1,40.74065,-74.01182
+fire,FDNY Marine 9,40.62994,-74.07242
+fire,FDNY Repair Shop,40.7055,-73.97278
+fire,FDNY Rescue 1,40.76071,-73.99659
+fire,FDNY Rescue 3,40.84127,-73.90166
+fire,FDNY Rescue Company 2,40.67105,-73.91887
+fire,FDNY Rescue Operations,40.76656,-73.94487
+fire,FDNY Squad 18,40.73443,-74.00036
+fire,FDNY Squad 41,40.81724,-73.92016
+fire,FDNY Squad 61;FDNY Battalion 20,40.84502,-73.84645
+fire,FDNY Squad Co. 1,40.67466,-73.97663
+fire,Fabius Fire Department,42.83545,-75.985
+fire,Fair Harbor Fire Department,40.64063,-73.18561
+fire,Fairport Fire Department Station 1,43.09887,-77.44035
+fire,Fairport Fire Department Station 2,43.108,-77.43601
+fire,Fairview Fire District,41.72969,-73.91016
+fire,Falconer Fire Department,42.11674,-79.19809
+fire,Farmersville Fire Department,42.42859,-78.35975
+fire,Farmingdale Fire Department,40.73115,-73.44525
+fire,Farmingville FD Sta. 2,40.83477,-73.06382
+fire,Farmingville Fire Department,40.8309,-73.03068
+fire,Fayetteville Fire Department,43.03027,-76.0052
+fire,Findley Lake VFD,42.11946,-79.73323
+fire,Fire Companies of Malta,42.97003,-73.79025
+fire,Fire Department Solvay,43.06159,-76.2086
+fire,Fire Fighting Training Area,40.64857,-73.75722
+fire,Fire Island Pines Fire Department,40.66513,-73.07044
+fire,Fire Station 1,43.04242,-76.14806
+fire,Fire Station 10,43.04519,-76.1184
+fire,Fire Station 14,40.97339,-73.83476
+fire,Fire Station 17,43.05888,-76.10368
+fire,Fire Station 18,43.00222,-76.1465
+fire,Fire Station 2,43.06598,-76.15853
+fire,Fire Station 3,43.03355,-76.16553
+fire,Fire Station 5,43.04867,-76.17023
+fire,Fire Station 6,43.04453,-76.15778
+fire,Fire Station 8,43.02347,-76.14479
+fire,Fire Station 9,43.0618,-76.12424
+fire,Fire Station Engine 7,42.66805,-73.77435
+fire,Fire Station No 1,43.32098,-76.41526
+fire,Fire Station No 2,43.31425,-76.42512
+fire,Fire Station Number 1,42.91687,-76.54516
+fire,Fire Training Grounds,42.47438,-79.34731
+fire,Firefighter Training Ground,42.45623,-76.50376
+fire,Firehouse on the Lake,42.54871,-79.17212
+fire,Fishers Island Fire Department,41.26416,-72.01717
+fire,Fleischmanns Volunteer Fire Engine Company No. 1,42.15431,-74.52515
+fire,Floral Park Fire Department Headquarters,40.72404,-73.70573
+fire,Floral Park Fire Department Station 2,40.72965,-73.70129
+fire,Floral Park Fire Department Station 3,40.72138,-73.7186
+fire,Florida Fire Departnment,41.33156,-74.35643
+fire,Flower Hill Hose Co. 1,40.82965,-73.6884
+fire,Floyd Volunteer Fire Department,43.22031,-75.33235
+fire,Fluvanna Volunteer Fire Department,42.12115,-79.29476
+fire,Forest View-Gang Mills Fd,42.14144,-77.1248
+fire,Forestburgh Fire Company,41.56802,-74.74053
+fire,Forestville Fire Department,42.47131,-79.17998
+fire,Forks Fire Department Substation,42.91402,-78.74629
+fire,Fort Ann Volunteer Fire Company,43.41427,-73.49983
+fire,Fort Covington Fire and Rescue Department,44.98763,-74.49801
+fire,Fort Edward Fire Department,43.26783,-73.58512
+fire,Fort Hunter Fire District,42.74012,-73.94164
+fire,Fort Johnson Fire Station 2,42.96752,-74.18968
+fire,Fort Johnson Fire Station One,42.95723,-74.23946
+fire,Fort Montgomery Firehouse,41.33328,-73.98605
+fire,Fort Plain Fire Dept.,42.93339,-74.62425
+fire,Fort Plain Fire Dept. 2,42.93373,-74.62455
+fire,Frankfort Fire Department,43.03832,-75.07329
+fire,Franklin Square and Munson Fire Department,40.7061,-73.67095
+fire,Franklinville VFD,42.34314,-78.45539
+fire,Fredonia Fire Department,42.43807,-79.33299
+fire,Freehold Volunterr Fire Company,42.36025,-74.04762
+fire,Freeport Fire Department,40.65829,-73.58328
+fire,Freeport Fire House,40.64403,-73.59222
+fire,Freeport Fire House,40.64405,-73.59224
+fire,Frewsburg Fire Department,42.05222,-79.16033
+fire,Frewsburg Fire Station #2,42.05289,-79.15749
+fire,Frewsburg Fire Station Number 1,42.05291,-79.16407
+fire,Friendship Engine And Hose Company,40.66538,-73.56536
+fire,Frontier Volunteer Fire Co,43.06917,-78.93227
+fire,Fuller Road Fire Department,42.70253,-73.81623
+fire,Fultonville Fire Department,42.94646,-74.36917
+fire,Furnace Woods Fire Station,41.27709,-73.86313
+fire,GE Campus Fire Station,42.8071,-73.95741
+fire,GE Global Research Fire Station,42.82761,-73.87622
+fire,Galway Volunteer Fire Station,43.01852,-74.03591
+fire,Garden City Fire Department,40.72657,-73.63714
+fire,Garden City Fire Department Station 3,40.72753,-73.62104
+fire,Garden City Park Fire Dept Station 2,40.75309,-73.67305
+fire,Garrison Fire & Rescue,42.17578,-74.02203
+fire,Garrison Fire House,41.35924,-73.91837
+fire,Gates District Station No. 3,43.14263,-77.73543
+fire,Gates Fire District Station 1,43.12877,-77.6955
+fire,Genesee Valley Fire Department Station 3,43.07879,-77.69127
+fire,Geneseo Fire Department,42.79477,-77.80062
+fire,Geneva Fire Station,42.86869,-76.98268
+fire,Geneva Fire Station Number 1,42.8687,-76.98339
+fire,Genoa Fire Dept,42.6679,-76.5373
+fire,Georgetown Fire Department,42.76775,-75.7376
+fire,Gerrittsen Beach Fire Department,40.58822,-73.92208
+fire,Gerry Volunteer Fire Department,42.19313,-79.24796
+fire,Getzville Fire Co. Station 1,43.0246,-78.76916
+fire,Getzville Fire Co. Station 2,43.00693,-78.76375
+fire,Glen Cove Volunteer Fire Department,40.86262,-73.63439
+fire,Glen Park Fire Department,44.00017,-75.95765
+fire,Glenford Engine Company # 4,42.00498,-74.13899
+fire,Glens Falls Central Fire Station,43.31413,-73.64403
+fire,Glenwood Fire Company,40.82776,-73.64539
+fire,Gloversville Fire Department,43.05294,-74.34951
+fire,Golden's Bridge Fire Department,41.29519,-73.65917
+fire,Goodwill Fire Station,41.51023,-74.04677
+fire,Goodwill Hook And Ladder Company Number 1,41.25945,-74.35505
+fire,Gordon Heights Fire Station,40.8544,-72.96615
+fire,Gowanda Volunteer Fire Company,42.47084,-78.94251
+fire,Grafton Fire Department Station 13,42.76924,-73.44705
+fire,Grand Gorge Fire Department,42.3623,-74.49612
+fire,Grand Island Fire Co. Station 2,43.05194,-78.94457
+fire,Grand Island Fire Headquarters,43.02355,-78.96515
+fire,Grand Island Fire Station 3,42.98334,-78.96483
+fire,Grand Street Firehouse,41.20983,-73.88271
+fire,"Granite Springs Fire Station, Somers Vol Fire Co",41.3145,-73.74845
+fire,Granville Hook and Ladder,43.4033,-73.26542
+fire,Gratwick Hose Company No. 6,43.0544,-78.89086
+fire,Great River Fire Department,40.71938,-73.15151
+fire,Great River Fire Station,40.71933,-73.15153
+fire,Great Sacandaga Lake Fire District,43.22509,-74.17116
+fire,Great Valley Fire Department,42.21663,-78.63974
+fire,Green Island Fire Department,42.74199,-73.69302
+fire,Greenlawn Fire Department,40.86971,-73.36357
+fire,Greenport Fire Station,41.06628,-72.42435
+fire,Greenport Fire Station,41.09802,-72.36637
+fire,Greenport Fire Station Number 2,41.10361,-72.35865
+fire,Greenport Pumper Co. No. 3,42.26745,-73.76307
+fire,Greenport Pumper Company Number 1,42.24431,-73.7692
+fire,Greenville Township Fire Department,41.37062,-74.61637
+fire,Greenwich Central Fire Station,43.08882,-73.50533
+fire,Groton Fire Department,42.59052,-76.36708
+fire,Guilderland Fire Department,42.70157,-73.96593
+fire,Guilderland Fire Department,42.70419,-73.91053
+fire,HD Lane Fire Company,42.12072,-74.2707
+fire,HIDI Hose Co 4,42.45283,-78.92596
+fire,Hagaman Fire Department,42.97446,-74.15162
+fire,Hagerman Fire Department,40.76989,-72.96055
+fire,Hagerman Fire Department / District Grounds,40.76857,-72.96099
+fire,Haines Falls Fire Department,42.19579,-74.10552
+fire,Halesite Fire Department,40.8885,-73.41589
+fire,Halfmoon-Waterford Fire Department,42.82887,-73.71341
+fire,Halstead Manor Engine and Hose Company Number 4,40.96121,-73.7243
+fire,Hamilton Fire Department,42.82214,-75.55081
+fire,Hammondsport Fire Station,42.40161,-77.21736
+fire,Hampton Bays Fire Department,40.87703,-72.52683
+fire,Hampton Bays Fire Station 1,40.86523,-72.51631
+fire,Hancock Fire Company,41.94766,-75.2748
+fire,Hanover Center Fire Department,42.51823,-79.13546
+fire,Harmon Firehouse,41.1949,-73.88255
+fire,Harris Corners Fire Department,42.77071,-78.4444
+fire,Harris Hill Volunteer Fire Co,42.96608,-78.67139
+fire,Hartfield Volunteer Fire Station,42.2654,-79.47379
+fire,Hartford Volunteer Fire Company,43.36394,-73.38865
+fire,Hartsdale Fire Station 1,41.01833,-73.79926
+fire,Hartsdale Fire Station 2,41.02658,-73.80785
+fire,Hasbrouck Engine Company Number 1,41.91071,-73.99025
+fire,Hastings-on-Hudson Fire Department,40.99443,-73.88038
+fire,Hastings-on-Hudson Hook & Ladder Co. 1,40.99384,-73.88024
+fire,Hastings-on-Hudson Protection Engine Co. 1,40.99585,-73.88241
+fire,Hauppauge Fire Department Headquarters,40.82404,-73.20515
+fire,Hauppauge Fire Department Station 1,40.83218,-73.24447
+fire,Hauppauge Fire Department Station 2,40.82019,-73.15641
+fire,Hawthorne Fire Co. No 1,41.10388,-73.7946
+fire,Headquarters Uniondale Fire Department,40.70317,-73.59249
+fire,Hemlock Fire Department,42.79639,-77.60778
+fire,Hempstead Fire Department,40.70845,-73.61962
+fire,Hempstead Fire Department Engine Company 5,40.7037,-73.63206
+fire,Hemstreet Park Fire Department,42.90002,-73.6778
+fire,Henderson Volunteer Fire Department,43.84622,-76.18098
+fire,Henrietta Fire District Station 4,43.07315,-77.64913
+fire,Henrietta Fire District Station 6,43.04124,-77.69954
+fire,Henrietta Station #1,43.05866,-77.61322
+fire,Henrietta Station #2,43.04059,-77.66082
+fire,Henrietta Station #5,43.08101,-77.58115
+fire,Henry Hose Fire Department,43.40572,-73.26545
+fire,Hensonville Hose Company,42.28866,-74.21851
+fire,Heuvelton Volunteer Fire Department,44.61608,-75.40366
+fire,Hewlett-Woodmere Fire Station,40.63679,-73.7036
+fire,Hicksville Fire Department,40.76875,-73.53064
+fire,Hicksville Fire Station #4,40.75538,-73.54203
+fire,Hicksville Fire Station Number 1,40.76786,-73.52272
+fire,High Falls Fire District,41.82605,-74.12729
+fire,Highland Engine Company #1,41.43427,-74.03664
+fire,Highland Falls Firehouse,41.36894,-73.9668
+fire,Highland Fire District Station,41.71698,-73.96441
+fire,Highland Fire District Station 2,41.73746,-74.01311
+fire,Highland Hose Company Number 5,41.09209,-73.92766
+fire,Hilcrest Fire Department,42.14946,-75.8839
+fire,Hillcrest Fire Company Number 1,41.12858,-74.04055
+fire,Hillcrest Fire Department,42.14944,-75.88382
+fire,Hillcrest Volunteer Fire Department,42.89738,-73.71797
+fire,Hillsdale Fire Company,42.18472,-73.5181
+fire,Hillside Lake Fire Company Number 3,41.61553,-73.80319
+fire,Hilltop Engine Company No. 1,41.09497,-73.83428
+fire,Hilltop Volunteer Fire Company,43.10961,-74.76207
+fire,Hilton Volunteer Fire Department,43.29168,-77.79816
+fire,Hinsdale Volunteer Fire Department,42.16682,-78.38818
+fire,Hoags Corners Volunteer Fire Department,42.56266,-73.51186
+fire,Holbrook Fire Department Sta. 2,40.78929,-73.04794
+fire,Holbrook Fire Headquarters,40.79581,-73.07291
+fire,Holbrook Fire Station 1,40.77051,-73.07006
+fire,Hollowbrook Fire Station,41.32583,-73.88306
+fire,Holtsville Fire Department,40.81486,-73.0443
+fire,Homer Fire Department,42.63503,-76.17833
+fire,Honeoye Falls Fire Dept.,42.95334,-77.59127
+fire,Hook And Ladder Company Number 1,40.66523,-73.55431
+fire,Hook And Ladder Company Number 1,41.49972,-74.00917
+fire,Hook and Ladder Co. No. 2 (R1),43.04437,-78.87557
+fire,Hoosick Fire Department,42.86203,-73.32731
+fire,Hoosick Valley Fire Company,42.90569,-73.5894
+fire,Hopewell Hose Fire Company Number 1,41.57252,-73.80686
+fire,Hopkinton-Fort Jackson Fire Department,44.68983,-74.70145
+fire,Horseheads Fire Department,42.16917,-76.82207
+fire,Hose Co 1,40.65543,-73.64968
+fire,Hose Company No. 1,40.64781,-73.66634
+fire,Howlett Hill Fire Station,43.01567,-76.2774
+fire,Hudson Falls Volunteer Fire Station,43.29435,-73.58298
+fire,Hudson Falls Volunteer Fire Station,43.30287,-73.58439
+fire,Hughsonville Fire District,41.58003,-73.92809
+fire,Huletts Landing Fire Dpt.,43.63838,-73.5064
+fire,Humphrey Volunteer Fire Department,42.20265,-78.54922
+fire,Hunter Fire Department - Station 1,42.21313,-74.21935
+fire,Huntington Manor Fire Department,40.84211,-73.4114
+fire,Huntington Manor Fire Department Station Number 2,40.83028,-73.41
+fire,Hutchinson Hose Co. Station 1,42.96228,-78.74586
+fire,Hutchinson Hose Co. Station 2,42.97803,-78.74635
+fire,Hyview fire district,42.92471,-78.7214
+fire,Ilion Central Fire Station,43.01566,-75.03608
+fire,Independent Fire Company,41.15889,-73.77111
+fire,Independent Fire Company of Mount Kisco,41.19673,-73.733
+fire,Independent Hose Company Number 6,41.1675,-73.84444
+fire,Indian Lake Volunteer Fire Department,43.78225,-74.26461
+fire,Interlaken Fire Department,42.61316,-76.72415
+fire,Inwood Fire Department,40.61679,-73.74636
+fire,Irvington Fire Department,41.03893,-73.86776
+fire,Ischua Fire Department,42.24734,-78.39987
+fire,Island Park Fire Department,40.60806,-73.65406
+fire,Islip Fire Department Headquarters Building,40.72779,-73.21476
+fire,Ithaca Airport Crash/Fire/Rescue,42.48802,-76.45834
+fire,Ithaca Fire Department Central Station #1,42.4388,-76.50254
+fire,Ithaca Fire Department South Hill Station 3,42.4184,-76.50174
+fire,Ithaca Fire Department West Hill Station 4,42.46346,-76.53509
+fire,Ithaca Fire Station #2,42.44133,-76.48163
+fire,J C Young Hose Company Number 1,41.8025,-74.74667
+fire,J.W. Hoysradt Hose & Chemical Co,42.24909,-73.78633
+fire,Jackson Engine Company Number 3,41.09185,-73.92019
+fire,Jamesport Fire Department,40.95066,-72.58137
+fire,Jamestown Engine Company Number 3,42.08638,-79.23816
+fire,Jamestown Engine Company Number 5,42.09824,-79.25587
+fire,Jamestown Fire Station Number 1,42.09621,-79.23844
+fire,Jamestown Fire Station Number 4,42.10693,-79.21512
+fire,Jamesville Fire Department,42.99098,-76.06257
+fire,Jamison Road Volunteer Fire Co.,42.8055,-78.62246
+fire,Jefferson Valley Fire Station,41.32472,-73.80333
+fire,Jefferson Volunteer Fire Department,42.47967,-74.61347
+fire,Jefferson Volunteer Fire Dperatment,42.47966,-74.61345
+fire,Jericho Fire Department,40.7798,-73.55408
+fire,Jericho Fire Department,40.78854,-73.53634
+fire,Jericho Fire Department 940,40.78788,-73.53474
+fire,Jewett Fire Department,42.2692,-74.30375
+fire,Johnson City Central Fire Station,42.11333,-75.955
+fire,Johnson City Fire Department Headquarters,42.12253,-75.9611
+fire,Johnson City Fire Station Number 2,42.1073,-75.95977
+fire,Johnsonville Fire Dept,42.91663,-73.51335
+fire,Johnstown Fire Department,43.0147,-74.36992
+fire,Jonesville Fire Department Station Two,42.87396,-73.82004
+fire,Jonesville Fire Station,42.90561,-73.82079
+fire,Katonah Fire Department,41.25538,-73.68504
+fire,Keene Fire District,44.25293,-73.78699
+fire,Kenilworth Fire Co,42.96097,-78.82638
+fire,Kenmore Fire Department,42.96553,-78.86959
+fire,Kennedy Fire Dep't,42.15784,-79.10228
+fire,Kiantone Fire Station Number 1,42.05949,-79.21339
+fire,Kill Buck Fire Department,42.16069,-78.68088
+fire,Kimble Hose Company Number 2,41.71056,-74.385
+fire,Knapp Creek Fire Department,42.00795,-78.5003
+fire,Knickerbocker Engine Company 1,41.14295,-73.91331
+fire,Knox Fire Department,42.66947,-74.1191
+fire,LaFayette Fire Department,42.88987,-76.10381
+fire,Lackawanna Fire Dept Station #1,42.82753,-78.84968
+fire,Lackawanna Fire Dept Station #2,42.82046,-78.80157
+fire,Lackawanna Fire Dept Station #3,42.81859,-78.82366
+fire,Lagrange Fire District,41.67922,-73.85355
+fire,Lake City Hose Company Number 3,42.48972,-79.32278
+fire,Lake George Volunteer Fire Company,43.4264,-73.71457
+fire,Lake Huntington Fire Co.,41.68217,-74.99958
+fire,Lake Placid Volunteer Fire Department,44.2783,-73.99929
+fire,Lake Shore Fire Company,42.73493,-78.87906
+fire,"Lake Shore Fire District, Charles L. Carroll Station",43.2904,-77.67512
+fire,"Lake Shore Fire District, Station No. 1",43.30612,-77.70152
+fire,Lake Shore Volunteer Fire Department,42.75838,-78.88366
+fire,Lakeland Fire Department,40.80795,-73.12232
+fire,Lakeland Fire Station 3,40.81872,-73.14087
+fire,Lakeside Volunteer Fire Department,43.10004,-76.248
+fire,Lakeview Fire Department,40.68025,-73.65275
+fire,Lakeview Volunteer Fire Station No. 2,42.72085,-78.93836
+fire,Lakeville Fire Hall,42.83629,-77.70414
+fire,Lakewood Fire Station,42.1,-79.32561
+fire,Lancaster Fire Dept Station 1,42.90007,-78.67027
+fire,Lancaster Fire Dept Station 2,42.9106,-78.67357
+fire,Lansing Fire Department Central Station,42.53968,-76.51271
+fire,Lansing Fire Department Station 3,42.58708,-76.59024
+fire,Lansing Fire Department Station 5,42.48756,-76.49308
+fire,Latham Fire Department,42.73307,-73.75021
+fire,Latham Fire Department,42.74936,-73.75867
+fire,Laurelton Fire Department,43.1764,-77.54596
+fire,Lawrence and Cedarhurst Fire Departments Building,40.61921,-73.72698
+fire,LeRoy Fire Department,42.97735,-77.99265
+fire,Lebanon Valley Protective Association,42.46637,-73.392
+fire,Leicester Fire Co Inc,42.77173,-77.89892
+fire,Leon Fire Department,42.29337,-79.01314
+fire,Levittown Fire Station #1,40.72275,-73.51636
+fire,Levittown Fire Station 2,40.73267,-73.51961
+fire,Lew Beach Volunteer Fire Department,42.00453,-74.78531
+fire,Lewiston Fire Co. No. 1 Inc.,43.17372,-79.04032
+fire,Liberty Hose And Truck Company Number 2,41.80019,-74.74464
+fire,Liberty House Co No 2,40.65072,-73.66254
+fire,Lima Fire Department,42.90465,-77.61252
+fire,Limestone Volunteer Fire Department,42.02641,-78.62882
+fire,Lincoln Fire Dept.,43.18366,-77.34413
+fire,"Lindenhurst Hook, Ladder & Engine Co. 2",40.67721,-73.36471
+fire,Lisbon Fire department,44.73174,-75.32002
+fire,Lisle Fire Company,42.35341,-76.01207
+fire,Little Falls Fire Department,43.04453,-74.85573
+fire,Little Valley Fire Department,42.24887,-78.79707
+fire,Live Hose Company No. 4,43.02525,-78.8717
+fire,Live Oak Engine Company No. 1,41.05495,-73.81804
+fire,Liverpool Fire Department Station 1,43.11219,-76.21113
+fire,Liverpool Fire Department Station 2,43.10005,-76.18541
+fire,Liverpool Fire Department Station 3,43.12746,-76.23066
+fire,Lockport Fire Department,43.16975,-78.69541
+fire,Locust Valley Fire Department,40.87821,-73.58937
+fire,Long Beach Fire House Number 2,40.58855,-73.69694
+fire,Long Beach Fire Station 1,40.58835,-73.63786
+fire,Long Lake Volunteer Fire Department,43.97261,-74.42006
+fire,Loudonville Fire Department Shaker Road Station,42.72432,-73.77293
+fire,Louisville Fire Station #1,44.89365,-75.01202
+fire,Lousiville Fire Station No. 2,44.92143,-74.96724
+fire,Lynbrook Engine Company Number 1,40.65382,-73.67358
+fire,Lynbrook Floodlight Unit 1,40.65806,-73.68567
+fire,Lynbrook Hose Company Number 11,40.65811,-73.67225
+fire,Lyncourt Fire Department,43.0835,-76.12929
+fire,Lyons Fire Department,43.06183,-76.99286
+fire,Lysander Fire Station,43.20636,-76.45526
+fire,M.E.V.A.C.,42.59262,-74.31872
+fire,M.F. Witney Hose Co.,42.08442,-74.31654
+fire,MFD Station 2,40.78546,-73.38933
+fire,MFD Station 3,40.79662,-73.40344
+fire,MLFD Company #1 Firehouse,40.79808,-73.70125
+fire,MacArthur Airport Fire-Rescue,40.78982,-73.10235
+fire,Macedon Fire Department,43.07226,-77.30189
+fire,Machias Volunteer Fire Department,42.4148,-78.4909
+fire,Madison Fire Department,42.89927,-75.51005
+fire,Magee Fire Department,42.96163,-76.84542
+fire,Mahopac,41.37199,-73.76362
+fire,Mahopac Falls Fire Department,41.37196,-73.76372
+fire,Mahopac Falls Fire Department,41.39747,-73.77483
+fire,Mahopac Volunteer Fire Department,41.37631,-73.72631
+fire,Main Transit Fire Department,42.96495,-78.70181
+fire,Main-Transit Fire Co. Station 2,42.97869,-78.72705
+fire,Malden Fire House,42.10301,-73.94007
+fire,Malone Fire Station Number 2,44.84972,-74.295
+fire,Malta Ridge Fire Department,43.01048,-73.78913
+fire,Manchester Firehouse,42.96938,-77.22863
+fire,Manhanset Fire Station,41.08886,-72.32812
+fire,Manhasset-Lakeville Fire Department Company 2,40.7852,-73.70079
+fire,Manhasset-Lakeville Fire Department Company 4,40.77604,-73.72998
+fire,Manhasset-Lakeville Fire Department Company 5,40.75108,-73.70124
+fire,Manlius Fire Department,42.99271,-75.95914
+fire,Mannorville Fire Department,40.86375,-72.77986
+fire,Mannsville Manor Fire Station 1,43.71218,-76.06279
+fire,Manorville Fire Department,40.83003,-72.85337
+fire,Manorville Fire Headquarters,40.86007,-72.80886
+fire,Mansfield Fire Department,42.33336,-78.73521
+fire,Maple Springs Volunteer Fire Department,42.19462,-79.41117
+fire,Maplewood Fire Department,42.74599,-73.70067
+fire,Marbletown Fire Hall,43.02046,-77.07548
+fire,Marcellus Fire Department,42.97748,-76.33208
+fire,Margaretville Fire Department,42.14987,-74.64854
+fire,Marine Co. 6,40.70464,-73.97215
+fire,Marlboro Hose Co. No. 1,41.60567,-73.97492
+fire,Marlborough Fire Commissioner,41.60584,-73.97154
+fire,Martinsburg Volunteer Fire Department,43.73799,-75.4679
+fire,Martinsburg Volunteer Fire Department,43.73803,-75.46791
+fire,Masonville Fire Department,42.24262,-75.37736
+fire,Massapequa Fire Department,40.66834,-73.43481
+fire,Massapequa Fire Dept,40.67767,-73.47479
+fire,Massena Fire Station Number 1,44.93247,-74.89469
+fire,Mastic Beach Fire Department,40.76393,-72.85213
+fire,Mastic Fire Department Sub Station No. 1,40.80917,-72.86002
+fire,Mattituck Fire Department,40.99305,-72.53336
+fire,Mattydale Fire Station,43.09815,-76.14231
+fire,Mayville Volunteer Fire Department,42.25383,-79.50495
+fire,Mazzeppa Engine Company Number 2,41.09101,-73.91782
+fire,McKownville Fire Department,42.67854,-73.83075
+fire,McLean Fire & Rescue,42.55214,-76.29184
+fire,Meadowmere Park Fire Department,40.63686,-73.74254
+fire,Mechanicstown Fire District,41.44291,-74.40045
+fire,Mechanicstown Fire District,41.45815,-74.31119
+fire,Mechanicville Central Fire Station,42.90431,-73.68561
+fire,Mechanicville Engine Company Number 5,42.9079,-73.69233
+fire,Meco Volunteer Fire Company,43.055,-74.37796
+fire,Medford Fire Department,40.81545,-72.99907
+fire,Medford Fire Station 2,40.80304,-72.97389
+fire,Medford Fire Station 3,40.82909,-72.99457
+fire,Medina Fire Department,43.21895,-78.38747
+fire,Medusa Volunteer Fire Company,42.43634,-74.12981
+fire,Mellenville Volunteer Fire Department,42.2558,-73.66631
+fire,Melrose Fire Department,42.8436,-73.62281
+fire,Menands Fire Company No. 1,42.69226,-73.72474
+fire,Middle Falls Fire Department,43.1011,-73.524
+fire,Middleburgh Fire Department,42.59971,-74.33313
+fire,Middlehope Fire District,41.53752,-74.01284
+fire,Middletown Fire Department,41.44606,-74.41547
+fire,Midway Fire Department,42.7391,-73.85817
+fire,Midway Fire Department,42.74876,-73.85214
+fire,Miller Hose Fire Company,43.27627,-78.6996
+fire,Miller Place Fire Department,40.95053,-72.99205
+fire,Millgrove Volunteer Fire Department,42.94307,-78.5546
+fire,Millwood Fire Department Station 1,41.19059,-73.79416
+fire,Milton Point Fire House,40.96023,-73.68895
+fire,Mineola Fire House,40.74825,-73.64227
+fire,Mineville-Witherbee Fire Dept.,44.08724,-73.52468
+fire,Minisink Hook And Ladder Station 1,41.40288,-74.32589
+fire,Minoa Fire Dept.,43.06195,-76.03458
+fire,Minoa Fire Dept.,43.07692,-76.00045
+fire,Mohawk Fire Dept,43.00916,-75.00543
+fire,Mombasha Fire Company,41.3206,-74.17904
+fire,Mombasha Fire Company - Station 1A,41.33807,-74.18801
+fire,Monroe Lakeside Fire and Rescue,41.27827,-74.21524
+fire,Montauk Fire Department,41.03601,-71.95508
+fire,Montauk Fire Department HQ,41.0494,-71.95092
+fire,Montezuma Fire District,43.01015,-76.70382
+fire,Montgomery Fire Department,41.52731,-74.23509
+fire,Montour Falls Fire Department,42.34557,-76.84763
+fire,Moravia Fire Department,42.71308,-76.42188
+fire,Moravia Fire Department,42.71572,-76.42668
+fire,Moriah Fire Dept.,44.0459,-73.50394
+fire,Morley Fire Department (Canton),44.66475,-75.1971
+fire,Morrisville Fire Department,42.89845,-75.64329
+fire,Mortons Corners Volunteer Fire Company,42.51488,-78.7647
+fire,Mount Sinai Fire Department,40.94517,-73.02204
+fire,Mount Vernon Engine Company Number 3,40.90595,-73.83739
+fire,Mount Vernon Engine Company Number 5,40.90219,-73.82672
+fire,Mount Vernon Engine Company Number 6,40.91778,-73.82289
+fire,Mountain Lodge Fire Department,41.38948,-74.14262
+fire,Moyers Corners Fire Department Station 1,43.18084,-76.26302
+fire,Moyers Corners Fire Department Station 2,43.14294,-76.20759
+fire,Moyers Corners Fire Department Station 4,43.16075,-76.23064
+fire,Moyers Corners Fire Department Station No. 3,43.12004,-76.18509
+fire,Mt Marion Fire Department,42.0381,-73.98744
+fire,Mumford Fire Department,42.99262,-77.8611
+fire,Munnsvill Fire Hall,42.97454,-75.58721
+fire,Napanoch Fire Station,41.74353,-74.36969
+fire,Naples Fire Department,42.61394,-77.4041
+fire,Nassau County Fire Services Academy,40.75258,-73.44741
+fire,Nassau Fire Hook & Ladder Co. 1 Valley Stream,40.66171,-73.70165
+fire,Natural Bridge Fire Co Inc,44.06755,-75.49515
+fire,Nedrow Fire Department,42.97721,-76.14117
+fire,Neptune Hose Company No. 1 of Dryden Inc.,42.49365,-76.29726
+fire,Nesconset Fire Department,40.85737,-73.1528
+fire,Nesconset Fire Department Station 2,40.83783,-73.1516
+fire,New Berlin Fire Department,42.62375,-75.33304
+fire,New City Fire Department,41.14672,-73.98886
+fire,New Hackensack Fire Department,41.60703,-73.87137
+fire,New Hamburg Fire District Station #1,41.59277,-73.94216
+fire,New Hamburg Fire District Station 2,41.61363,-73.91721
+fire,New Hampton Fire District,41.41006,-74.41535
+fire,New Hartford Volunteer FIre Department,43.07217,-75.2876
+fire,New Haven Volunteer Fire Corporation,43.47862,-76.3111
+fire,New Hyde Park Fire Station,40.73433,-73.67831
+fire,New Paltz Fire Department,41.74613,-74.06483
+fire,New Paltz Fire Department,41.74639,-74.0845
+fire,New Rochelle Fire Dept,40.91259,-73.77879
+fire,New Rochelle Fire Station #5,40.97115,-73.77657
+fire,New Salem Fire Department,42.62965,-73.91059
+fire,New Salem Volunteer Fire Department,42.6252,-73.96985
+fire,New Woodstock Fire Department,42.84912,-75.8544
+fire,New York Central Hose Company,43.05917,-77.095
+fire,New York Engine Company 154,40.59787,-74.18047
+fire,New York Engine Company 155,40.63765,-74.08779
+fire,New York Engine Company 156,40.63278,-74.11722
+fire,New York Engine Company 157,40.63628,-74.13538
+fire,New York Engine Company 158,40.63526,-74.15995
+fire,New York Engine Company 159,40.59072,-74.1006
+fire,New York Engine Company 160,40.60734,-74.08917
+fire,New York Engine Company 161,40.59679,-74.06992
+fire,New York Engine Company 163,40.61523,-74.13082
+fire,New York Engine Company 164,40.53556,-74.19611
+fire,New York Engine Company 165,40.576,-74.12384
+fire,New York Engine Company 166,40.61425,-74.158
+fire,New York Engine Company 206,40.71526,-73.92819
+fire,New York Engine Company 209,40.69562,-73.95654
+fire,New York Engine Company 211,40.70138,-73.96237
+fire,New York Engine Company 214,40.68417,-73.93583
+fire,New York Engine Company 218,40.69839,-73.92668
+fire,New York Engine Company 221,40.71314,-73.96114
+fire,New York Engine Company 222,40.68945,-73.92443
+fire,New York Engine Company 227,40.67472,-73.92194
+fire,New York Engine Company 229,40.71852,-73.94898
+fire,New York Engine Company 230,40.69806,-73.9475
+fire,New York Engine Company 233,40.68262,-73.91142
+fire,New York Engine Company 234,40.67054,-73.93352
+fire,New York Engine Company 236,40.67775,-73.87279
+fire,New York Engine Company 237,40.70528,-73.93194
+fire,New York Engine Company 245;New York Ladder Company 161,40.57675,-73.97625
+fire,New York Engine Company 247,40.62802,-73.99773
+fire,New York Engine Company 247,40.62807,-73.99768
+fire,New York Engine Company 250,40.6278,-73.9756
+fire,New York Engine Company 252,40.68866,-73.90808
+fire,New York Engine Company 254,40.59839,-73.96195
+fire,New York Engine Company 257,40.64667,-73.90361
+fire,New York Engine Company 268,40.58093,-73.83806
+fire,New York Engine Company 270,40.69528,-73.82595
+fire,New York Engine Company 271,40.70367,-73.91603
+fire,New York Engine Company 276,40.60939,-73.95921
+fire,New York Engine Company 277,40.69643,-73.91451
+fire,New York Engine Company 282,40.64019,-73.99074
+fire,New York Engine Company 284 and Ladder Company 149,40.61994,-74.01252
+fire,New York Engine Company 286,40.70135,-73.88663
+fire,New York Engine Company 288,40.72607,-73.89638
+fire,New York Engine Company 289,40.74627,-73.86527
+fire,New York Engine Company 290,40.66514,-73.89536
+fire,New York Engine Company 301,40.6851,-73.85038
+fire,New York Engine Company 302,40.67399,-73.79501
+fire,New York Engine Company 309,40.61526,-73.92832
+fire,New York Engine Company 310,40.65028,-73.92889
+fire,New York Engine Company 321,40.60224,-73.93534
+fire,New York Engine Company 323,40.62009,-73.91583
+fire,New York Engine Company 326,40.74715,-73.75592
+fire,New York Engine Company 330,40.61215,-73.97917
+fire,New York Engine Company 332,40.67517,-73.89262
+fire,New York Engine Company 38,40.87795,-73.84661
+fire,New York Engine Company 52,40.89209,-73.90772
+fire,New York Engine Company 66,40.86975,-73.83113
+fire,New York Engine Company 97,40.85935,-73.84417
+fire,New York Engine Company Number 83,40.80593,-73.91581
+fire,New York Fire Company 87,40.6022,-73.9353
+fire,New York Foam Company 81,40.75972,-73.94
+fire,New York Foam Company 83,40.61138,-74.07055
+fire,New York Foam Company 86,40.71533,-73.92825
+fire,New York Hook and Ladder Company Number 29,40.8059,-73.91575
+fire,New York Ladder Company 102,40.69559,-73.95653
+fire,New York Ladder Company 103,40.66512,-73.89551
+fire,New York Ladder Company 104,40.71308,-73.96117
+fire,New York Ladder Company 106,40.72969,-73.95617
+fire,New York Ladder Company 111,40.68417,-73.93584
+fire,New York Ladder Company 112,40.69646,-73.91457
+fire,New York Ladder Company 117,40.76833,-73.90897
+fire,New York Ladder Company 119,40.7014,-73.96233
+fire,New York Ladder Company 124,40.70363,-73.91597
+fire,New York Ladder Company 128,40.73635,-73.9332
+fire,New York Ladder Company 129,40.75988,-73.82645
+fire,New York Ladder Company 133,40.69351,-73.78095
+fire,New York Ladder Company 135,40.70134,-73.88669
+fire,New York Ladder Company 142,40.68254,-73.84202
+fire,New York Ladder Company 144,40.78893,-73.81614
+fire,New York Ladder Company 146,40.71852,-73.94905
+fire,New York Ladder Company 148,40.64011,-73.99063
+fire,New York Ladder Company 150,40.68502,-73.85035
+fire,New York Ladder Company 153,40.59841,-73.96197
+fire,New York Ladder Company 153,40.59845,-73.96198
+fire,New York Ladder Company 156,40.60936,-73.9592
+fire,New York Ladder Company 159,40.6153,-73.92832
+fire,New York Ladder Company 165,40.69309,-73.75556
+fire,New York Ladder Company 170,40.6466,-73.90369
+fire,New York Ladder Company 172,40.61213,-73.97917
+fire,New York Ladder Company 175,40.67527,-73.89262
+fire,New York Ladder Company 176,40.68266,-73.9115
+fire,New York Ladder Company 39,40.89659,-73.86883
+fire,New York Ladder Company 51,40.87798,-73.84662
+fire,New York Ladder Company 52,40.89213,-73.90772
+fire,New York Ladder Company 53,40.84545,-73.78461
+fire,New York Ladder Company 61,40.86976,-73.83101
+fire,New York Ladder Company 77 & Engine Company 153,40.62505,-74.0777
+fire,New York Ladder Company 78,40.63767,-74.08775
+fire,New York Ladder Company 79,40.6344,-74.12198
+fire,New York Ladder Company 80,40.6362,-74.13539
+fire,New York Ladder Company 81,40.59679,-74.06987
+fire,New York Ladder Company 83,40.61529,-74.13083
+fire,New York Ladder Company 84,40.53553,-74.1961
+fire,New York Ladder Company 85,40.57598,-74.1238
+fire,New York Ladder Company 86,40.61422,-74.15802
+fire,New York Mills Fire Department,43.10361,-75.2925
+fire,New York Rescue Company 5,40.60735,-74.08918
+fire,Newfield Fire Company,42.36656,-76.58225
+fire,Newton Abbott Fire Company,42.79147,-78.79373
+fire,Niagara Falls Fire Department Headquarters,43.09317,-79.02403
+fire,Niagara Falls Fire Station E3,43.10889,-79.04868
+fire,Niagara Falls Fire Station E9,43.08781,-78.96597
+fire,Niagara Falls Fire Station R1/E2/E8,43.08721,-79.02119
+fire,Niagara Falls Fire Station T1/E4,43.09585,-79.0509
+fire,Niagara Falls Fire Station T2/E7,43.08046,-78.98142
+fire,Niagara Hose Co. #3,43.01287,-78.8927
+fire,Niskayuna Fire District No 2,42.77986,-73.84729
+fire,Niskayuna Fire District No. 1,42.82894,-73.88783
+fire,Niskayuna Fire District Number 1 Station,42.80531,-73.89336
+fire,Niverrville Fire Department - Station 2,42.43941,-73.68612
+fire,Niverville Fire Department,42.4381,-73.66082
+fire,No. Queensbury Volunteer Fire Co.,43.45594,-73.63439
+fire,Norfolk Fire Department,44.80183,-74.9908
+fire,North Amherst Fire Co.,43.06888,-78.76929
+fire,North Bailey Fire Company,42.98919,-78.80635
+fire,North Bellmore Engine And Rescue Company Number 2,40.70167,-73.54389
+fire,North Bethlehem Fire Department,42.66366,-73.84225
+fire,North Blenheim Fire Department,42.46857,-74.4553
+fire,North Corning FIre Department,42.16273,-77.05663
+fire,North Corning Volunteer Fire Department,42.16276,-77.05659
+fire,North Highlands Fire Department,41.46027,-73.92338
+fire,North Hoosick Fire Department,42.92446,-73.34702
+fire,North Java Fire Department,42.68264,-78.33896
+fire,North Lansing Fire Co. #4,42.61249,-76.49691
+fire,North Massapequa Fire Department,40.70737,-73.46072
+fire,North Merrick Fire Department Hook And Ladder Company Number 1,40.67667,-73.55444
+fire,North Pole Fire Department,43.99941,-75.90039
+fire,North River Volunteer Fire Department,43.7364,-74.07328
+fire,North Rose Volunteer Fire Departmeny,43.18725,-76.88963
+fire,North Salem Fire Station,41.3277,-73.58644
+fire,North Tonawanda FIre Department,43.04415,-78.85545
+fire,North Tonawanda Fire Department Engine 7,43.06197,-78.86532
+fire,North Tonawanda Fire Headquarters (Truck 1),43.04391,-78.85541
+fire,Northport Fire Department,40.90042,-73.34794
+fire,Northside Fire Station Number 2,42.11,-76.04889
+fire,Northville Fire Department,43.22537,-74.17137
+fire,Northwest Fire District Station 1,43.1529,-76.35402
+fire,Northwest Fire District Station 3,43.16754,-76.33788
+fire,O H Booth Hose Company Number 2 (Inactive/Former location),41.70025,-73.91729
+fire,Oakfield Fire Department,43.06667,-78.27222
+fire,Oceanside Fire Department,40.62552,-73.63669
+fire,Oceanside Hose Company #1,40.6423,-73.65393
+fire,Odessa Fire Department,42.33585,-76.78632
+fire,Ogdensburg Fire Station Number 1,44.70015,-75.48732
+fire,Ogdensburg Fire Station Number 2,44.69472,-75.49667
+fire,Ogdensburg Fire Station Number 4,44.70222,-75.48389
+fire,Olcott Fire Department,43.33486,-78.71358
+fire,Old Olcott Beach Fire,43.33694,-78.71425
+fire,Olean Fire Station Number 1,42.07691,-78.43173
+fire,Olean Fire Station Number 1,42.07694,-78.43167
+fire,Olean Fire Station Number 2,42.08639,-78.42972
+fire,Olive Fire Company #5,41.99371,-74.26282
+fire,Olive Fire Department Company 1,41.92113,-74.21498
+fire,Olive Fire Department Company 2,41.97466,-74.20041
+fire,Olive Fire Department Company 3,41.96826,-74.28099
+fire,Oneida Fire Department,43.09633,-75.65363
+fire,Oneonta Fire Department,42.45132,-75.06422
+fire,Onesquethaw Volunteer Fire Company,42.57758,-73.88432
+fire,Onesquethaw Volunteer Fire Company - Station 3,42.5992,-73.90007
+fire,"Onesquethaw Volunteer Fire Compay, Station 1",42.5749,-73.96221
+fire,Onondaga Hill Fire Department,43.0054,-76.18538
+fire,Ontario Fire Station #1,43.22267,-77.29203
+fire,Ontario Fire Station #2,43.2587,-77.29181
+fire,Ontario Fire Station #3,43.24135,-77.33736
+fire,Ontario Hose Company No. 5,41.4569,-74.41197
+fire,Ontario Hose Company Number 3,41.79694,-74.74583
+fire,Oppenheim Volunteer Fire Company,43.07003,-74.68881
+fire,Oramel Fire Department,42.36527,-78.13596
+fire,Orangetown Fire Company Number 1,41.08663,-73.92143
+fire,Orchard Park Fire Company,42.76561,-78.74509
+fire,Orient Fire Department,41.14284,-72.29965
+fire,Ossining Fire Department Cataract Hose Company #2,41.15894,-73.86351
+fire,Ossining Fire Department Headquarters,41.15901,-73.86466
+fire,Ossining Fire Department Holla Hose Company #5,41.15101,-73.86552
+fire,Ossining Fire Department Monitor Hose Co. #4,41.16142,-73.8643
+fire,Ossining Fire Department Steamer Company #1,41.16093,-73.86477
+fire,Ossining Hose Company Number 1,41.16797,-73.86507
+fire,Oswego Fire Station East,43.46008,-76.50639
+fire,Oswego Fire Station West,43.45961,-76.51344
+fire,Otego Volunteer Fire Department,42.39705,-75.17269
+fire,Otisville Fire Department,41.47479,-74.53704
+fire,Otter Lake Fire Department,43.58672,-75.11764
+fire,Otto Volunteer Fire Department,42.35637,-78.83062
+fire,Owego Fire Department Station #1,42.10462,-76.26347
+fire,Owego Fire Department Station #2,42.10494,-76.26378
+fire,Owego Fire Department Station #3,42.11004,-76.2688
+fire,Owego Fire Department Station #4,42.09562,-76.26165
+fire,Oxford Fire Station,42.44111,-75.59611
+fire,Oyster Bay Fire Company No. 1,40.87004,-73.53169
+fire,Painted Post Fire Department,42.16161,-77.09223
+fire,Palenville Fire Department,42.17376,-74.01931
+fire,Panama Fire Department,42.07526,-79.48036
+fire,Paris Hill Volunteer Fire Company,43.00088,-75.31549
+fire,Parish VFD,43.40543,-76.12652
+fire,Parish Volunteer Fire Company Inc,43.4054,-76.12653
+fire,Patterson Fire Department,41.51481,-73.60203
+fire,Pattersonville Fire Department,42.88775,-74.07808
+fire,Paul Smiths Volunteer Fire Department,44.43998,-74.24568
+fire,Peekskill Community Fire and Volunteer Ambulance Corps,41.29256,-73.91026
+fire,Penfield Fire Station No. 1,43.13096,-77.47502
+fire,Penfield Fire Station No. 2,43.15548,-77.49412
+fire,Penfield Fire Station No. 3,43.13107,-77.40995
+fire,Perkinsville Fire Department,42.5395,-77.62815
+fire,Perry Fire Department,42.71946,-78.00063
+fire,Perrysburg Volunteer Fire Company,42.45672,-79.00247
+fire,Perth Volunteer Fire Company,43.02454,-74.19869
+fire,Petersburgh Volunteer Fire District No. 1,42.75015,-73.34782
+fire,Philadelphia Volunteer Fire Department,44.15888,-75.7057
+fire,Phoenix Fire Department,43.22936,-76.29937
+fire,Phoenix Hose Company Number 1,41.70431,-73.93056
+fire,Pilot Knob Volunteer Fire Company,43.50984,-73.63076
+fire,Pilot Knob Volunteer Fire Company,43.50987,-73.63082
+fire,Pindars Corners Fire Department,42.43818,-74.96477
+fire,Pine Bush Fire House,41.60214,-74.29302
+fire,Pine Grove Fire Department No. 5,42.76459,-74.00112
+fire,Pine Hill Fire Co. No. 1,42.13157,-74.47837
+fire,Pine Hill Hose #5,42.91974,-78.79294
+fire,Pioneer Engine Company,41.71639,-74.39528
+fire,Pittsford Fire Department,43.09141,-77.516
+fire,Pittsford Volunteer Fire Department Station 2,43.05973,-77.52064
+fire,Pittstown Fire-Rescue Station 25,42.83329,-73.48466
+fire,Plainview Fire Department,40.77405,-73.47838
+fire,Plainview Fire Station 2,40.78094,-73.4887
+fire,Plainview Fire Station 3,40.76197,-73.45423
+fire,Plainville Fire Station #1,43.15967,-76.44921
+fire,Plainville Fire Station #2,43.10024,-76.42478
+fire,Plainville Fire Station #3,43.16315,-76.36675
+fire,Plalmer Engine & Hose Co. Kinderhook Fire Department,42.39929,-73.69645
+fire,Plandome Fire Department,40.80756,-73.70114
+fire,Plattsburgh Fire Station Number 1,44.69897,-73.4565
+fire,Plattsburgh Fire Station Number 2,44.68725,-73.45746
+fire,Pleasant Square Volunteer Fire Company,43.07796,-74.32912
+fire,Pleasantdale Fire District 5,42.7983,-73.66244
+fire,Pleasantville Fire Department,41.1367,-73.79145
+fire,Plotterkill Fire Company,42.82085,-74.07076
+fire,Plum Island Fire Department,41.18493,-72.18758
+fire,Pocatello Fire Department,41.44201,-74.45354
+fire,Poestenkill Fire Station 1,42.69623,-73.57816
+fire,Poestenkill Fire Station 2,42.68282,-73.49701
+fire,Point Breeze Volunteer Fire Department,40.56011,-73.92019
+fire,Point Lookout-Lido Fire Department,40.59236,-73.57996
+fire,"Point Pleasant Fire District, Station 1",43.22357,-77.54336
+fire,"Point Pleasant Fire District, Station 2",43.21628,-77.57878
+fire,Poland Vol. Fire Co.,43.22598,-75.0625
+fire,Poland Volunteer Fire Company,43.23173,-75.05013
+fire,Pompey Firehouse,42.90105,-76.01264
+fire,Port Chester Fire Department,41.00468,-73.67602
+fire,Port Chester Fire Department Headquarters,41.00257,-73.66681
+fire,Port Chester Fire Station,41.00257,-73.6668
+fire,Port Chester Fire Station,41.01125,-73.65949
+fire,Port Dickinson Fire Department,42.13846,-75.89516
+fire,Port Ewen Fire Department Station 2,41.90824,-73.97675
+fire,Port Ewen Fire Station Number 1,41.90767,-73.97665
+fire,Port Henry Fire Dept.,44.04732,-73.46067
+fire,Port Jefferson Fire Department,40.9434,-73.06829
+fire,Port Jervis Fire Department,41.37492,-74.69045
+fire,Port Jervis Fire-Engine Co 1,41.37908,-74.68758
+fire,Port Jervis Fire-Engine Co 4,41.3686,-74.68404
+fire,Port Washington Fire Department Training Site,40.82836,-73.66142
+fire,Port Washington Fire District HQ,40.82205,-73.68089
+fire,Portland Volunteer Fire Station,42.37496,-79.4779
+fire,Portville Fire Department,42.03837,-78.33992
+fire,Potsdam Fire Station,44.66893,-74.98289
+fire,Pottersville Volunteer Fire Department,43.72347,-73.82582
+fire,Poughkeepsie Fire Department Lady Washington Engine Company 3 (Inactive/Historical),41.70156,-73.92396
+fire,Poughkeepsie Fire Department Niagara Engine Company 5 (Inactive/Historical),41.70269,-73.92341
+fire,Poughkeepsie Fire Department Station 1,41.70666,-73.93545
+fire,Poughkeepsie Fire Department Station 2 (Headquarters),41.70147,-73.91887
+fire,Poughkeepsie Fire Station Number 7,41.68714,-73.91281
+fire,Proposed Thiells Headquarters,41.19693,-74.00997
+fire,Protection Engine Co. 1,40.83051,-73.69755
+fire,Protection Engine Co. 1 Annex,40.84067,-73.70366
+fire,Putnam Lake Fire Department,41.46061,-73.5479
+fire,Quaker Springs Fire Department,43.04109,-73.64207
+fire,Quaker Springs Fire Department Station 2,43.05047,-73.72127
+fire,Quassaick Fire Engine Company of New Windsor,41.48917,-74.02194
+fire,Queensbury Central Fire Company Station 1,43.329,-73.66496
+fire,Quogue Fire Department,40.81785,-72.60925
+fire,RFD Engine 1,43.14879,-77.59815
+fire,RFD Engine 10 / Truck 2,43.19353,-77.63935
+fire,RFD Engine 12,43.15971,-77.55756
+fire,RFD Engine 13 / Truck 10,43.15685,-77.62361
+fire,RFD Engine 16 / Truck 6,43.17758,-77.59852
+fire,RFD Engine 17 / Rescue 11 / Hazmat 1 and 2,43.16078,-77.60384
+fire,RFD Engine 19,43.24481,-77.61771
+fire,RFD Engine 2,43.18156,-77.61409
+fire,RFD Engine 3,43.17347,-77.65877
+fire,RFD Engine 5,43.1651,-77.63896
+fire,RFD Engine 7,43.13281,-77.63643
+fire,RFD Engine 8 / Truck 3,43.13081,-77.61092
+fire,RFD Engine 9,43.16761,-77.57992
+fire,RFD Truck 4,43.153,-77.57683
+fire,RFD Truck 5,43.14836,-77.65149
+fire,RGL Station #1,43.05071,-74.51317
+fire,RGL Station #2,43.0488,-74.59854
+fire,Randolph Fire Hall,42.1635,-78.97439
+fire,Raymertown Fire Department,42.81239,-73.53761
+fire,Raymond Hose Company,41.25595,-74.38063
+fire,Raymond Hose Company Number 2,41.25611,-74.36611
+fire,Raymondville Fire Department,44.83822,-74.97806
+fire,Red Hook Fire Department,41.98916,-73.87677
+fire,Red Oaks Mill Fire Co. (Station 3),41.64192,-73.87947
+fire,Red Rock Volunteer Fire Company,42.36151,-73.50181
+fire,Rensselaer Fire Station Number 2,42.64867,-73.73889
+fire,Rensselaer North Station,42.66024,-73.72014
+fire,Rensselaerville Fire Department,42.51854,-74.13897
+fire,Rescue Fire Co. #5,43.0532,-78.8371
+fire,Rescue Hose 1,41.08556,-73.86016
+fire,Reserve Hose Co District #3 Station 1,42.80974,-78.76365
+fire,Reserve Hose Co District #3 Station 2,42.82001,-78.74131
+fire,Retsof Fire Department,42.83499,-77.88189
+fire,Rexford Fire Department,42.86263,-73.88892
+fire,Rhinebeck Fire Department,41.9268,-73.90967
+fire,Richburg Fire Dept,42.09141,-78.15028
+fire,Richfield Springs Fire Department,42.8511,-74.98212
+fire,Richmond Engire Co No.1,40.57193,-74.14352
+fire,Richmondville Fire Department,42.63409,-74.56317
+fire,Ridge Fire Dept - HQ,40.89704,-72.87873
+fire,Ridge Fire District Co. 3,40.91271,-72.8473
+fire,Ridge Rd. Fire District Headquarters,43.20754,-77.69679
+fire,Ridge Road Fire District Station 3,43.18928,-77.69343
+fire,Ringgold Fire Company,43.56765,-76.12859
+fire,River Road Voluteer Fire Station,42.97401,-78.92861
+fire,Riverhead Fire Department,40.92091,-72.66377
+fire,Riverhead Fire Department Station No. 2,40.93009,-72.63616
+fire,Riverhead Fire Department Station No. 3,40.94106,-72.73853
+fire,Riverhead Fire Station No. 1,40.92143,-72.6725
+fire,Rochester Fire Dept. Headquarters,43.1614,-77.6038
+fire,Rock City Falls Volunteer Fire Station,43.0611,-73.91736
+fire,Rock Hill Fire Department,41.6303,-74.59744
+fire,Rockaway Point Fire Department,40.56127,-73.91412
+fire,Rockland Hook And Ladder Company,41.11111,-74.04472
+fire,Rockville Centre Fire Department,40.65904,-73.64071
+fire,Rockville Centre Volunteer Fire Department,40.65899,-73.64999
+fire,Rocky Point,40.94691,-72.89655
+fire,Rocky Point Fire Department,40.94977,-72.92502
+fire,Rombout Fire Company,41.52834,-73.91404
+fire,Rombout Fire District Station 2,41.54383,-73.87333
+fire,Rome Fire Station Number 3,43.21833,-75.44858
+fire,Ronkonkoma Fire Department,40.82713,-73.10602
+fire,Roosevelt Hook & Ladder,40.67236,-73.58033
+fire,Roscoe-Rockland Fire Department,41.93332,-74.91275
+fire,Rose Fire Department,43.15332,-76.87871
+fire,Rosendale Fire Department,41.84488,-74.07952
+fire,Roslyn Highlands Hook & Ladder,40.79151,-73.64471
+fire,Roslyn Highlands Hook & Ladder Station 2,40.79497,-73.62486
+fire,Roslyn Rescue Hook & Ladder Co. 2 Station 1,40.78681,-73.6502
+fire,Roslyn Rescue Hook & Ladder Co. 2 Station 3,40.81177,-73.62696
+fire,Rotterdam Fire Department #7,42.81153,-73.99525
+fire,Rotterdam Fire District #2,42.78374,-73.96412
+fire,Rotterdam Fire District No. 1,42.86957,-74.03869
+fire,Rotterdam Fire Station Number 1,42.7901,-73.9821
+fire,Round Lake Fire Company,42.93754,-73.79971
+fire,Rouses Point Fire Department,44.99548,-73.36561
+fire,Roxbury Volunteer Fire Company,42.28525,-74.56473
+fire,Roxbury Volunteer Fire Dept,40.56581,-73.89075
+fire,Rush Fire Department,42.97683,-77.6987
+fire,Rush Fire Department,42.99536,-77.64337
+fire,Rushford Volunteer Fire Department,42.38913,-78.24634
+fire,Russell Vol. Fire Dept.,44.42902,-75.15017
+fire,S W Johnson Engine Company Number 2,41.60194,-73.92001
+fire,SU Fire and Life Safety Services,43.03854,-76.13234
+fire,Sag Harbor Fire Department,40.99051,-72.30183
+fire,Sag Harbor Fire Department,41.00102,-72.29506
+fire,Saint Remy Fire Department,41.87361,-74.02472
+fire,Salamanca Fire Dept,42.15752,-78.70712
+fire,Salem Volunteer Fire Department,43.16463,-73.33054
+fire,Salem Volunteer Fire Department,43.17072,-73.32664
+fire,Salisbury Mills Fire Company,41.43265,-74.12516
+fire,Salt Point Fire Company,41.8042,-73.79422
+fire,Sammonsville Volunteer Fire Department,43.00531,-74.42466
+fire,Sandy Creek Fire Department,43.64122,-76.08645
+fire,Saranac Lake Volunteer Fire Department,44.32993,-74.1337
+fire,Saratoga Springs Central Fire Station,43.08233,-73.78136
+fire,Saratoga Springs Fire Department Station No. 2,43.07374,-73.80256
+fire,Saugerties Fire Department Station 2,42.07106,-73.94865
+fire,Savannah Fire Company,43.07476,-76.76
+fire,Saxton Fire Company,42.14786,-74.00195
+fire,Sayville Fire Department,40.73745,-73.08089
+fire,Sayville Fire Department Sta 2,40.76309,-73.06618
+fire,Scarsdale Fire Department,41.00504,-73.78486
+fire,Scarsdale Fire Station 1,40.98813,-73.7972
+fire,"Scarsdale Volunteer Firefighters, Company 3",40.98115,-73.76673
+fire,Schaghticoke Fire Department,42.89834,-73.58795
+fire,Schenectady Central Fire Station,42.80918,-73.94196
+fire,Schenectady Fire Department Station 2,42.79109,-73.91532
+fire,Schenectady Fire Department Station 4,42.80069,-73.95112
+fire,Schenectady Fire Department Station 4,42.82026,-73.92549
+fire,Schodack Landing Fire Company,42.48068,-73.76778
+fire,Schodack Valley Fire Company,42.55029,-73.68924
+fire,Schoharie Fire Department Niagara Engine Company No. 6,42.67533,-74.30264
+fire,Schuyler Hose,43.10422,-73.58324
+fire,Scio Fire Department,42.17121,-77.97744
+fire,Scotia Fire Department,42.82661,-73.96354
+fire,Scranton Fire Hall,42.73991,-78.83167
+fire,Scriba Volunteer Fire Corporation,43.46526,-76.43985
+fire,Sea Cliff Fire Department,40.84861,-73.64472
+fire,Seabreeze Fire District,43.23409,-77.54412
+fire,Seaford Fire Department,40.66865,-73.48903
+fire,Selden FD Sta.2,40.88054,-73.04389
+fire,Selden Fire Department,40.86463,-73.03987
+fire,Selkirk Fire Department,42.53177,-73.84217
+fire,Selkirk Fire Department,42.60041,-73.78815
+fire,Seneca Falls Fire Station Number 3,42.90811,-76.79893
+fire,Seneca Hose Fire District #5,42.8421,-78.78874
+fire,Setauket Fire Department,40.93421,-73.08172
+fire,Setauket Fire Station 1,40.94148,-73.10512
+fire,Setauket Fire Station Number 1,40.94139,-73.10528
+fire,Setauket Fire Station Number 2,40.91301,-73.07121
+fire,Shaker Road-Loudonville Fire Department,42.71508,-73.7852
+fire,Shelter Island Fire Department,41.07026,-72.33952
+fire,Shelter Island Heights Fire Station,41.0824,-72.35591
+fire,Sheridan Fire Department,42.48554,-79.24428
+fire,Sheridan Park Fire District No. 4,42.98372,-78.88532
+fire,Sheridan Parkside Volunteer Fire Company,42.97916,-78.90523
+fire,Sherman Fire Department Firemen's Hall,42.1605,-79.5948
+fire,Shortsville Hose Company,42.95532,-77.22026
+fire,Sidney Fire Department,42.31049,-75.38254
+fire,Silver Creek Fire Department,42.54515,-79.16968
+fire,Silver Lake Fire District,41.457,-74.39121
+fire,Sinclairville Volunteer Fire Station Number 1,42.26377,-79.25902
+fire,Sir William Johnson Volunteer Fire Company,43.02222,-74.40731
+fire,Skaneateles Fire Department,42.94412,-76.43675
+fire,Skaneateles Fire Department,42.94694,-76.42972
+fire,Skaneateles Fire Department Station Number 3,42.86568,-76.40535
+fire,Skenesborough Volunteer Fire Department,43.55326,-73.40311
+fire,Slate Hill Fire District,41.38811,-74.47895
+fire,Slater Chemical Fire Company,41.51962,-73.93366
+fire,Slaterville Volunteer Fire and Ambulance,42.39362,-76.34905
+fire,Slingerlands Fire Department,42.62951,-73.86268
+fire,Sloan Active Hose Company No. 1,42.89306,-78.79298
+fire,Sloatsburg Fire Department,41.15782,-74.19206
+fire,Smithfield Fire Department Inc.,42.96757,-75.68425
+fire,Smithtown Fire Department,40.85333,-73.195
+fire,Smithtown Fire Department Station 2,40.83769,-73.18999
+fire,"Smithville South Hook, Ladder And Engine Company Number 1",40.68279,-73.54031
+fire,Smyrna Fire Department,42.68744,-75.57081
+fire,Snyder Fire District,42.96239,-78.78251
+fire,Sodus Point Fire Department,43.2702,-76.9866
+fire,Solvay Fire Department Station 4,43.0774,-76.22281
+fire,Somers Fire House,41.31281,-73.7177
+fire,Somers Fire House,41.32742,-73.68845
+fire,Sound Beach Fire House,40.95581,-72.96749
+fire,South Blooming Grove Fire District,41.36886,-74.18928
+fire,South Colton Fire Station,44.51003,-74.88193
+fire,South Corning Fire Department,42.12339,-77.03346
+fire,South Corning Fire Department,42.12354,-77.0336
+fire,South Dayton Volunteer Fire Company,42.36231,-79.04778
+fire,South Farmingdale Fire Department,40.71965,-73.4387
+fire,South Farmingdale Fire Station 2,40.72717,-73.4585
+fire,South Floral Park Fire Station,40.71419,-73.70023
+fire,South Glens Falls Fire Co. Inc.,43.25153,-73.65609
+fire,South Glens Falls Fire Company,43.29574,-73.63736
+fire,South Hempstead Fire Department,40.68399,-73.61993
+fire,South Otselic fire Department,42.64574,-75.78326
+fire,South Queensbury Volunteer Fire Company,43.31582,-73.60573
+fire,South Salem Fire Department,41.27512,-73.56958
+fire,South Schenectady Fire Dept,42.79428,-73.99968
+fire,South Schodack Fire Company,42.49709,-73.68899
+fire,South Side Fire Station,43.07611,-75.75333
+fire,Southampton Fire Department,40.89431,-72.37605
+fire,Southend Firehouse,42.64159,-73.75732
+fire,Southold Fire Department,41.04479,-72.43743
+fire,Southwood Fire Department,42.99346,-76.1102
+fire,Speedsville Volunteer Fire Company,42.30612,-76.25142
+fire,Speigletown Volunteer Fire,42.79307,-73.64841
+fire,Spencer Fire Department,42.21118,-76.49249
+fire,Spencerport Fire District Station #1,43.18884,-77.79713
+fire,Spring Valley Hook And Ladder Company,41.11139,-74.04556
+fire,Springbrook Volunteer Fire Department,42.82168,-78.67915
+fire,Springs Fire Department,41.02619,-72.15795
+fire,Springville Volunteer Fire Department,42.50976,-78.68234
+fire,St James Fire Department Station 2,40.87446,-73.15883
+fire,St. James Fire Department,40.88736,-73.15855
+fire,St. Johnsburg Volunteer Fire Company,43.07758,-78.88875
+fire,"St. Paul Boulevard Fire District, Station 1",43.21945,-77.59937
+fire,Stanford Heights Fire Department Morris Road Station,42.74453,-73.90219
+fire,Stanford Heights Fire District Station 1,42.76346,-73.88675
+fire,Station #2,43.08544,-76.07429
+fire,Station 2,43.09789,-77.63186
+fire,Station 3,40.74881,-73.42813
+fire,Station 3,40.93557,-73.83233
+fire,Stephentown Volunteer Fire Department,42.54913,-73.37468
+fire,Sterling Forest Volunteer Fire Company,41.23928,-74.20541
+fire,Stillwater Fire Department,42.93893,-73.65329
+fire,Stillwater Fire District: Cowin Station,42.93624,-73.66302
+fire,Stony Brook Fire Department Station 2,40.89021,-73.12686
+fire,Stony Brook Volunteer Firestation,40.91842,-73.14659
+fire,Storm King Engine Company #2,41.44404,-74.0144
+fire,Stormville Fire Company Number 2,41.57,-73.74472
+fire,Stottville Volunteer Fire Company No. 2,42.28787,-73.74801
+fire,Stuyvesant Falls Fire Department,42.35634,-73.73007
+fire,Sugar Loaf Fire Department,41.3211,-74.28394
+fire,Summitville Fire District,41.62351,-74.45129
+fire,Swormville Fire Company,43.03911,-78.69609
+fire,Syosset Fire Department,40.82639,-73.49972
+fire,Syracuse ARFF Station,43.11153,-76.1149
+fire,Taborton Fire Department,42.64341,-73.47679
+fire,Tallman Fire Station,41.11089,-74.10149
+fire,Tally-Ho Chemical Engine Company Number 3,40.6607,-73.68818
+fire,Tannersville Fire Department,42.19593,-74.13169
+fire,Taunton Fire Department,43.02689,-76.21714
+fire,Terryville Fire Department HQ,40.92629,-73.04937
+fire,Terryville Fire Department Sta. 2,40.89978,-73.05047
+fire,Terryville Fire Department Sta. 3,40.9202,-73.02659
+fire,Theresa Fire Department,44.21429,-75.78307
+fire,Thomas Corners Fire Department,42.84957,-73.94144
+fire,Ticonderoga Fire Dept.,43.84766,-73.42906
+fire,Tonawanda FIre Department Headquarters Station,43.01763,-78.8767
+fire,Tower Ladder 78,41.06457,-73.85527
+fire,Town Line Fire Dept Station 1,42.89043,-78.58045
+fire,Town Line Fire Dept Station 2,42.90015,-78.63761
+fire,Town Of Canandaigua Fire Station,42.91042,-77.2978
+fire,Town Of Olean Volunteer Fire Department,42.056,-78.43934
+fire,"Town Of Westerlo Volunteer Fire Co., Inc. Station 2",42.44196,-74.01875
+fire,Town of Lincoln Volunteer Fire Department,43.04228,-75.74434
+fire,Town of Mamaroneck Fire Department,40.94027,-73.75625
+fire,Town of Milton Volunteer Fire Department,43.04494,-73.85442
+fire,Town of Mohawk Fire District,42.96029,-74.38551
+fire,Townsend Hose Company Number 4,42.17121,-75.13504
+fire,Tri-States Hose Company Number 6,41.3596,-74.68439
+fire,Tribes Hill Fire Department,42.95319,-74.28859
+fire,Troy Engine Company Number 4,42.7454,-73.68375
+fire,Troy Fire Department - Central Station,42.73527,-73.68521
+fire,Troy Fire Department Engine #3,42.70753,-73.67604
+fire,Troy Fire Department Engine Co. 6,42.71973,-73.69244
+fire,"Troy Fire Dept Engine 1, Truck 1, Medic 1",42.77371,-73.67416
+fire,Trumansburg Fire Department,42.54399,-76.66769
+fire,Truxton Fire Department,42.71217,-76.02873
+fire,Tsatsawassa Volunteer Fire Department,42.49456,-73.51279
+fire,Tully Fire Department,42.79847,-76.10569
+fire,Tupper Lake Emergency Services,44.23298,-74.46269
+fire,Turin Fire Department,43.62951,-75.41252
+fire,Tuxedo,41.18878,-74.18355
+fire,Twin District Volunteer Fire Co,42.88039,-78.67101
+fire,Tyrone Vol Fire Department,42.40635,-77.05537
+fire,U-Crest Fire District No. 4,42.92325,-78.75526
+fire,Ulster Hose Company #5 - Station #2,42.00421,-73.98441
+fire,Ulster Hose Company No. 5,41.95313,-73.99365
+fire,Unadilla Fire Department,42.33031,-75.31788
+fire,Union Fire Co District #2,42.8505,-78.75391
+fire,Union Hose,41.0818,-73.86392
+fire,Union Hose Company Number 2,43.00973,-73.85008
+fire,Union Springs Fire Department,42.85236,-76.69142
+fire,Union Vale Fire District Station 1,41.72822,-73.71596
+fire,Uniondale Fire Department,40.70389,-73.59245
+fire,Upper Mountain Fire Company,43.15594,-79.0145
+fire,Utica Central Fire Station,43.10083,-75.22861
+fire,Utica City Fire Department,43.09917,-75.22155
+fire,Utica Fire Station Number 1,43.09583,-75.24111
+fire,Utica Fire Station Number 12,43.07861,-75.28
+fire,Utica Fire Station Number 3,43.08472,-75.22472
+fire,Utica Fire Station Number 5,43.09417,-75.21444
+fire,Vails Gate Fire Department,41.4559,-74.05415
+fire,Valley Falls Volunteer Fire,42.89938,-73.56218
+fire,Valley Stream Fire Department,40.6528,-73.70272
+fire,Varna Volunteer Fire Company,42.45881,-76.42813
+fire,Verdoy Volunteer Fire Department,42.76315,-73.80078
+fire,Vernon Center Volunteer Fire Department,43.05381,-75.50426
+fire,Verona Fire Department,43.13925,-75.57365
+fire,Verplanck Fire District,41.25485,-73.96149
+fire,Vestal Fire Department,42.09708,-75.99339
+fire,Vestal Fire Station #1,42.08659,-76.05328
+fire,Victor Fire Department,42.98152,-77.41015
+fire,Victory Mills Fire Department,43.08864,-73.59656
+fire,Vigilant Fire Co District #6,42.8343,-78.75093
+fire,Vigilant Hook & Ladder Co.,40.78534,-73.73209
+fire,Village of Larchmont Fire Department,40.92725,-73.75147
+fire,Village of Mamaroneck Fire Department,40.95023,-73.73559
+fire,Village of Sidney Fire Department,42.31239,-75.39976
+fire,Vischer Ferry Fire Department,42.79672,-73.82878
+fire,Vischer Ferry Fire Department,42.83532,-73.83248
+fire,Vista Fire Department,41.21412,-73.51636
+fire,Volunteer Engine and Hose Company Number 3,40.95464,-73.73862
+fire,Volunteer Fire Association of Tappan,41.02179,-73.94751
+fire,Volunteer Fire Company Center Brunswick,42.75752,-73.6101
+fire,Voorheesville Fire Department,42.65062,-73.93801
+fire,Vulcan Engine Company Number 22,40.65859,-73.66616
+fire,W. F. Bruen Hose Company,42.61848,-73.73269
+fire,W.B. Strong Fire Company,42.51228,-76.3455
+fire,Wading River Fire Department,40.95345,-72.84781
+fire,Walker Valley Fire Company,41.63212,-74.37527
+fire,Walton Fire Station Number 1,42.16889,-75.12806
+fire,Walworth Fire District Station #1,43.13777,-77.27558
+fire,Wantagh Fire Department Station 1,40.67428,-73.50403
+fire,Wantagh Fire Station #2,40.70348,-73.50502
+fire,Warners Volunteer Fire Department,43.08299,-76.32841
+fire,Warrensburg Volunteer Fire Company,43.49257,-73.77204
+fire,Warsaw Fire Department,42.74,-78.13113
+fire,Washington Engine Company Number 2,41.29065,-73.9218
+fire,Washington Heights Volunteer Fire Company Inc.,41.46932,-74.41411
+fire,Washington Hook and Ladder Company Number 2,41.16787,-73.86512
+fire,Washington Street Firehouse,41.20855,-73.89398
+fire,Washingtonville Vol. FD,41.42635,-74.15699
+fire,Wassaic Fire Department,41.80696,-73.55936
+fire,Waterford Fire Department,42.79307,-73.68433
+fire,Waterloo Fire Station Number 1,42.90266,-76.85904
+fire,Watertown Fire Station Number 2,43.97734,-75.90145
+fire,Watertown Fire Station Number 3,43.98196,-75.90564
+fire,Watervliet Arsenal Fire Department,42.71936,-73.70723
+fire,Watervliet Fire Department,42.72297,-73.70317
+fire,Waverly Engine Co No 1,40.9513,-73.818
+fire,Wayne Hose Co. 1,41.23097,-73.98652
+fire,Wayne Hose Co. 2,41.2262,-73.9934
+fire,Webster Fire Department Sta 2,43.1812,-77.40107
+fire,Webster Fire Department Station 1,43.21113,-77.43088
+fire,Webster Fire Dept. Sta. 3,43.23479,-77.41859
+fire,Wells Bridge Fire Department,42.36875,-75.24546
+fire,Wendelville Volunteer Fire Company,43.07162,-78.77156
+fire,West Albany Fire Department Company Number 1,42.69207,-73.78486
+fire,West Albany Fire Department Company Number 2,42.69177,-73.79915
+fire,West Babylon Fire Department Company Number 1,40.70056,-73.345
+fire,West Camp Fire House,42.12373,-73.93372
+fire,West Clinton Fire District,41.84855,-73.86776
+fire,West Danby Fire Station,42.31335,-76.52862
+fire,West Elmira Fire Department,42.0775,-76.845
+fire,West End Engine Company Number 3,40.66098,-73.53539
+fire,West End Firehouse,40.7047,-73.62716
+fire,West Fort Ann Vol FD,43.41021,-73.57593
+fire,West Glens Falls Volunteer Fire Company #1,43.30367,-73.66823
+fire,West Hamilton Beach Fire Department,40.65377,-73.8284
+fire,West Hempstead Fire Department,40.70481,-73.6498
+fire,West Hurley Fire Department,41.99827,-74.10014
+fire,West Kill Station,42.20734,-74.38518
+fire,West Nyack Fire Company,41.09658,-73.97294
+fire,West Nyack Fire District Sub-Station,41.09516,-73.95912
+fire,West Oneonta Fire Department,42.47194,-75.11667
+fire,West Pinebush Fire Station,42.70134,-73.85127
+fire,West Point Fire Station 3,41.37603,-74.01682
+fire,West Salamanca Fire Station,42.16583,-78.74556
+fire,West Sand Lake Fire Company No. 1,42.64407,-73.60668
+fire,West Sand Lake Firehouse,42.64417,-73.60649
+fire,West Sayville Fire Department,40.72889,-73.09389
+fire,West Stockholm Fire Department,44.71978,-74.91158
+fire,West Valley Volunteer Hose Company,42.40185,-78.68403
+fire,West Walworth Fire Dept,43.14382,-77.34606
+fire,West Webster Fire Station No. 3,43.1827,-77.46892
+fire,West Winfield Fire Deparmtent,42.88538,-75.19476
+fire,Westfield Volunteer Fire Department,42.32337,-79.57762
+fire,Westhampton Beach Fire Department,40.8121,-72.64446
+fire,Westmere Fire Department,42.68913,-73.86153
+fire,Westport Hose Co.,44.18692,-73.43544
+fire,Wheatland-Scottsville Joint Fire District,43.0141,-77.76568
+fire,White Lake Fire Company,41.67436,-74.83878
+fire,White Springs Fire Department,42.84869,-77.01106
+fire,Whitehall Volunteer Fire Department,43.55438,-73.40265
+fire,Whitesboro Volunteer Fire Department,43.12238,-75.29525
+fire,Wiccopee Fire Company,41.52275,-73.84405
+fire,William H. Mase Hook & Ladder Company Number 1,41.50297,-73.96671
+fire,William T Garner Engine Company,41.59472,-73.91944
+fire,Williamson Fire Company #1,43.22811,-77.18574
+fire,Williston Park Fire Department,40.75598,-73.64461
+fire,Wilton Fire Dept,43.1769,-73.73234
+fire,Wiltwyck Fire Station,41.93606,-74.02274
+fire,Winchester Fire District #1,42.85664,-78.78809
+fire,Windham Hose Company #1,42.30806,-74.25732
+fire,Windom Fire Company,42.78173,-78.79067
+fire,Winona Lake Engine Co,41.52297,-74.06347
+fire,Woodbury Fire District,41.34494,-74.12746
+fire,Woodlawn Volunteer Fire Department,42.79678,-78.84615
+fire,Woodmere Fire Department,40.63123,-73.70831
+fire,Woodstock Fire Company 1,42.04102,-74.14578
+fire,Woodstock Fire Company 2,42.02675,-74.19005
+fire,Woodstock Fire Company 3,42.07423,-74.19892
+fire,Woodstock Fire Company 4,42.01617,-74.07677
+fire,Worcester Volunteer Fire Department,42.59231,-74.75194
+fire,Wrights Corners Fire Company,43.21589,-78.67599
+fire,Wurtsboro Fire Department,41.57516,-74.48028
+fire,Wyandanch Volunteer Fire Company Station 1,40.75122,-73.36227
+fire,Wyandanch Volunteer Fire Company Station 2,40.75768,-73.36868
+fire,Wynantskill Fire Department,42.69417,-73.63368
+fire,Wyoming County Fire Training Center,42.68607,-78.2402
+fire,Wyoming Fire Department,42.82691,-78.08287
+fire,Yaphank Fire Department,40.84188,-72.93278
+fire,Yonkers Fire Department Headquarters,40.93371,-73.8943
+fire,Yonkers Fire Station 1,40.93371,-73.8943
+fire,Yonkers Fire Station 10,40.9551,-73.87236
+fire,Yonkers Fire Station 11,40.94834,-73.84075
+fire,Yonkers Fire Station 12,40.94621,-73.87041
+fire,Yonkers Fire Station 13,40.91302,-73.85829
+fire,Yonkers Fire Station 14,40.97339,-73.83476
+fire,Yonkers Fire Station 3,40.92899,-73.90126
+fire,Yonkers Fire Station 4,40.91693,-73.89445
+fire,Yonkers Fire Station 6,40.9326,-73.89014
+fire,Yonkers Fire Station 7,40.91949,-73.86869
+fire,Yonkers Fire Station 9,40.9516,-73.88816
+fire,Yonkers Fire Station Number 8,40.95596,-73.89566
+fire,York Fire Dept,42.87142,-77.8866
+fire,Yorktown Heights Engine Company Number 1,41.27418,-73.77972
+fire,Yorkville Fire and Hose Company,43.11289,-75.27807
+fire,Youngstown Volunteer Fire Station,43.24578,-79.04734
+fire,[Former!] Etna Fire Department,42.48517,-76.39286
+fire,rye fire house,40.96023,-73.68894

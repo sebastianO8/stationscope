@@ -1,0 +1,108 @@
+kind,key,value,reason,source
+exclude,7054,,"Former headquarters is vacant and the certificate expired in April 2024",state registry; September 2026 news report noted in station_research
+exclude,1136,,"Event medical company in an office suite; does not serve the general public",state registry
+link,M42.932-78.822,1242,"Registry address of Town's Ambulance (American Medical Response)",state registry
+link,M42.932-78.822,1241,"Registry address of LaSalle Ambulance (American Medical Response), Buffalo's 911 provider",state registry
+link,M42.672-73.781,4612,"Mohawk Ambulance base; Mohawk operates this certificate",station_research note on 4612
+link,M42.748-73.633,4612,"Mohawk Ambulance base; Mohawk operates this certificate",station_research note on 4612
+link,M41.434-74.035,3522,"New Windsor took over Cornwall in 2022 and lists this as its second base",station_research note on 3522
+link,M43.456-73.634,5613,"Warren County lists this address as Queensbury EMS Station Two",https://www.warrencountyny.gov/node/252
+link,M42.245-74.380,6251,"Lexington fire station, where the Town of Lexington ambulance is reported",station_research note on 6251
+link,M41.357-73.971,3527,"Town of Highlands ambulance building",OpenStreetMap
+link,M43.007-73.850,4515,"Same name as the registered agency",USGS National Map
+ignore,M40.916-73.128,,"Campus squad (Stony Brook University)",state registry
+ignore,M42.728-73.676,,"Campus squad (Rensselaer Polytechnic Institute)",state registry
+question,1246,"Does this service answer public 911 calls, and are ambulances kept at this address or is it an office?","Many residents depend on it alone and its page does not say",station_research note on 1246
+question,2211,"Are ambulances based only here, or also at other posts in the county?","Large private service; one base found",station_research note on 2211
+question,2814,"Is the St. Johnsville corps still running? One source says it disbanded; a 2024 news report names it as active.","Sources conflict",station_research note on 2814
+question,0915,"The county lists this department as first response and a separate Town of Ellenburg EMS at 13 Brandy Brook Road. Which one holds the ambulance?","Sources conflict",https://clintoncountyny.gov/index.php/emergency/ambulance
+question,4811,"Does this association still run ambulances? Another provider took over the county's 911 role in 2023.","Status unknown",station_research note on 4811
+question,0484,"Does this service answer public 911 calls as well as hospital transfers?","The county says it mainly moves patients between hospitals",https://www.stlawco.gov/Departments/EmergencyServices/EMS/EMSDepartments
+question,0978,"Does this hospital service answer public 911 calls?","Described as a hospital transport service",station_research note on 0978
+question,7277,"Does this service answer public 911 calls?","Not researched; purpose unclear from its name",state registry
+question,9301,"Does this service answer public 911 calls?","Not researched; purpose unclear from its name",state registry
+question,0409,"Does this service answer public 911 calls?","Not researched; purpose unclear from its name",state registry
+operator,0103,Parkland / Mohawk,"Same name",state registry
+operator,0104,Parkland / Mohawk,"Same name",state registry
+operator,4611,Parkland / Mohawk,"Same name",state registry
+operator,4612,Parkland / Mohawk,"Same operator",station_research note on 4612
+operator,0407,Ambulnz,"Same name",state registry
+operator,0408,Ambulnz,"Same name",state registry
+operator,0668,Ambulnz,"Same name",state registry
+operator,1322,Ambulnz,"Same name",state registry
+operator,5930,Empress,"Same name",state registry
+operator,1287,Empress,"Same name",state registry
+operator,0289,Empress,"Acquired by Empress",station_research note on 0289
+operator,1019,Instacare,"Same name",state registry
+operator,0404,Instacare,"Same name",state registry
+operator,0885,Mercy Flight,"Same name",state registry
+operator,9505,Mercy Flight,"Same name",state registry
+operator,0902,Monroe Medi-Trans,"Same name",state registry
+operator,2745,Monroe Medi-Trans,"Same name",state registry
+operator,0867,Delmar-Bethlehem EMS,"Merged in 2013",station_research note on 0867
+operator,6244,Delmar-Bethlehem EMS,"Merged in 2013",station_research note on 0867
+operator,6260,Penfield Webster EMS,"Penfield now covers Webster",station_research note on 6260
+operator,2729,Penfield Webster EMS,"Penfield now covers Webster",station_research note on 6260
+operator,1357,Goshen,"One organization, two entries",station_research
+operator,3536,Goshen,"One organization, two entries",station_research
+operator,1241,American Medical Response (Buffalo),"Same operator and address",state registry
+operator,1242,American Medical Response (Buffalo),"Same operator and address",state registry
+operator,3218,Camden-Florence-Osceola ambulance,"One ambulance owned by three towns",https://tughill.org/wp-content/uploads/2026/04/4A-Ambulance-Service-in-Rural-New-York-State-1.pdf
+operator,1062,Camden-Florence-Osceola ambulance,"One ambulance owned by three towns",https://tughill.org/wp-content/uploads/2026/04/4A-Ambulance-Service-in-Rural-New-York-State-1.pdf
+operator,1063,Camden-Florence-Osceola ambulance,"One ambulance owned by three towns",https://tughill.org/wp-content/uploads/2026/04/4A-Ambulance-Service-in-Rural-New-York-State-1.pdf
+operator,5415,Trumansburg EMS,"Trumansburg EMS serves Covert under contract",https://trumansburg-ny.gov/departments/ems/contact-ems
+operator,6243,Trumansburg EMS,"Trumansburg EMS serves Covert under contract",https://trumansburg-ny.gov/departments/ems/contact-ems
+operator,6229,Albany County Sheriff EMS,"Same unit, two entries",station_research note on 6229
+operator,0184,Albany County Sheriff EMS,"Same unit, two entries",station_research note on 6229
+ignore,M43.455-76.534,,"Campus squad (SUNY Oswego)",state registry
+nosite,5233,"1070 McDonald Ave","Operates in Sullivan County, not Brooklyn",station_research note on 5233
+nosite,0678,"9 Park Street","The squad moved back to its home station in 2024",station_research note on 0678
+nosite,8411,"807 East and West Road","The geocoder placed this West Seneca address in Manhattan",geocode_cache
+point,"270-05 76th Avenue, New Hyde Park, NY 11040","40.75467;-73.70664","The geocoder dropped half of the house number; this is the hospital's own point",ny_emergency_departments
+office,0657,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6267,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,0613,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,0987,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6201,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,0919,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6259,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6310,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,0646,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6214,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,2516,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,2956,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,2966,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,0403,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6309,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6261,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6282,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6236,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6240,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6247,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,0388,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,5521,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6307,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,5100,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6207,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+office,6314,,"The address is a town hall, village hall or county office with no fire or ambulance building beside it",OpenStreetMap
+nosite,1062,"Thompson Corners","Town office and firehouse; the shared ambulance is in Camden",station_research note on 1062
+nosite,1063,"1426 Osceola Rd","Town hall; the shared ambulance is in Camden",station_research note on 1063
+ignore,M42.728-73.674,,"Campus squad (Rensselaer Polytechnic Institute)",state registry
+cap,0982,C,"The pin is the old fire hall; the squad moved within the village in 2025 and the new address cannot be geocoded",station_research note on 0982
+question,0982,"The squad moved to 117 East Main Street in 2025, but this pin is the old fire hall. Where exactly is the new building?","New address cannot be geocoded",station_research note on 0982
+operator,1192,Instacare,"Same operator",station_research note on 1019
+operator,1355,CHS / Comprehensive Ambulance,"Same building; three registrations of one name",state registry
+operator,1184,CHS / Comprehensive Ambulance,"Same building; three registrations of one name",state registry
+operator,1185,CHS / Comprehensive Ambulance,"Same building; three registrations of one name",state registry
+operator,1186,CHS / Comprehensive Ambulance,"Same building; three registrations of one name",state registry
+operator,0938,TLC,"Same name and building",state registry
+operator,1111,TLC,"Same name and building",state registry
+point,"87 Riverside Drive, Colton, NY 13625","44.55476;-74.93708","The state geocoder put this address 37 km south near Cranberry Lake; this is the mapped Colton firehouse",OpenStreetMap and HIFLD
+point,"1 Guy Park Avenue Extension, Amsterdam, NY 12010","42.954904;-74.219972","The state geocoder could not place the Extension; this is the Census point for 10 Guy Park Ext",nppes_matches.csv
+point,"155 Weaver Street, Larchmont, NY 10538","40.938797;-73.752839","The state geocoder answered with Scarsdale",USGS National Map
+point,"200 Congers Road, New City, NY 10956","41.148827;-73.975267","The state geocoder answered with Congers",USGS National Map
+point,"132 Main Street, Mountaindale, NY 12763","41.690916;-74.532879","The state geocoder found the building but scored it low because it spells the town Mountain Dale",geocode_cache.csv and HIFLD
+ignore,M43.021-73.971,,"Same address as the Galway station already placed; this map point is 4 km away on Bliss Road",USGS National Map
+cap,1304,B,"Street address in the state registry; the mapped firehouse nearby belongs to the village fire department",state registry
+cap,6320,B,"Street address in the state registry; the mapped firehouse nearby belongs to the Center Brunswick fire company",state registry
+question,1304,"Is the Town of Richfield's ambulance separate from the Village of Richfield Springs ambulance on the same street?","If it is one service, 1,029 more residents have only one agency in reach",state registry
