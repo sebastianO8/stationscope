@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StationScope: New York ambulance access</title>
+<meta name="description" content="How far New Yorkers live from an ambulance station, and what would change the answer.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#">StationScope</a>
+  <nav>
+    <a href="#" data-page="state">Map</a>
+    <a href="#county" data-page="county">County brief</a>
+    <a href="#method" data-page="method">Method and data</a>
+  </nav>
+</header>
+<main>
+  <p class="caption">This project finished on 29 December 2026 and is no longer updated. Station locations are as of
+    25 December 2026. <a href="https://github.com/sebastianO8/stationscope">Code and findings</a></p>
+
+  <form id="settings" hidden onsubmit="return false">
+    <label>Drive-time cutoff: <b id="cutoff-shown">25 min</b>
+      <input id="cutoff" type="range" min="10" max="45" value="25"></label>
+    <label>Which station locations to trust
+      <select id="trust">
+        <option>All located stations</option>
+        <option>Confirmed and documented</option>
+        <option>Confirmed only</option>
+      </select></label>
+    <label class="check"><input id="neighbours" type="checkbox"> Count ambulances from neighboring states</label>
+  </form>
+
+  <p id="loading" role="status">Loading drive times (about 8 MB)…</p>
+
+  <section id="page-state" hidden>
+    <h1 id="state-headline"></h1>
+    <p class="lede" id="state-lede"></p>
+    <div class="key" id="state-legend"></div>
+    <div class="map" id="state-map"></div>
+    <p class="caption">Roads and place names © OpenStreetMap contributors. Drive times are modeled, not response times.</p>
+    <div class="four">
+      <div><h3>The cutoff matters</h3><div id="curve"></div>
+        <p class="caption">Residents with no ambulance station inside each cutoff. Research on ambulance deserts uses 25 minutes.</p></div>
+      <div><h3>So does trusting an address</h3><div class="facts" id="trust-facts"></div><p class="caption" id="trust-note"></p></div>
+      <div><h3>So do road speeds</h3><div class="facts" id="speed-facts"></div>
+        <p class="caption">Most back roads have no speed limit in the map data, so routers guess. Google Maps gave shorter times than our model on all four test routes; a second open router gave a similar total.</p></div>
+      <div><h3>What is on the map</h3><div class="facts" id="map-facts"></div>
+        <p class="caption">First-responder squads that treat but cannot transport are not counted as ambulances. See Method and data.</p></div>
+    </div>
+    <h2>County by county</h2>
+    <div class="scroll tall" id="county-table"></div>
+    <p class="caption">"Well-documented locations" is the share of agencies whose location is confirmed or documented. Where it is low, treat the county's result with caution.</p>
+    <button type="button" id="county-csv">Download this table</button>
+  </section>
+
+  <section id="page-county" hidden>
+    <label class="pick">County <select id="county-pick"></select></label>
+    <p class="note" id="county-missing" hidden></p>
+    <h1 id="county-headline"></h1>
+    <p class="lede" id="county-lede"></p>
+    <p class="note" id="county-care" hidden></p>
+    <div class="split">
+      <div><div class="key" id="county-legend"></div><div class="map" id="county-map"></div>
+        <p class="caption">Roads and place names © OpenStreetMap contributors. Drive times are modeled, not response times.</p></div>
+      <div>
+        <h3>Take it to a meeting</h3>
+        <button type="button" id="brief-button">Printable brief</button>
+        <p class="caption">Opens in any browser. Print it, or save it as a PDF. It has the map, the town table, and a list of station locations for the county to confirm.</p>
+        <h3>Why now</h3>
+        <p>Counties had to file an EMS plan by December 19, 2026 under <a href="https://www.nysenate.gov/legislation/laws/GMU/122-B">General Municipal Law 122-b</a>, covering gaps and who serves each area. The state then has 60 days to respond. This page is for checking and revising that plan.</p>
+        <p class="caption">To share this page, copy its web address. The link keeps the county, but not the settings.</p>
+      </div>
+    </div>
+    <h2>Town by town</h2>
+    <div class="scroll" id="town-table"></div>
+    <p class="caption">Minutes are averages over residents; a place more than 60 minutes away, or reached only by ferry, counts as 60. Nearest by road does not mean responsible: the state assigns each service a territory, and we do not have those maps.</p>
+    <h2>Ambulance stations in this county</h2>
+    <div class="scroll tall wide" id="site-table"></div>
+    <p class="caption">The county is the one the state files the agency under; a few agencies also have stations elsewhere. "Ambulances" is the agency's total in the state registry, not the number staffed at any hour.</p>
+    <div id="off-map"></div>
+    <h2>First responders</h2>
+    <div id="helpers"></div>
+    <h2>What this does not measure</h2>
+    <ul id="limits"></ul>
+    <h2>Take the data with you</h2>
+    <button type="button" id="towns-csv">Table of towns (CSV)</button>
+    <button type="button" id="stations-csv">Table of stations (CSV)</button>
+  </section>
+
+  <article id="page-method" hidden></article>
+</main>
+</body>
+</html>

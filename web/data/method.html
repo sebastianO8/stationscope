@@ -1,0 +1,84 @@
+
+<h1>How the numbers are made, and how far to trust them</h1>
+<h2>The calculation</h2>
+<ol>
+<li>A road-routing program gave us the drive time from every station to 15,739 places, which are Census
+block groups, each measured from the center of where its people live.</li>
+<li>That makes one table: a row for each station, a column for each place.</li>
+<li>For each place we take the smallest number in its column, which is the nearest station.</li>
+<li>If that number is larger than the cutoff (25 minutes unless you change it), the place is beyond it.</li>
+<li>We add up the residents of those places, and that sum is the number on the map page.</li>
+</ol>
+
+<h2>Where the stations come from</h2>
+<p>We count 924 agencies on the state's list that run ground ambulances for the public. (A few are second
+registrations of the same service; we treat those as one when we ask who has a backup.) For 473 of them the list
+gives a PO box or no street number, which cannot be put on a map. We filled those in from the federal provider
+registry, mapped station buildings, and web research. 915 of the 924
+(99%) now have a location. Each one carries a label for how we know:</p>
+<ul><li><b>Confirmed: 620 stations.</b> A checked web page gives this address for the station, or the address sits on a mapped station building that carries the agency&#x27;s name.</li><li><b>Documented: 191 stations.</b> An official list gives this address, but it could be an office. No sign yet that ambulances are kept there.</li><li><b>Inferred: 172 stations.</b> Matched by name to a fire station, or from a source we could not confirm.</li>
+<li><b>Not located: 9 agencies.</b> Their area may look worse than it is.</li>
+<li><b>On public maps, but matching no agency on the state's list: 66 stations.</b> Some have closed.
+They are not counted, and each county page lists its own.</li></ul>
+<p>The state and federal lists are both filled in by the agencies themselves, so the two agreeing does not count
+as confirmation.</p>
+
+<h2>How accurate the locations are</h2>
+<p>On 2026-12-25 we drew random stations from each evidence level. A separate AI agent, given only the
+agency's name, town and county, looked each one up from scratch. The table shows how often it landed near the
+location on our map. 91 of the 120 were never looked up.</p>
+<div class="scroll"><table><thead><tr><th>Evidence</th><th>Within 1 km</th><th>Within 5 km</th></tr></thead><tbody><tr><td>Confirmed</td><td>10 of 10 (range 72% to 100%)</td><td>10 of 10 (range 72% to 100%)</td></tr><tr><td>Documented</td><td>7 of 8 (range 53% to 98%)</td><td>8 of 8 (range 68% to 100%)</td></tr><tr><td>Inferred</td><td>9 of 9 (range 70% to 100%)</td><td>9 of 9 (range 70% to 100%)</td></tr></tbody></table></div>
+<p class="note">The check stopped early: the web-search allowance ran out with 29 of the 120 answered, and 2 of those answers could not be put on a map. The 27 compared are probably the easier ones to find, so read this as encouraging, not as an error rate for the whole map.</p>
+<p>The ranges are 95% intervals (the Wilson method): small samples leave room for luck, and the range shows how
+much. This measures whether two searches agree, so a mistake both made would not show.</p>
+
+<h2>The estimate can be too high, and too low</h2>
+<p><b>Too high</b>, if a real station is missing from the map, if the closest ambulance is across the state line and
+neighboring states are switched off, or if the modeled speeds are slower than real driving.</p>
+<p><b>Road speeds</b> matter most near the line. Most back roads have no speed limit in the map data, so any routing
+program has to guess, and ours guesses about 15 mph on the smallest ones. On four routes checked against Google Maps
+the distances matched, but our times were 4% to 37% longer. We also asked a second open router, Valhalla, about the
+138 places our model puts 20 minutes or more away. It puts at least 33,538 people beyond 25 minutes.
+Our model puts 33 of those places beyond and Valhalla 33, but only 23 are the same ones. So trust the
+size of the total more than any single place close to the cutoff.</p>
+<p><b>Too low</b>, above all because a station is not a crew. Lewis County's own 2026 study counted 13 ambulances at
+seven bases, <a href="https://lewiscountyny.gov/public_notices/lewis-county-shares-findings-of-countywide-ems-study/">"only two to three of which are staffed around the clock"</a>. It is also too low
+if an address turns out to be an office with no ambulance in it, or if the ambulance is already out. The time to
+answer the call and get a crew on the road is not in the number.</p>
+<p>We do not know which side wins, so we show a range and not one answer.</p>
+
+<h2>Next to published work</h2>
+<p>The <a href="https://ruralhealthresearch.org/publications/1596">Maine Rural Health Research Center</a> counted "ambulance deserts" in 41 states in May
+2023, also with a 25-minute drive. We give two results, with and without the stations whose location is only
+inferred.</p>
+<div class="scroll"><table><thead><tr><th>New York, 25 minutes</th><th>Maine study</th><th>All located stations</th><th>Confirmed and documented</th></tr></thead><tbody><tr><td>Residents beyond</td><td>64,069 (0.3%)</td><td>30,628 (0.2%)</td><td>53,498 (0.3%)</td></tr><tr><td>Stations</td><td>980</td><td>983</td><td>811</td></tr></tbody></table></div>
+<p>Likely reasons for the differences: they used state EMS office addresses from 2021 and 2022, and ours are from the
+July 2026 list plus research; they measured Census blocks, which are smaller than our block groups; and their drive
+times came from Esri, ours from OSRM on OpenStreetMap roads. We have not measured how much each one matters. Close
+totals would not prove that the two studies mark the same places, and neither has been checked against real response
+times.</p>
+
+<h2>How much the choices matter</h2>
+<p>Residents beyond the cutoff, for every mix of settings.</p>
+<div class="scroll"><table><thead><tr><th>Locations trusted</th><th>Neighboring states</th><th>Stations</th><th>20 min</th><th>25 min</th><th>30 min</th></tr></thead><tbody><tr><td>All located stations</td><td>Not counted</td><td>983</td><td>145,927</td><td>30,628</td><td>7,924</td></tr><tr><td>All located stations</td><td>Counted</td><td>1,412</td><td>141,756</td><td>29,404</td><td>7,924</td></tr><tr><td>Confirmed and documented</td><td>Not counted</td><td>811</td><td>220,776</td><td>53,498</td><td>12,994</td></tr><tr><td>Confirmed and documented</td><td>Counted</td><td>1,240</td><td>206,506</td><td>52,274</td><td>12,994</td></tr><tr><td>Confirmed only</td><td>Not counted</td><td>620</td><td>874,598</td><td>141,254</td><td>53,258</td></tr><tr><td>Confirmed only</td><td>Counted</td><td>1,049</td><td>410,012</td><td>136,424</td><td>49,210</td></tr></tbody></table></div>
+
+<h2>What changed from the first version</h2>
+<p>The first version said that between 310,062 and 546,536 New Yorkers were beyond 25 minutes. Most of that was
+missing station addresses, not missing ambulances: it could not place about a third of the agencies, so the places
+near them looked uncovered. It also made the opposite mistake, and counted 64 first-responder agencies as
+ambulances, although they cannot drive a patient to a hospital.</p>
+<div class="scroll"><table><thead><tr><th>Residents beyond 25 minutes</th><th>Stronger locations only</th><th>All locations</th></tr></thead><tbody><tr><td>First version as published</td><td>546,536</td><td>310,062</td></tr><tr><td>Same stations, new roads and router</td><td>538,186</td><td>306,396</td></tr><tr><td>Without the First Responder agencies</td><td>644,877</td><td>366,061</td></tr><tr><td>Today&#x27;s station table</td><td>53,498</td><td>30,628</td></tr></tbody></table></div>
+
+<h2>Data sources</h2>
+<ul><li><a href="https://www.health.ny.gov/professionals/ems/pdf/agency_list_aalffrs.pdf">NY Department of Health EMS agency registry</a>, 2026-07-06. Which agencies exist, their type and number of ambulances.</li><li><a href="https://npiregistry.cms.hhs.gov/">Federal provider registry (NPPES)</a>, 2026-12-25. Street addresses for agencies the state lists by PO box.</li><li><a href="https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer/50">USGS National Map</a>, 2026-12-25. Mapped ambulance stations in New York and five neighboring states.</li><li>HIFLD fire and EMS stations, 2025-01. Mapped station buildings, to check addresses against.</li><li><a href="https://pubgis.health.ny.gov/arcgis/rest/services/NYS/GeocodeServer">New York State geocoder</a>, 2026-12-25. Turning an address into a point on the map.</li><li><a href="https://download.geofabrik.de/north-america/us/new-york.html">OpenStreetMap roads, from Geofabrik</a>, 2026-12-24. Drive times, worked out by the OSRM routing program.</li><li><a href="https://www.census.gov/geographies/reference-files/time-series/geo/centers-population.html">2020 Census population centers</a>, 2020. Where people live, by block group.</li><li><a href="https://health.data.ny.gov/d/vn5v-hh5r">NY State health facility data</a>, 2026-12-24. Which hospitals have an emergency department, and where.</li></ul>
+<p class="caption">Dates are for the copy used here. Road data © OpenStreetMap contributors.
+Download <a href="data/stations.csv" download>stations (CSV)</a> or
+<a href="data/agencies.csv" download>agencies (CSV)</a>.</p>
+
+<h2>How AI was used</h2>
+<p>AI agents did the web research for station addresses and most of the coding, under the author's direction. An AI
+agent can misread a page or invent a link, so a separate program re-opened every cited link and looked for the street
+address on the page. It checked 403 citations: 253 showed the address,
+23 did not, and 127 could not be read by a
+program. An address without a confirmed page is labeled Inferred at best, unless an official list also gives it or a
+mapped station with the agency's name stands there.</p>
